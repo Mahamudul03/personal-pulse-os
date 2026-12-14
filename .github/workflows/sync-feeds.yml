@@ -27,9 +27,12 @@ jobs:
           pip install playwright
           playwright install chromium --with-deps
 
-      - name: Run Live Scraper + GitHub Models AI Enrichment + Visual Scans
+      - name: Run Live Scraper + AI Enrichment + Visual Scans
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_ENDPOINT: ${{ vars.AI_ENDPOINT }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
         run: python scripts/fetch_live_feeds.py
 
       - name: Commit updated feeds & scans

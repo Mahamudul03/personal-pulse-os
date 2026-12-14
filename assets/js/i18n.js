@@ -240,7 +240,7 @@ window.PulseI18n = (function () {
             Authorization: `Bearer ${aiCfg.token}`,
           },
           body: JSON.stringify({
-            model: aiCfg.model || "openai/gpt-4o-mini",
+            model: aiCfg.model || "gemini-2.5-flash",
             messages: [
               {
                 role: "system",

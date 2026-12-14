@@ -102,13 +102,17 @@ window.PulseSync = (function () {
     try {
       return (
         JSON.parse(localStorage.getItem(LS_AI_CFG) || "null") || {
-          endpoint: "https://models.github.ai/inference/chat/completions",
-          model: "openai/gpt-4o-mini",
+          endpoint: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+          model: "gemini-2.5-flash",
           token: "",
         }
       );
     } catch (_) {
-      return { endpoint: "https://models.github.ai/inference/chat/completions", model: "openai/gpt-4o-mini", token: "" };
+      return {
+        endpoint: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+        model: "gemini-2.5-flash",
+        token: "",
+      };
     }
   }
 
@@ -116,8 +120,8 @@ window.PulseSync = (function () {
     localStorage.setItem(
       LS_AI_CFG,
       JSON.stringify({
-        endpoint: (cfg.endpoint || "https://models.github.ai/inference/chat/completions").trim(),
-        model: (cfg.model || "openai/gpt-4o-mini").trim(),
+        endpoint: (cfg.endpoint || "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions").trim(),
+        model: (cfg.model || "gemini-2.5-flash").trim(),
         token: (cfg.token || "").trim(),
       })
     );

@@ -30,7 +30,10 @@ DATA_DIR.mkdir(parents=True, exist_ok=True)
 SCANS_DIR.mkdir(parents=True, exist_ok=True)
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
-GITHUB_MODELS_URL = "https://models.github.ai/inference/chat/completions"
+# Default AI endpoint: Google Gemini OpenAI-compatible REST endpoint (works with free Google AI Studio key).
+# Customizable via AI_ENDPOINT / AI_MODEL / AI_API_KEY or GEMINI_API_KEY env vars.
+DEFAULT_AI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+DEFAULT_AI_MODEL = "gemini-2.5-flash"
 
 SALES_EXCLUDE_TERMS = (
     "sales executive",
@@ -170,18 +173,16 @@ def days_remaining(iso_date: str) -> int | None:
         return None
 
 
-def resolve_github_token() -> str:
-    tok = (os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or "").strip()
-    if tok:
-        return tok
-    for exe in ("gh", r"C:\Program Files\GitHub CLI\gh.exe"):
-        try:
-            out = subprocess.check_output([exe, "auth", "token"], text=True, timeout=5).strip()
-            if out:
-                return out
-        except Exception:
-            continue
-    return ""
+def resolve_ai_credentials() -> tuple[str, str, str]:
+    api_key = (
+        os.environ.get("GEMINI_API_KEY")
+        or os.environ.get("AI_API_KEY")
+        or os.environ.get("OPENAI_API_KEY")
+        or ""
+    ).strip()
+    endpoint = (os.environ.get("AI_ENDPOINT") or DEFAULT_AI_URL).strip()
+    model = (os.environ.get("AI_MODEL") or DEFAULT_AI_MODEL).strip()
+    return api_key, endpoint, model
 
 
 # ==============================================================================
@@ -735,10 +736,10 @@ def fetch_live_scholarships(scans: dict) -> list[dict]:
 
 
 # ==============================================================================
-# 5. GITHUB MODELS AI ENRICHMENT (Batched using GITHUB_TOKEN / models: read)
+# 5. CLOUD AI ENRICHMENT (Gemini Free OpenAI-Compat API / Any OpenAI-Compat Key)
 # ==============================================================================
-def enrich_with_github_models(items: list[dict], kind: str, token: str) -> tuple[list[dict], int]:
-    if not token or not items:
+def enrich_with_cloud_ai(items: list[dict], kind: str, api_key: str, endpoint: str, model: str) -> tuple[list[dict], int]:
+    if not api_key or not items:
         return items, 0
     ai_hits = 0
     batch_size = 10
@@ -767,7 +768,7 @@ def enrich_with_github_models(items: list[dict], kind: str, token: str) -> tuple
         )
         body = json.dumps(
             {
-                "model": "openai/gpt-4o-mini",
+                "model": model,
                 "messages": [
                     {"role": "system", "content": sys_prompt},
                     {"role": "user", "content": json.dumps(compact_in, ensure_ascii=False)},
@@ -779,12 +780,11 @@ def enrich_with_github_models(items: list[dict], kind: str, token: str) -> tuple
         ).encode("utf-8")
         try:
             req = urllib.request.Request(
-                GITHUB_MODELS_URL,
+                endpoint,
                 data=body,
                 headers={
-                    "Authorization": f"Bearer {token}",
+                    "Authorization": f"Bearer {api_key}",
                     "Content-Type": "application/json",
-                    "Accept": "application/vnd.github+json",
                     "User-Agent": USER_AGENT,
                 },
                 method="POST",
@@ -883,19 +883,21 @@ def capture_visual_scans(jobs: list[dict], scholarships: list[dict], scans: dict
                 if not sid or not target_url:
                     continue
                 out_path = SCANS_DIR / f"{sid}.jpg"
-                try:
-                    resp = page.goto(target_url, wait_until="domcontentloaded", timeout=16000)
-                    page.wait_for_timeout(1800)
-                    if resp and resp.status >= 400:
+                for attempt in range(2):
+                    try:
+                        resp = page.goto(target_url, wait_until="domcontentloaded", timeout=22000 if attempt else 15000)
+                        page.wait_for_timeout(2200 if attempt else 1700)
+                        if resp and resp.status >= 400:
+                            break
+                        page.screenshot(path=str(out_path), type="jpeg", quality=62)
+                        item["scan_img"] = f"assets/data/scans/{sid}.jpg"
+                        if sid in scans:
+                            scans[sid]["scan_img"] = item["scan_img"]
+                            scans[sid]["final_url"] = page.url
+                        captured += 1
+                        break
+                    except Exception:
                         continue
-                    page.screenshot(path=str(out_path), type="jpeg", quality=62)
-                    item["scan_img"] = f"assets/data/scans/{sid}.jpg"
-                    if sid in scans:
-                        scans[sid]["scan_img"] = item["scan_img"]
-                        scans[sid]["final_url"] = page.url
-                    captured += 1
-                except Exception:
-                    continue
             browser.close()
     except Exception:
         pass
@@ -949,7 +951,7 @@ def fetch_verified_hadiths() -> list[dict]:
 
 def main() -> None:
     now_iso = now_utc().isoformat()
-    gh_token = resolve_github_token()
+    ai_key, ai_endpoint, ai_model = resolve_ai_credentials()
     scans_archive: dict[str, dict] = {}
 
     bd_govt = fetch_bd_govt_teletalk(scans_archive)
@@ -961,9 +963,9 @@ def main() -> None:
 
     ai_job_hits = 0
     ai_sch_hits = 0
-    if gh_token:
-        all_jobs, ai_job_hits = enrich_with_github_models(all_jobs, "jobs", gh_token)
-        scholarships, ai_sch_hits = enrich_with_github_models(scholarships, "scholarships", gh_token)
+    if ai_key:
+        all_jobs, ai_job_hits = enrich_with_cloud_ai(all_jobs, "jobs", ai_key, ai_endpoint, ai_model)
+        scholarships, ai_sch_hits = enrich_with_cloud_ai(scholarships, "scholarships", ai_key, ai_endpoint, ai_model)
 
     visual_scans_count = capture_visual_scans(all_jobs, scholarships, scans_archive)
     hadiths = fetch_verified_hadiths()

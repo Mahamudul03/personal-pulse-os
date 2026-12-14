@@ -380,22 +380,26 @@ window.PulseApp = (function () {
     gStat.style.marginTop = "6px";
     gistCard.append(gPat, gId, gSave, gStat);
 
-    // Optional GitHub Models AI config
+    // Optional Cloud AI Connector (Gemini Free API / OpenAI-Compatible)
     const aiCfg = window.PulseSync.getAiConfig();
     const aiCard = el("div", "card");
-    aiCard.appendChild(el("h3", "", "GitHub Pro / Models AI Connector (Optional)"));
-    aiCard.appendChild(el("p", "kpi-sub", "Powers live GPT-4o-mini EN<->BN auto-translation, reflection extraction, and JD resume tailoring."));
+    aiCard.appendChild(el("h3", "", "Cloud AI Connector (Gemini / OpenAI-Compatible)"));
+    aiCard.appendChild(el("p", "kpi-sub", "GitHub Models retired Jul 2026; paste a free Google AI Studio key (gemini-2.5-flash) for live EN<->BN auto-translation, reflection extraction, and JD tailoring."));
     const aiEnd = el("input", "input");
-    aiEnd.value = aiCfg.endpoint || "https://models.github.ai/inference/chat/completions";
+    aiEnd.value = aiCfg.endpoint || "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions";
+    const aiMod = el("input", "input");
+    aiMod.value = aiCfg.model || "gemini-2.5-flash";
+    aiMod.placeholder = "Model ID (e.g. gemini-2.5-flash)";
+    aiMod.style.marginTop = "8px";
     const aiTok = el("input", "input");
     aiTok.type = "password";
-    aiTok.placeholder = "GitHub PAT (models:read scope)";
+    aiTok.placeholder = "API Key (stored strictly in local browser)";
     aiTok.value = aiCfg.token || "";
     aiTok.style.marginTop = "8px";
     const aiBtn = el("button", "btn btn-secondary btn-sm", "Save AI Config");
     aiBtn.style.marginTop = "8px";
-    aiBtn.addEventListener("click", () => callbacks.onSaveAiConfig({ endpoint: aiEnd.value, token: aiTok.value }));
-    aiCard.append(aiEnd, aiTok, aiBtn);
+    aiBtn.addEventListener("click", () => callbacks.onSaveAiConfig({ endpoint: aiEnd.value, model: aiMod.value, token: aiTok.value }));
+    aiCard.append(aiEnd, aiMod, aiTok, aiBtn);
 
     syncCol.append(secCard, gistCard, aiCard);
     grid.append(profCard, syncCol);
@@ -546,11 +550,10 @@ window.PulseApp = (function () {
     }
 
     async function triggerCloudScrape() {
-      const aiCfg = window.PulseSync.getAiConfig();
       const gistCfg = window.PulseSync.getGistConfig();
-      const tok = (aiCfg && aiCfg.token) || (gistCfg && gistCfg.pat) || "";
+      const tok = (gistCfg && gistCfg.pat) || "";
       if (!tok) {
-        state.cloudScrapeStatus = "Add GitHub Token in Vault & Sync to dispatch remote Actions scraper";
+        state.cloudScrapeStatus = "Add GitHub PAT (actions:write + gist) in Vault & Sync to dispatch remote cloud scraper";
         renderActiveWorkspace();
         return;
       }
@@ -989,7 +992,7 @@ window.PulseApp = (function () {
         })
       );
 
-      const aiBtn = el("button", "btn btn-primary btn-sm", "AI Tailor Summary (GitHub Models)");
+      const aiBtn = el("button", "btn btn-primary btn-sm", "AI Tailor Summary (Cloud AI)");
       aiBtn.style.marginTop = "10px";
       aiBtn.addEventListener("click", async () => {
         aiBtn.textContent = "Tailoring...";
@@ -998,9 +1001,9 @@ window.PulseApp = (function () {
           try {
             const resp = await fetch(cfg.endpoint, {
               method: "POST",
-              headers: { "Content-Type": "application/json", "X-GitHub-Token": cfg.token, Authorization: `Bearer ${cfg.token}` },
+              headers: { "Content-Type": "application/json", Authorization: `Bearer ${cfg.token}` },
               body: JSON.stringify({
-                model: cfg.model || "openai/gpt-4o-mini",
+                model: cfg.model || "gemini-2.5-flash",
                 messages: [
                   {
                     role: "system",
@@ -1022,7 +1025,7 @@ window.PulseApp = (function () {
         } else {
           state.modalOpts.customSummary = `Statistics graduate (B.Sc. Hons, M.S. Ongoing, BRUR — English MOI) combining HIAR anomaly-detection research and LMF-Net PyTorch modeling with Advanced Excel (VLOOKUP, Pivots, Ledger Reconciliation) and executive stage communication. Tailored specifically for ${job.title} at ${job.organization} using verified strengths: ${match.matched.slice(0, 3).join(", ")}.`;
         }
-        aiBtn.textContent = "AI Tailor Summary (GitHub Models)";
+        aiBtn.textContent = "AI Tailor Summary (Cloud AI)";
         window.PulseCareers.renderResumeSheet($("resume-print-sheet"), prof, job, state.modalOpts);
       });
       ctrlBox.appendChild(aiBtn);
@@ -1144,7 +1147,7 @@ window.PulseApp = (function () {
           },
           onSaveAiConfig: (cfg) => {
             window.PulseSync.saveAiConfig(cfg);
-            alert("GitHub Models AI configuration saved locally in browser.");
+            alert("Cloud AI configuration saved locally in browser.");
           },
         });
       }
