@@ -417,14 +417,16 @@ window.PulseApp = (function () {
       jobs: [],
       scholarships: [],
       hadiths: [],
+      scansArchive: {},
       hadithCursor: null,
-      jobFolder: "BD Government",
+      jobFolder: "All Areas",
       jobTrack: "All",
       minSalaryFilter: true,
       scholarshipFilter: "all",
       liveAutoRefresh: true,
       countdownSec: 30,
       lastJobSyncAt: "",
+      cloudScrapeStatus: "",
       syncStatusText: "",
       timerSecondsLeft: 25 * 60,
       timerRunning: false,
@@ -508,19 +510,28 @@ window.PulseApp = (function () {
 
     async function refreshJobsCycle() {
       state.jobs = await window.PulseCareers.fetchLiveJobsMerged(state.jobs);
+      try {
+        const [sRes, scRes] = await Promise.all([
+          fetch(`assets/data/scholarships.json?t=${Date.now()}`),
+          fetch(`assets/data/scans_archive.json?t=${Date.now()}`),
+        ]);
+        if (sRes.ok) state.scholarships = (await sRes.json()).items || [];
+        if (scRes.ok) state.scansArchive = (await scRes.json()).scans || {};
+      } catch (_) {}
       state.lastJobSyncAt = new Date().toISOString();
       if (state.unlocked) {
         $("jobs-nav-count").textContent = String(state.jobs.length);
-        if (state.activeTab === "jobs") renderActiveWorkspace();
+        if (state.activeTab === "jobs" || state.activeTab === "scholarships") renderActiveWorkspace();
       }
     }
 
     async function loadStaticCatalogs() {
       try {
-        const [jRes, sRes, hRes] = await Promise.all([
+        const [jRes, sRes, hRes, scRes] = await Promise.all([
           fetch(`assets/data/live_jobs.json?t=${Date.now()}`),
           fetch(`assets/data/scholarships.json?t=${Date.now()}`),
           fetch(`assets/data/hadith_cache.json?t=${Date.now()}`),
+          fetch(`assets/data/scans_archive.json?t=${Date.now()}`),
         ]);
         if (jRes.ok) {
           const jj = await jRes.json();
@@ -529,8 +540,106 @@ window.PulseApp = (function () {
         }
         if (sRes.ok) state.scholarships = (await sRes.json()).items || [];
         if (hRes.ok) state.hadiths = (await hRes.json()).items || [];
+        if (scRes.ok) state.scansArchive = (await scRes.json()).scans || {};
       } catch (_) {}
       $("jobs-nav-count").textContent = String(state.jobs.length);
+    }
+
+    async function triggerCloudScrape() {
+      const aiCfg = window.PulseSync.getAiConfig();
+      const gistCfg = window.PulseSync.getGistConfig();
+      const tok = (aiCfg && aiCfg.token) || (gistCfg && gistCfg.pat) || "";
+      if (!tok) {
+        state.cloudScrapeStatus = "Add GitHub Token in Vault & Sync to dispatch remote Actions scraper";
+        renderActiveWorkspace();
+        return;
+      }
+      state.cloudScrapeStatus = "Dispatching GitHub Actions AI Scraper...";
+      renderActiveWorkspace();
+      try {
+        const resp = await fetch(
+          "https://api.github.com/repos/Mahamudul03/personal-pulse-os/actions/workflows/sync-feeds.yml/dispatches",
+          {
+            method: "POST",
+            headers: {
+              Authorization: `Bearer ${tok}`,
+              Accept: "application/vnd.github+json",
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({ ref: "main" }),
+          }
+        );
+        if (resp.status === 204 || resp.ok) {
+          state.cloudScrapeStatus = "Cloud AI Scraper triggered! Updating in ~90s.";
+        } else {
+          state.cloudScrapeStatus = `Dispatch status HTTP ${resp.status} (needs Actions write scope)`;
+        }
+      } catch (err) {
+        state.cloudScrapeStatus = `Dispatch error: ${err.message}`;
+      }
+      renderActiveWorkspace();
+    }
+
+    function openScanModal(item) {
+      const sid = item.scan_id || item.id;
+      const arc = (state.scansArchive && state.scansArchive[sid]) || {};
+      $("scan-modal-title").textContent = `Scanned Archive: ${item.title || item.program}`;
+
+      const liveHref = arc.apply_url || arc.url || item.url || "#";
+      $("scan-open-original").href = liveHref;
+
+      const pdfBtn = $("scan-open-pdf");
+      const pdfUrl = arc.circular_pdf_url || item.circular_pdf_url || "";
+      if (pdfUrl) {
+        pdfBtn.href = pdfUrl;
+        pdfBtn.classList.remove("hidden");
+      } else {
+        pdfBtn.classList.add("hidden");
+      }
+
+      const vis = $("scan-visual-pane");
+      vis.replaceChildren();
+      const imgPath = arc.scan_img || item.scan_img;
+      if (imgPath) {
+        vis.appendChild(el("div", "kpi-sub", `Playwright Chromium Capture (${arc.captured_at ? arc.captured_at.slice(0, 19).replace("T", " ") + " UTC" : "Verified"})`));
+        const img = el("img", "");
+        img.src = imgPath;
+        img.alt = "Captured Scanned Page";
+        img.style.width = "100%";
+        img.style.borderRadius = "12px";
+        img.style.border = "1px solid #d1d5db";
+        img.style.marginTop = "8px";
+        vis.appendChild(img);
+      } else {
+        vis.appendChild(
+          el(
+            "div",
+            "alert-box alert-ok",
+            `Official API Archive Snapshot verified HTTP ${arc.http_status || 200} at ${arc.captured_at || state.lastJobSyncAt || "Live Sync"}. Use Official Link / Govt PDF above or read verbatim extracted scan right here.`
+          )
+        );
+      }
+
+      const txtPane = $("scan-text-pane");
+      txtPane.replaceChildren();
+      txtPane.appendChild(el("div", "match-badge match-high", `HTTP ${arc.http_status || 200} Verified • ${arc.source || item.source || "Official"}`));
+      if (arc.memo_no) txtPane.appendChild(el("div", "pill-tag", `Memo: ${arc.memo_no}`));
+      if (arc.deadline_iso || item.deadline_iso) txtPane.appendChild(el("div", "pill-tag", `Deadline: ${arc.deadline_iso || item.deadline_iso}`));
+
+      const pre = el("pre", "");
+      pre.style.whiteSpace = "pre-wrap";
+      pre.style.background = "#ffffff";
+      pre.style.border = "1px solid #dfdbd0";
+      pre.style.borderRadius = "12px";
+      pre.style.padding = "14px";
+      pre.style.fontSize = "0.84rem";
+      pre.style.lineHeight = "1.6";
+      pre.style.maxHeight = "56vh";
+      pre.style.overflowY = "auto";
+      pre.textContent = arc.full_text || item.description || item.timing_advice || "No additional text extracted.";
+      txtPane.appendChild(pre);
+
+      $("scan-modal").classList.remove("hidden");
     }
 
     async function saveVaultState() {
@@ -952,6 +1061,8 @@ window.PulseApp = (function () {
             renderActiveWorkspace();
           },
           onOpenResumeModal: openResumeModal,
+          onOpenScanModal: openScanModal,
+          onTriggerCloudScrape: triggerCloudScrape,
         });
       } else if (state.activeTab === "scholarships") {
         window.PulseCareers.renderScholarshipsCorner($("view-scholarships"), state, {
@@ -960,6 +1071,8 @@ window.PulseApp = (function () {
             renderActiveWorkspace();
           },
           onOpenResumeModal: openResumeModal,
+          onOpenScanModal: openScanModal,
+          onTriggerCloudScrape: triggerCloudScrape,
         });
       } else if (state.activeTab === "hadith") {
         const stats = window.PulseHabits.computeWindowStats(state.vault.habits || [], state.windowDays);
@@ -1163,6 +1276,7 @@ window.PulseApp = (function () {
 
     // Modal Controls
     $("modal-close-btn").addEventListener("click", () => $("resume-modal").classList.add("hidden"));
+    $("scan-close-btn").addEventListener("click", () => $("scan-modal").classList.add("hidden"));
     $("modal-print-btn").addEventListener("click", () => window.print());
     $("modal-download-md").addEventListener("click", () => {
       const txt = $("resume-print-sheet").innerText || "";

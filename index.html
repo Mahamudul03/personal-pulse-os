@@ -234,6 +234,26 @@
       </div>
     </div>
 
+    <!-- ============================================================
+         4. VERIFIED SCANNED COPY ARCHIVE VIEWER MODAL
+         ============================================================ -->
+    <div id="scan-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="scan-modal-title">
+      <div class="modal-sheet">
+        <div class="modal-header">
+          <strong id="scan-modal-title">Verified Scanned Copy Archive</strong>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <a id="scan-open-original" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Open Live Post ↗</a>
+            <a id="scan-open-pdf" class="btn btn-secondary btn-sm hidden" href="#" target="_blank" rel="noopener noreferrer">Official PDF Circular ↗</a>
+            <button id="scan-close-btn" class="btn btn-danger btn-sm" type="button">Close ✕</button>
+          </div>
+        </div>
+        <div class="modal-body">
+          <div id="scan-visual-pane"></div>
+          <div id="scan-text-pane"></div>
+        </div>
+      </div>
+    </div>
+
     <script src="assets/js/i18n.js"></script>
     <script src="assets/js/crypto_sync.js"></script>
     <script src="assets/js/charts_and_templates.js"></script>

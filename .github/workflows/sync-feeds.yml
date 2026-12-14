@@ -1,12 +1,13 @@
-name: Sync Live Job & Hadith Feeds
+name: Sync Live Job, Scholarship & Hadith Feeds (AI + Scans)
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "0 */4 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  models: read
 
 jobs:
   sync:
@@ -20,17 +21,25 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Fetch latest feeds
+      - name: Install Playwright & Chromium for Live SPA & Visual Scans
+        run: |
+          python -m pip install --upgrade pip
+          pip install playwright
+          playwright install chromium --with-deps
+
+      - name: Run Live Scraper + GitHub Models AI Enrichment + Visual Scans
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/fetch_live_feeds.py
 
-      - name: Commit updated JSON feeds
+      - name: Commit updated feeds & scans
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/data/live_jobs.json assets/data/scholarships.json assets/data/hadith_cache.json
+          git add assets/data/live_jobs.json assets/data/scholarships.json assets/data/hadith_cache.json assets/data/scans_archive.json assets/data/scans/
           if git diff --cached --quiet; then
             echo "No feed changes to commit."
           else
-            git commit -m "chore: sync live job, scholarship, and hadith feeds"
+            git commit -m "chore: sync verified jobs, scholarships, AI enrichments, and scans"
             git push
           fi
