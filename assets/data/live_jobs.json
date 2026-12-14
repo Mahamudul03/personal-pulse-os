@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:56:11.724702+00:00",
+  "updated_at": "2026-12-14T16:14:13.858538+00:00",
   "counts": {
     "bd_govt": 5,
     "bd_private": 3,
@@ -8,7 +8,7 @@
   },
   "jobs": [
     {
-      "id": "bpsc-879367",
+      "id": "bpsc-125906",
       "category": "BD Government",
       "source": "BPSC Official Portal",
       "title": "তথ্য প্রদানকারী কর্মকর্তা",
@@ -33,7 +33,7 @@
       "live": true
     },
     {
-      "id": "bpsc-329655",
+      "id": "bpsc-546417",
       "category": "BD Government",
       "source": "BPSC Official Portal",
       "title": "অনিক ও আপিল কর্মকর্তাগণ",
