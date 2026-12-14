@@ -774,23 +774,36 @@ def enrich_with_github_models(items: list[dict], kind: str, token: str) -> tuple
                 ],
                 "temperature": 0.1,
                 "max_tokens": 1600,
+                "response_format": {"type": "json_object"},
             }
         ).encode("utf-8")
         try:
             req = urllib.request.Request(
                 GITHUB_MODELS_URL,
                 data=body,
-                headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+                headers={
+                    "Authorization": f"Bearer {token}",
+                    "Content-Type": "application/json",
+                    "Accept": "application/vnd.github+json",
+                    "User-Agent": USER_AGENT,
+                },
                 method="POST",
             )
             with urllib.request.urlopen(req, timeout=30, context=SSL_CTX) as resp:
                 raw_resp = resp.read().decode("utf-8", errors="replace").strip()
             if not raw_resp.startswith("{"):
+                print(f"[AI] Non-JSON response ({kind} batch {start}): {raw_resp[:120]}")
                 continue
             rjson = json.loads(raw_resp)
             raw_content = (rjson.get("choices") or [{}])[0].get("message", {}).get("content", "")
             raw_content = re.sub(r"^```(?:json)?|```$", "", raw_content.strip(), flags=re.M).strip()
             parsed = json.loads(raw_content)
+            if isinstance(parsed, dict) and any(k in parsed for k in ("items", "results", "jobs", "data")) and not any(x["id"] in parsed for x in chunk):
+                inner = parsed.get("items") or parsed.get("results") or parsed.get("jobs") or parsed.get("data")
+                if isinstance(inner, dict):
+                    parsed = inner
+                elif isinstance(inner, list):
+                    parsed = {str(obj.get("id")): obj for obj in inner if isinstance(obj, dict) and obj.get("id")}
             for item in chunk:
                 meta = parsed.get(item["id"])
                 if not isinstance(meta, dict):
@@ -823,7 +836,14 @@ def enrich_with_github_models(items: list[dict], kind: str, token: str) -> tuple
                     item["ai_summary_bn"] = meta.get("summary_bn", "")
                     item["ai_verified"] = True
                     ai_hits += 1
-        except Exception:
+        except Exception as exc:
+            err_detail = ""
+            if hasattr(exc, "read"):
+                try:
+                    err_detail = exc.read().decode("utf-8", "ignore")[:200]
+                except Exception:
+                    pass
+            print(f"[AI] Request error ({kind} batch {start}): {exc!r} {err_detail}")
             continue
 
     return [x for x in items if not x.get("_ai_reject")], ai_hits
