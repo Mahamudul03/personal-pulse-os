@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T18:28:11.786698+00:00",
+  "updated_at": "2026-12-14T18:36:27.250563+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
-  "visual_scans": 31,
+  "visual_scans": 29,
   "counts": {
     "bd_govt": 16,
     "bd_private": 45,
@@ -39,8 +39,7 @@
       "apply_url": "http://lged.teletalk.com.bd/",
       "scan_id": "teletalk-15752",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15752.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15754",
@@ -71,8 +70,7 @@
       "apply_url": "http://lged.teletalk.com.bd/",
       "scan_id": "teletalk-15754",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15754.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15748",
@@ -199,7 +197,8 @@
       "apply_url": "https://tgtdplc.teletalk.com.bd/",
       "scan_id": "teletalk-15735",
       "http_verified": true,
-      "live": true
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15735.jpg"
     },
     {
       "id": "teletalk-15734",
@@ -262,8 +261,7 @@
       "apply_url": "https://dclakshmipur.teletalk.com.bd/",
       "scan_id": "teletalk-15732",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15732.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15730",
