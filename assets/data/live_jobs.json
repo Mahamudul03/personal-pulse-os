@@ -1,0 +1,1090 @@
+{
+  "updated_at": "2026-12-14T15:56:11.724702+00:00",
+  "counts": {
+    "bd_govt": 5,
+    "bd_private": 3,
+    "international": 36,
+    "total": 44
+  },
+  "jobs": [
+    {
+      "id": "bpsc-879367",
+      "category": "BD Government",
+      "source": "BPSC Official Portal",
+      "title": "তথ্য প্রদানকারী কর্মকর্তা",
+      "organization": "Bangladesh Public Service Commission (BPSC)",
+      "location": "Dhaka / Nationwide, Bangladesh",
+      "salary": "National Pay Scale Grade 9 (Basic 22,000 - 53,060 BDT; Gross ~36,000+ BDT)",
+      "salary_bdt_est": 36000,
+      "deadline": "See Official Circular PDF",
+      "posted_at": "2026-12-14",
+      "employment_type": "Permanent Govt Cadre / Non-Cadre",
+      "tracks": [
+        "Research & M&E",
+        "Data & Statistics"
+      ],
+      "description": "Live notice captured from bpsc.gov.bd: তথ্য প্রদানকারী কর্মকর্তা. Eligible for Honours graduates meeting circular subject codes (Statistics / Quantitative Disciplines).",
+      "requirements": [
+        "B.Sc. Honours in Statistics",
+        "National ID & Academic Transcripts",
+        "Teletalk Online Form"
+      ],
+      "url": "https://bpsc.gov.bd/views/info-officers/",
+      "live": true
+    },
+    {
+      "id": "bpsc-329655",
+      "category": "BD Government",
+      "source": "BPSC Official Portal",
+      "title": "অনিক ও আপিল কর্মকর্তাগণ",
+      "organization": "Bangladesh Public Service Commission (BPSC)",
+      "location": "Dhaka / Nationwide, Bangladesh",
+      "salary": "National Pay Scale Grade 9 (Basic 22,000 - 53,060 BDT; Gross ~36,000+ BDT)",
+      "salary_bdt_est": 36000,
+      "deadline": "See Official Circular PDF",
+      "posted_at": "2026-12-14",
+      "employment_type": "Permanent Govt Cadre / Non-Cadre",
+      "tracks": [
+        "Research & M&E",
+        "Data & Statistics"
+      ],
+      "description": "Live notice captured from bpsc.gov.bd: অনিক ও আপিল কর্মকর্তাগণ. Eligible for Honours graduates meeting circular subject codes (Statistics / Quantitative Disciplines).",
+      "requirements": [
+        "B.Sc. Honours in Statistics",
+        "National ID & Academic Transcripts",
+        "Teletalk Online Form"
+      ],
+      "url": "https://bpsc.gov.bd/pages/static-pages/691997b6933eb65569dde551",
+      "live": true
+    },
+    {
+      "id": "watch-bpsc-stat",
+      "category": "BD Government",
+      "source": "Official Govt Portal Watch",
+      "title": "BPSC Non-Cadre Statistical Officer & Assistant Director (Statistics / BBS / Ministries)",
+      "organization": "Bangladesh Public Service Commission (BPSC / BBS)",
+      "location": "Dhaka & Nationwide",
+      "salary": "Grade 9 National Pay Scale: Basic BDT 22,000-53,060 (Gross ~36,500+ BDT)",
+      "salary_bdt_est": 36500,
+      "deadline": "Rolling Non-Cadre Circulars",
+      "posted_at": "2026-12-14",
+      "employment_type": "Grade 9 Gazetted / Non-Cadre",
+      "tracks": [
+        "Data & Statistics",
+        "Research & M&E"
+      ],
+      "description": "Direct official BPSC & BBS Statistics monitor. Targets 1st/2nd Class Grade-9 Statistical Officer, Statistical Investigator, and Research Officer posts strictly matching Statistics Honours.",
+      "requirements": [
+        "B.Sc. (Hons) in Statistics",
+        "Grade 9 Eligibility",
+        "Apply via bpsc.teletalk.com.bd"
+      ],
+      "url": "https://bpsc.gov.bd/",
+      "live": false
+    },
+    {
+      "id": "watch-bb-bscs",
+      "category": "BD Government",
+      "source": "Official Central Bank Portal Watch",
+      "title": "Bangladesh Bank & State Banks — Assistant Director (Statistics / Research) & Officer",
+      "organization": "Bankers Selection Committee (Bangladesh Bank)",
+      "location": "Dhaka / Nationwide",
+      "salary": "Bank Grade 9 Scale: Basic BDT 22,000-53,060 + Allowances (~40,000+ BDT)",
+      "salary_bdt_est": 40000,
+      "deadline": "Ongoing / Circular-Based (erecruitment.bb.org.bd)",
+      "posted_at": "2026-12-14",
+      "employment_type": "Central & Scheduled Govt Banks",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics"
+      ],
+      "description": "Official e-Recruitment monitor for Bangladesh Bank AD (Statistics/Research), Combined Bank Senior Officer, and Officer roles requiring quantitative and macroeconomic data fluency.",
+      "requirements": [
+        "Honours/Master's in Statistics",
+        "Analytical Aptitude & Written Exam",
+        "BB CV Identification Number"
+      ],
+      "url": "https://erecruitment.bb.org.bd/onlineapp/joblist.php",
+      "live": false
+    },
+    {
+      "id": "watch-teletalk-research",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk Official Watch",
+      "title": "Alljobs Teletalk — Govt Research Officer, Data Entry/MIS & Lecturer Track",
+      "organization": "Government Ministries, Universities & Statistical Bureaus",
+      "location": "Dhaka, Rangpur & Nationwide",
+      "salary": "BDT 22,000 - 53,060 Scale (Grade 9 / Grade 10+)",
+      "salary_bdt_est": 30000,
+      "deadline": "Daily Portal Updates",
+      "posted_at": "2026-12-14",
+      "employment_type": "Govt & Autonomous Bodies",
+      "tracks": [
+        "Research & M&E",
+        "Teaching & Academia"
+      ],
+      "description": "Centralized official Bangladesh government application hub covering ministries, public university non-cadre research/teaching positions, and project statistical analysts.",
+      "requirements": [
+        "B.Sc. Honours in Statistics",
+        "MOI / Certificates Ready",
+        "Teletalk Application Fee"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/",
+      "live": false
+    },
+    {
+      "id": "watch-mto-banks",
+      "category": "BD Private",
+      "source": "Private Bank MTO Monitor",
+      "title": "Private Commercial Banks — Management Trainee Officer (MTO) & Risk/MIS Analyst (Zero Sales)",
+      "organization": "BRAC Bank, City Bank, Eastern Bank, Dutch-Bangla Bank, Prime Bank",
+      "location": "Dhaka, Bangladesh",
+      "salary": "BDT 50,000 - 75,000+ Monthly (MTO Package)",
+      "salary_bdt_est": 60000,
+      "deadline": "Seasonal / Ongoing Bank Portals",
+      "posted_at": "2026-12-14",
+      "employment_type": "MTO Fast-Track / Analytics",
+      "tracks": [
+        "MTO & Trainee",
+        "Banking & Finance",
+        "Data & Statistics"
+      ],
+      "description": "Targets structured MTO, Young Leaders, and Credit/Data Analytics roles at top Bangladeshi commercial banks. Excludes field sales/deposit-hunting roles.",
+      "requirements": [
+        "B.Sc. Statistics (CGPA > 3.00)",
+        "Excel, Regression & Variance Diagnostics",
+        "Leadership & Presentation Skills"
+      ],
+      "url": "https://www.bdjobs.com/jobsearch.asp?txtsearch=Management+Trainee+Officer",
+      "live": false
+    },
+    {
+      "id": "watch-bdjobs-data-marketing",
+      "category": "BD Private",
+      "source": "BDjobs Non-Sales Filter",
+      "title": "Bangladesh Private Sector — Data Analyst, Research Associate & Affiliate Marketing (Non-Sales)",
+      "organization": "Fintech (bKash / Nagad / Pathao), NGOs (BRAC / icddr,b) & Agencies",
+      "location": "Dhaka / Hybrid Bangladesh",
+      "salary": "BDT 25,000 - 65,000 Monthly (Filtered >= 20,000 BDT)",
+      "salary_bdt_est": 35000,
+      "deadline": "Updated Continuously on BDjobs",
+      "posted_at": "2026-12-14",
+      "employment_type": "Analytics, Affiliate Growth & Research",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)",
+        "Research & M&E"
+      ],
+      "description": "Live query launcher strictly filtered to exclude commission sales, focusing on Python/Excel Data Analytics, M&E Research Associate, Affiliate/Content Growth, and AI Video Strategy.",
+      "requirements": [
+        "Python Data Analysis",
+        "Excel Pivot/VLOOKUP/Reconciliation",
+        "Digital Content & AI Video Tools"
+      ],
+      "url": "https://www.bdjobs.com/jobsearch.asp?txtsearch=Data+Analyst+Research",
+      "live": false
+    },
+    {
+      "id": "watch-teaching-edtech",
+      "category": "BD Private",
+      "source": "Academic & EdTech Track",
+      "title": "Junior Lecturer / Statistics & Data Science Instructor (Private Universities & EdTech)",
+      "organization": "Private Universities, Training Institutes & Online EdTech (10MS / Ostad / Shikho)",
+      "location": "Dhaka / Remote Bangladesh",
+      "salary": "BDT 30,000 - 60,000 Monthly",
+      "salary_bdt_est": 38000,
+      "deadline": "Semester / Ongoing",
+      "posted_at": "2026-12-14",
+      "employment_type": "Teaching / Content Instruction",
+      "tracks": [
+        "Teaching & Academia",
+        "Data & Statistics"
+      ],
+      "description": "Fits ongoing M.S. in Statistics, Best Presenter (Cogniverse 1.0), Research Society - BRUR workshops, and AI-enabled educational media production.",
+      "requirements": [
+        "B.Sc. Hons in Statistics (MS Ongoing)",
+        "Strong Stage & Video Presentation",
+        "Quantitative & Python Fluency"
+      ],
+      "url": "https://www.bdjobs.com/jobsearch.asp?txtsearch=Lecturer+Statistics+Data",
+      "live": false
+    },
+    {
+      "id": "remotive-1749306",
+      "category": "International",
+      "source": "Remotive",
+      "title": "Freelance Copywriter",
+      "organization": "Coalition Technologies ",
+      "location": "Worldwide",
+      "salary": "$20k -$35k",
+      "salary_bdt_est": 120000,
+      "deadline": "2026-12-02",
+      "posted_at": "2026-12-02",
+      "employment_type": "freelance",
+      "tracks": [
+        "Data & Statistics",
+        "Research & M&E",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a freelance, project-based writing role. The ideal candidate has excellent English writing skills, strong research ability, and experience writing content that follows detailed, client-specific guidelines. Projects commonly include category pages, product descriptions, blog posts, SEO landing pages, and website copy. About the Role Our client base is constantly evolving, and writers may create content across a wide range of industries, including: Fashion, including mass-market and luxury brands Skincare and beauty Tech and software Finance and investing Law, including family law, divorce, and product liability Education Home improvement Automobiles and motorcycles Health and wellness Medical and clinical fields Digital marketing SEO, P",
+      "requirements": [
+        "accounting",
+        "excel",
+        "research",
+        "data analysis",
+        "bookkeeping",
+        "google sheets",
+        "quickbooks",
+        "data entry"
+      ],
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "live": true
+    },
+    {
+      "id": "remotive-2091165",
+      "category": "International",
+      "source": "Remotive",
+      "title": "Full-Stack Developer",
+      "organization": "Fluence International, Inc.",
+      "location": "Worldwide",
+      "salary": "$3.5k–$5k/month",
+      "salary_bdt_est": 120000,
+      "deadline": "2026-11-29",
+      "posted_at": "2026-11-29",
+      "employment_type": "contract",
+      "tracks": [
+        "Data & Statistics",
+        "Research & M&E"
+      ],
+      "description": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones. What you’ll do Build and maintain full-stack web applications using React and Next.js . Architect reliable, performant backends and APIs; familiarity with AWS (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is important. AWS Bedrock and AWS CloudTrail experience is a plus. Implement secure authentication, authorization, and role-based access for clinician, admin, and other user workflows. Design data models and flows with privacy, auditability, and regulatory c",
+      "requirements": [
+        "admin",
+        "api",
+        "AWS",
+        "backend",
+        "cloud",
+        "docker",
+        "frontend",
+        "fullstack"
+      ],
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "live": true
+    },
+    {
+      "id": "jobicy-168991",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Senior Data Scientist",
+      "organization": "Monzo",
+      "location": "UK",
+      "salary": "GBP 80000-95000",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Part-Time",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics"
+      ],
+      "description": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168991-senior-data-scientist-11",
+      "live": true
+    },
+    {
+      "id": "jobicy-168960",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Data Principal Technical Consultant",
+      "organization": "AHEAD",
+      "location": "USA",
+      "salary": "USD 230000-275000",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. At AHEAD, we prioritize creating a culture of belonging, where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168960-data-principal-technical-consultant",
+      "live": true
+    },
+    {
+      "id": "jobicy-168884",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Director, Marketing Analytics",
+      "organization": "Kaseya",
+      "location": "USA",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "About Kaseya Kaseya is the leading provider of AI-powered IT management and cybersecurity software, serving Managed Service Providers (MSPs) and internal IT organizations worldwide. Our comprehensive platform helps organizations efficiently manage, secure, and automate their IT environments, driving operational efficiency and long-term business success. Backed by Insight Partners, a leading global software investor, Kaseya has…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168884-director-marketing-analytics",
+      "live": true
+    },
+    {
+      "id": "jobicy-161952",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Field Intelligence Analyst (Tokyo)",
+      "organization": "Sayari",
+      "location": "Japan",
+      "salary": "USD 7800000-11900000",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics"
+      ],
+      "description": "About Sayari: Sayari is the judgment infrastructure for trustworthy AI in economic security and commercial risk. The Sayari Commercial World Model resolves 11.7B+ primary-source records from 250+ jurisdictions forming the ground truth of global commerce. A Judgment Ontology, encoding over a decade of investigative tradecraft, and Superconductor, an agentic orchestration platform, deliver AI that reasons…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/161952-field-intelligence-analyst-tokyo",
+      "live": true
+    },
+    {
+      "id": "jobicy-161936",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "AI Scientist (LATAM)",
+      "organization": "TRM Labs",
+      "location": "LATAM",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/161936-ai-scientist-latam",
+      "live": true
+    },
+    {
+      "id": "jobicy-161920",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Senior Data Engineer, Graph Analytics",
+      "organization": "TRM Labs",
+      "location": "Canada,  USA",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/161920-senior-data-engineer-graph-analytics",
+      "live": true
+    },
+    {
+      "id": "jobicy-161738",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Senior Analytics Engineer (Data Modeling & BI)",
+      "organization": "Fever",
+      "location": "Spain",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/161738-senior-analytics-engineer-data-modeling-bi",
+      "live": true
+    },
+    {
+      "id": "jobicy-155214",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Research Scientist - Generative Audio",
+      "organization": "Spotify",
+      "location": "EMEA",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics",
+        "Research & M&E"
+      ],
+      "description": "We are seeking Research Scientists (across all levels of seniority) to join our Artist-First AI Music Lab. Our team pioneers and advances state-of-the-art generative technologies for music that create breakthrough experiences for fans and artists. We invent entirely new listening experiences that center and celebrate artists and creatives. All of our products will put artists…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/155214-research-scientist-generative-audio",
+      "live": true
+    },
+    {
+      "id": "jobicy-154024",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Research Engineer",
+      "organization": "Elevenlabs",
+      "location": "Bulgaria,  Germany,  Poland,  UK,  USA",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics",
+        "Research & M&E"
+      ],
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/154024-research-engineer",
+      "live": true
+    },
+    {
+      "id": "jobicy-153021",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Senior Data Scientist",
+      "organization": "ExtraHop",
+      "location": "USA",
+      "salary": "USD 165000-180000",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes. Organizations rely on ExtraHop to provide visibility into the cyber threats, vulnerabilities, and network performance issues that…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/153021-senior-data-scientist-2",
+      "live": true
+    },
+    {
+      "id": "jobicy-168806",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Director of Data Science, Credit",
+      "organization": "Mission Lane",
+      "location": "USA",
+      "salary": "USD 184000-219000",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-13",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics"
+      ],
+      "description": "Mission Lane is combining the power of data, technology, and exceptional service to pave a clear way forward for millions of people on the path to financial success. By attracting top talent and leveraging cutting-edge technology, we’re enabling people to unlock real financial progress. Sound like a mission you can get behind? We're looking for…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168806-director-of-data-science-credit",
+      "live": true
+    },
+    {
+      "id": "jobicy-168787",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Director of Data Science",
+      "organization": "Motional",
+      "location": "USA",
+      "salary": "USD 288000-396000",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-13",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Motional is a leading autonomous driving company on a mission to make driverless vehicles a safe, reliable, and accessible reality. Backed by Hyundai Motor Group, Motional is at the forefront of the physical AI revolution. Motional isn’t just building first-of-its-kind technology; we are transforming transportation to create safer streets and more sustainable mobility options. The…",
+      "requirements": [
+        "Data",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168787-director-of-data-science",
+      "live": true
+    },
+    {
+      "id": "jobicy-169044",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Account Manager",
+      "organization": "Spotlight Media",
+      "location": "Brazil,  Mexico",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Contract",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Account Manager Mexico (Remote) | Brazil (Remote) | Contractor We're hiring an Account Manager to take over a portfolio of brands on TikTok Shop and be the day-to-day lead for each one. You'll own each account's plan and results, with a Senior Account Manager beside you on strategy and escalations. The pod structure is new,…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/169044-account-manager-28",
+      "live": true
+    },
+    {
+      "id": "jobicy-169006",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Global Product Marketing Lead",
+      "organization": "Binance",
+      "location": "Hong Kong",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/169006-global-product-marketing-lead",
+      "live": true
+    },
+    {
+      "id": "jobicy-168994",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Binance Accelerator Program - Social & Content",
+      "organization": "Binance",
+      "location": "Philippines",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Internship",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168994-binance-accelerator-program-social-content",
+      "live": true
+    },
+    {
+      "id": "jobicy-168969",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "VP, Strategic Pursuit - USA",
+      "organization": "EDB",
+      "location": "USA",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics"
+      ],
+      "description": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168969-vp-strategic-pursuit-usa",
+      "live": true
+    },
+    {
+      "id": "jobicy-168967",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Field Marketing Manager, West",
+      "organization": "AHEAD",
+      "location": "USA",
+      "salary": "USD 115000-125000",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. At AHEAD, we prioritize creating a culture of belonging, where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168967-field-marketing-manager-west-2",
+      "live": true
+    },
+    {
+      "id": "jobicy-168949",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Manager, SDR",
+      "organization": "EDB",
+      "location": "USA",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics"
+      ],
+      "description": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168949-manager-sdr",
+      "live": true
+    },
+    {
+      "id": "jobicy-168933",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Sr. Partnerships Manager",
+      "organization": "VGS",
+      "location": "Canada,  USA",
+      "salary": "USD 160000-220000",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "About VGS VGS is building the trust infrastructure for a new era of commerce. As commerce becomes agentic, payments are increasing dramatically in volume, speed, and complexity, and the companies driving that shift need a foundation they can fully trust. That's where VGS comes in. We're the world's leader in payment tokenization, trusted by the…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168933-sr-partnerships-manager",
+      "live": true
+    },
+    {
+      "id": "jobicy-168930",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Founding Director of Marketing",
+      "organization": "Tracebit",
+      "location": "USA",
+      "salary": "USD 150000-250000",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Remote (US) or in-office in New York · Full time · $150-250k OTE + equity Why we're hiring AI agents can now break into a company in minutes. Tracebit catches them and slows them down. We deploy canaries and deception for AI attackers to find, then lead them down false trails that buy time to…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168930-founding-director-of-marketing",
+      "live": true
+    },
+    {
+      "id": "jobicy-168923",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Event Marketing Associate",
+      "organization": "Paddle",
+      "location": "Ireland,  UK",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "What do we do? Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers. That means we take away 100% of the pain of payment fragmentation. It’s faster, safer, cheaper, and,…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168923-event-marketing-associate",
+      "live": true
+    },
+    {
+      "id": "jobicy-168912",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Staff Customer Engineer",
+      "organization": "Collibra",
+      "location": "UAE",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Joining Collibra’s Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that promise. As a Staff Customer Engineer, you are the…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168912-staff-customer-engineer",
+      "live": true
+    },
+    {
+      "id": "jobicy-168908",
+      "category": "International",
+      "source": "Jobicy",
+      "title": "Senior Solutions Architect (Australia)",
+      "organization": "GitLab",
+      "location": "Australia",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 100000,
+      "deadline": "Rolling Intake",
+      "posted_at": "2026-12-14",
+      "employment_type": "Full-Time",
+      "tracks": [
+        "Banking & Finance"
+      ],
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into…",
+      "requirements": [
+        "Marketing",
+        "Remote Collaboration",
+        "Written English"
+      ],
+      "url": "https://jobicy.com/jobs/168908-senior-solutions-architect-australia",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-performance-marketing-manager-fra",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "Senior Performance Marketing Manager (m/w/d)",
+      "organization": "ZweiDigital GmbH",
+      "location": "Frankfurt am Main",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "On-site / Relocation",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Paid Ads, die wirken. Ein Team, das zusammenhält. Bei ZweiDigital in Frankfurt dreht sich seit 2018 alles um Performance-Kampagnen auf Meta, Google, TikTok, LinkedIn und Pinterest. Wir sind die gefragteste unabhängige Performance-Marketing-Agentur im DACH-Raum und wachsen weiter. Dafür suchen wir Menschen, die Lust auf Verantwortung, flache Hierarchien und echten Impact haben. Aufgaben Du betreust etwa 5-7 unserer A-Kunden eigenverantwortlich und vollumfänglich Du entwickelst Paid-Social-Strategien gemeinsam mit unseren Kunden: Zielgruppen, Funnel, Angebot, Budgetverteilung und agierst als strategischer Sparringspartner Du planst Creative-Testings und briefst unser Design-Team. Welche Hooks, Formate und Angles als Nächstes getestet werden, entscheidest du. Du setzt Kampagnen in Meta, LinkedIn, Google, TikTok, Pinterest und Co. auf und optimierst sie anhand von echten Daten statt nach Bau",
+      "requirements": [
+        "Online Marketing"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/zweidigital-gmbh/senior-performance-marketing-manager-frankfurt-am-main-127253",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-social-media-marketing-managerin-mit-ber",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "Social Media Marketing Manager:in mit Berufserfahrung",
+      "organization": "Jenpix GmbH",
+      "location": "Jena",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "On-site / Relocation",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Über Jenpix Als Online-Marketing-Unternehmen im Herzen von Jena betreuen wir mit unserem mehrsprachigen Team namhafte nationale und internationale Kunden in den Bereichen Content Marketing, Social Media Marketing, E-Commerce und SEO. Du bringst bereits Erfahrung im professionellen Social Media Management mit, bist auf verschiedenen Plattformen zu Hause und weißt, wie man zielgruppengerechten Content mit strategischem Mehrwert entwickelt? Du hast ein Gespür für aktuelle Trends, kreative Ideen und die unterschiedlichen Anforderungen sozialer Netzwerke? Dann bist Du bei uns genau richtig! Deine Aufgaben im Social Media Marketing Eigenverantwortliche strategische und operative Betreuung der Social-Media-Kanäle unserer nationalen und internationalen Kunden, insbesondere auf Instagram, Facebook und TikTok Entwicklung und Umsetzung kreativer, zielgruppen- und plattformspezifischer Social-Media-",
+      "requirements": [
+        "Social Media Manager"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/jenpix-gmbh/social-media-marketing-managerin-mit-berufserfahrung-jena-177103",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-b2b-paid-ads-lead-europe-ratingen",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "Senior B2B Paid Ads Lead Europe (m/f/d)",
+      "organization": "BauWatch Group",
+      "location": "Ratingen",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "On-site / Relocation",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "You will own BauWatch’s paid lead acquisition across Paid Search, Paid Social and Display in 11+ markets, with an annual budget of more than €2 million. You agree targets with the Head of Digital and our Country Marketing Managers. Strategy, execution and direction of the paid channels are yours. This role is ideal for someone who has a strategic eye but also still works hands-on across the paid space. While we work with agencies and freelancers, we need someone who owns the channel inside out and loves to be in the thick of the action. What you’ll do Own the full-funnel plan : combine Paid Search (Google Ads, Microsoft Advertising) with Display, Paid Social and structured Retargeting across all 11+ markets to find our optimal channel mix. Steer the budget: forecast, pace and reallocate spend with Country Managing Directors and Country Marketing Managers, using CPL, CPQL and lead-to-oppo",
+      "requirements": [
+        "Marketing and pr",
+        "bachelor's degree"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/bauwatch-group/senior-b2b-paid-ads-lead-europe-ratingen-413669",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-business-performance-analyst-nuremberg-3",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "Business Performance Analyst",
+      "organization": "SIERA",
+      "location": "Nuremberg",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "On-site / Relocation",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Gestalte die Zukunft – für eine bessere Welt. Business Performance Analyst (m/w/d) Berufseinstieg | PMO | Feucht bei Nürnberg Du möchtest verstehen, wie ein Unternehmen wirtschaftlich funktioniert – und mit deinen Analysen etwas bewegen? Dann werde Teil unseres PMO am SIERA Headquarter in Feucht bei Nürnberg. Du arbeitest an der Schnittstelle zwischen Geschäftsleitung, Teams und Projekten. Gemeinsam schaffen wir Transparenz darüber, wie unsere Projekte laufen, wie unsere Teams ausgelastet sind und wo wir uns weiterentwickeln können. Deine Aufgaben Du analysierst die Auslastung und Produktivität unserer Teams und Projekte. Du bereitest Kennzahlen zu abrechenbaren Leistungen und zur wirtschaftlichen Projektentwicklung auf. Du besprichst deine Erkenntnisse mit Team- und Projektleitern und unterstützt sie dabei, Verbesserungsmöglichkeiten zu erkennen. Du hilfst, Forecasts und Entscheidungsgr",
+      "requirements": [
+        "Business Analyst"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/siera/business-performance-analyst-nuremberg-322647",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-head-of-gtm-operations-client-delivery-b",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "Head of GTM Operations & Client Delivery",
+      "organization": "Peakora",
+      "location": "Berlin",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "Remote",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Über Peakora Peakora ist der führende Go-To-Market Design- & Engineering-Partner in der DACH-Region und entwickelt ganzheitliche Marketing- und Vertriebssysteme, die Lead-Generierung, Umsatzwachstum und CRM-Operationen skalierbar machen. Peakora zählt über 200 Kunden, wurde zum ersten Clay-Enterprise-Partner in Europa, und ist durch die vielen Beiträge an renommierten Konferenzen wie ARRtist, Revenue Royal oder Bits und Pretzels als GTM Thought Leader im DACH-Raum bekannt. Deine Rolle Als Head of GTM Operations & Client Delivery verantwortest du alles, was nach der Vertragsunterzeichnung eines Kunden passiert: die Qualität unserer Arbeit, die Beziehung zu jedem Kunden und die Entwicklung des Teams, das liefert. Ausgewählte Kundenmandate führst du selbst als Senior-Experte, alle übrigen behältst du im Blick. Zudem leitest und schulst du unser Delivery-Team, bestehend aus GTM-Experten und ",
+      "requirements": [
+        "Remote",
+        "Consulting",
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/peakora/head-of-gtm-operations-client-delivery-berlin-324084",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-marketing-coordinator-nuremberg-233388",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "Marketing Coordinator (m/w/d)",
+      "organization": "SIERA",
+      "location": "Nuremberg",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "On-site / Relocation",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Über SIERA SIERA gestaltet Zukunft mit verantwortungsvoller Ingenieurleistung, innovativen Ideen und internationaler Zusammenarbeit. Als Unternehmen für Umweltingenieurwesen und Beratung entwickeln wir nachhaltige Lösungen für Klima, Wasser, Umwelt und Infrastruktur.An über 33 Standorten in Deutschland arbeiten mehr als 800 Mitarbeitende über vier Kontinente hinweg an Projekten mit langfristiger Wirkung.„Engineering for a Better Tomorrow“ – gemeinsam schaffen wir Fortschritt für Umwelt, Wirtschaft und Gesellschaft. Ihre Aufgabe Für unseren Standort in Nürnberg suchen wir eine kreative und kommunikationsstarke Person, die komplexe Inhalte aus unseren Fachbereichen in überzeugende Marketingkommunikation verwandelt. Sie verstehen die Zusammenhänge unserer Dienstleistungen, Projekte und Technologien und machen daraus Inhalte, die informieren, begeistern und die Marke SIERA erlebbar machen. D",
+      "requirements": [
+        "Marketing Assistant"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/siera/marketing-coordinator-nuremberg-233388",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-junior-anlageberater-munich-142204",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "(Junior) Anlageberater (m/w/d)",
+      "organization": "OPUS ONE Recruitment GmbH",
+      "location": "Munich",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "On-site / Relocation",
+      "tracks": [
+        "Banking & Finance"
+      ],
+      "description": "Das Unternehmen hat sich spezialisiert auf innovative Depot- und Kontolösungen sowie die Beratung von privaten und institutionellen Kunden. Das Besondere, als eine der ersten Direktbanken konnte sich die Bank fest am Markt etablieren und solides Wachstum verzeichnen. Das Leistungsspektrum ist breit angelegt und orientiert sich an innovativen IT Lösungen, die maßgeschneidert sind für alle Kunden. Die hohe Kundenzufriedenheit ist die Basis für den Erfolg. Eine genauso hohe Zufriedenheit erzielt das Unternehmen als moderner Arbeitgeber. Mit diesem Anspruch möchte unser Kunde Sie für die anspruchsvolle Tätigkeit im Wertpapierumfeld gewinnen. Wir begleiten Sie sehr gerne auf dem Weg dorthin. (Junior) Anlageberater (m/w/d) IHRE AUFGABEN Als persönlicher Ansprechpartner beraten Sie die Individualkunden eigenständig in allen Fragen zur Geldanlage Sie erarbeiten bedarfsgerechte Anlagestrategien u",
+      "requirements": [
+        "Private Banking"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/junior-anlageberater-munich-142204",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-junior-marketing-manager-dach-berlin-165",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "Junior Marketing Manager - DACH",
+      "organization": "AMBOSS",
+      "location": "Berlin",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "On-site / Relocation",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Über AMBOSS & den DACH Campus AMBOSS ist ein international etabliertes MedTech-Unternehmen mit Sitz in Berlin, das weltweit mehr als eine Million Nutzer:innen in über 180 Ländern erreicht. Die Plattform liefert medizinisches Wissen und Entscheidungsunterstützung über eine umfangreiche Bibliothek, Fragendatenbank und KI-gestützte Anwendungen – zuverlässig und überall verfügbar. Der DACH Campus-Bereich umfasst alle Nutzer:innen, die sich in der Ausbildung für einen medizinischen oder gesundheitsnahen Beruf befinden – von der Humanmedizin über Zahnmedizin bis hin zu Physician Assistants und perspektivisch weiteren Fachrichtungen. Mit einem Marktanteil von rund 95 % in der Humanmedizin ist AMBOSS klarer Marktführer im DACH-Raum. Um diese Position zu festigen und den Erfolg auf weitere Fachbereiche auszuweiten, entwickeln wir Marketingmaßnahmen, die passgenau auf die Bedürfnisse, Sprache und ",
+      "requirements": [
+        "Commercial"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/amboss/junior-marketing-manager-dach-berlin-165573",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-security-engineer-all-genders-munich-102",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "Security Engineer (all genders)",
+      "organization": "Lio",
+      "location": "Munich Office",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "On-site / Relocation",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "About Lio Procurement teams spend too much time chasing approvals, updating spreadsheets and sending follow-up emails. We build AI agents that take that work off their hands. Our agents are already live at companies like Lufthansa, Covestro and Munich Re. We're backed by a16z and Y Combinator, with teams in Munich and New York. The Role At Lio, we're building AI agents that operate within some of the world's largest enterprises, interact with business-critical systems, and handle highly sensitive data. Security is fundamental to everything we build. As a Security Engineer, you'll take an offensive, engineering-driven approach to security. Your job is not just to identify theoretical risks but to actively challenge our systems, discover real vulnerabilities, and work with our engineers to eliminate them. You'll leverage the latest advancements in AI and security tooling to rethink how sec",
+      "requirements": [
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/security-engineer-all-genders-munich-102533",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-intern-working-student-influencer-perfor",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "Intern/ Working Student Influencer & Performance Marketing – Dutch Market (m/f/d)",
+      "organization": "everdrop GmbH",
+      "location": "München, Bayern, Germany",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "On-site / Relocation",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "THE JOB We’re everdrop – a fast-growing D2C brand on a mission to change the world of household and personal care. As an Influencer & Performance Marketing Intern , you will support our team in both building strong influencer relationships and optimizing our paid social campaigns. You will take on real responsibility and have the opportunity to make a direct contribution to our growth in the Dutch market. Influencer Marketing Strategic growth & scaling: Support the development, scaling and optimization of our influencer partnerships in the Dutch market. Creative concepts: Actively contribute to developing creative, authentic and conversion-focused concepts for our campaigns. End-to-end relationship management: Identify suitable collaboration partners and support the entire process – from initial outreach, negotiations and contract management to briefings and ongoing relationship manageme",
+      "requirements": [
+        "Marketing/Communication"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/everdrop-gmbh/intern-working-student-influencer-performance-marketing-dutch-market-munchen-203201",
+      "live": true
+    },
+    {
+      "id": "arbeitnow-head-of-marketing-berlin-119849",
+      "category": "International",
+      "source": "Arbeitnow",
+      "title": "Head of Marketing",
+      "organization": "Softr",
+      "location": "Berlin",
+      "salary": "ATS Market Package",
+      "salary_bdt_est": 140000,
+      "deadline": "Open / Rolling",
+      "posted_at": "2026-12-14",
+      "employment_type": "Remote",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Who we are Softr is the AI platform for building the secure business apps your company runs on, from internal tools to client portals. If you're interested in being on the cutting edge of technology and advancing your career at a fast-growing, lean, impact-driven company, then read on… We launched Softr in 2020 with a single vision: to give 1 billion business users the ability to build the tools they need — without relying on developers, without learning to code. Softr now powers over 1 million builders worldwide, including companies like Netflix, Google, Stripe, UPS and Clay, who build and run the systems that power their business operations. We're a fully remote, distributed and diverse team of curious, ambitious and driven individuals. The opportunity Softr was built on a product-led motion. Millions of users discover, adopt and expand Softr on their own, and that PLG foundation remai",
+      "requirements": [
+        "Remote",
+        "Marketing Manager"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/softr/head-of-marketing-berlin-119849",
+      "live": true
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "updated_at": "2026-12-14T15:56:11.724702+00:00",
+  "items": [
+    {
+      "id": "sch-csc-china",
+      "program": "Chinese Government Scholarship (CSC — Type A Bilateral & Type B University Track)",
+      "country": "China",
+      "degree": "Master's (M.Sc. / M.Eng.) in Statistics, Data Science & AI",
+      "moi_accepted": true,
+      "moi_note": "Widely accepts official University MOI certificate (BRUR MOI issued 22 July 2026) across English-taught STEM tracks.",
+      "deadline": "Type A: Jan–Feb annually | Type B Direct University: Dec–Mar annually",
+      "timing_advice": "Active window right now (Dec–Mar): contact potential CS/AI/Stat supervisors early for pre-acceptance letters.",
+      "funding": "Full tuition waiver, on-campus housing/stipend, RMB 3,000/month Master's living allowance, comprehensive medical insurance.",
+      "required_docs": [
+        "CSC Portal Form (studyinchina.csc.edu.cn)",
+        "Notarized B.Sc. Provisional Certificate & Transcript",
+        "Official BRUR Medium of Instruction (MOI) Certificate",
+        "Study Plan / Research Proposal (800+ words on Statistics & Medical AI)",
+        "2 Academic Recommendation Letters (Prof. Dr. Md. Siddikur Rahman + 1 Faculty)",
+        "Foreigner Physical Examination Form & Police Clearance"
+      ],
+      "url": "https://www.campuschina.org/",
+      "portal_url": "https://studyinchina.csc.edu.cn/"
+    },
+    {
+      "id": "sch-stipendium-hungaricum",
+      "program": "Stipendium Hungaricum Scholarship (Hungary — ELTE, Debrecen, BME, Szeged)",
+      "country": "Hungary",
+      "degree": "M.Sc. in Data Science, Applied Mathematics & Statistics",
+      "moi_accepted": true,
+      "moi_note": "Must apply on BOTH Tempus portal AND Bangladesh SHED portal (shed.gov.bd). Many Hungarian faculties accept official MOI (verify chosen MSc course table).",
+      "deadline": "15 January annually (14:00 CET) + SHED Bangladesh portal deadline",
+      "timing_advice": "Urgent Jan 15 cycle: prepare DreamApply application + printed SHED hardcopy drop-box submission in Dhaka.",
+      "funding": "Tuition-free education, monthly HUF 43,700 stipend, dormitory / HUF 40,000 accommodation contribution, health insurance.",
+      "required_docs": [
+        "DreamApply Application (apply.stipendiumhungaricum.hu)",
+        "Bangladesh SHED Portal Submission (shed.gov.bd) referencing DreamApply ID",
+        "Motivation Letter (1 page, tailored to Data Science/Statistics)",
+        "BRUR Transcript, Provisional Certificate & MOI Certificate",
+        "Passport Bio Page & Medical Certificate"
+      ],
+      "url": "https://apply.stipendiumhungaricum.hu/",
+      "portal_url": "https://shed.gov.bd/"
+    },
+    {
+      "id": "sch-erasmus-mundus",
+      "program": "Erasmus Mundus Joint Masters (EMJM — Big Data, Statistics, Biometrics & AI Consortia)",
+      "country": "European Union (Multi-Country)",
+      "degree": "2-Year Joint European M.Sc.",
+      "moi_accepted": "Partial (Program-Dependent)",
+      "moi_note": "Selective consortia require IELTS 6.5+, though several STEM programs accept an official English MOI waiver upon board review—check each consortium handbook.",
+      "deadline": "October – January / February (consortium specific)",
+      "timing_advice": "Open window now (Dec–Jan) for EMJM 2027 Autumn intake across BDMA, EMAI, and Quantitative consortia.",
+      "funding": "100% tuition waiver + EUR 1,400/month living allowance + visa & travel support.",
+      "required_docs": [
+        "Europass / Academic CV (1-2 pages)",
+        "Motivation Letter tailored to multi-country mobility",
+        "Transcript, Provisional Certificate & MOI / English Proof",
+        "2–3 Signed Recommendation Letters on official letterhead"
+      ],
+      "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+      "portal_url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
+    },
+    {
+      "id": "sch-hk-universities",
+      "program": "Hong Kong MPhil / PhD / Funded RA Admission & PGS (HKUST, HKU, CUHK, CityU, PolyU)",
+      "country": "Hong Kong SAR",
+      "degree": "MPhil / PhD / Research Assistant (Medical AI & Statistics)",
+      "moi_accepted": true,
+      "moi_note": "Hong Kong universities evaluate an official Registrar MOI certificate (e.g., BRUR MOI 22 July 2026) under Departmental English Exemption rules (HKUST, PolyU, CityU policies vary by department).",
+      "deadline": "Main HKPFS 1 Dec; Direct MPhil / RA rolling Dec–March & June rounds",
+      "timing_advice": "Direct PI cold outreach active year-round (e.g., Medical Multimodal AI & Efficient Deep Learning labs).",
+      "funding": "Postgraduate Studentship (~HKD 18,000–19,000/month for MPhil/PhD) or funded Research Assistant salary.",
+      "required_docs": [
+        "1-2 Page Research CV & Direct PI Inquiry Email",
+        "Clean GitHub Research Repository (LMF-Net with StratifiedGroupKFold verification)",
+        "BRUR Transcript, Provisional Cert & Official MOI",
+        "1–2 Page Statement of Purpose aligned with target lab papers"
+      ],
+      "url": "https://cerg1.ugc.edu.hk/hkpfs",
+      "portal_url": "https://fytgs.hkust.edu.hk/"
+    },
+    {
+      "id": "sch-mext-japan",
+      "program": "MEXT Scholarship — University Recommendation Track (Japan)",
+      "country": "Japan",
+      "degree": "Master's / Research Student -> M.Sc. in Statistics & Informatics",
+      "moi_accepted": true,
+      "moi_note": "University-recommended Research Student tracks frequently accept a stamped official University English MOI letter verified directly with your prospective Japanese advisor.",
+      "deadline": "University Track: November – January annually | Embassy Track: April – June",
+      "timing_advice": "Email Japanese Statistics/Bioinformatics/Medical AI professors between Oct–Dec for University Recommendation quotas.",
+      "funding": "Full tuition exemption, ~JPY 144,000–145,000/month stipend, round-trip flight.",
+      "required_docs": [
+        "Supervisor Consent / Pre-Approval from Japanese University Faculty",
+        "Field of Study & Research Program Plan (MEXT Form)",
+        "BRUR Transcript, Provisional Cert & Official MOI Letter",
+        "Dean Recommendation Letter addressed to the Japanese University President"
+      ],
+      "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+      "portal_url": "https://www.studyinjapan.go.jp/"
+    },
+    {
+      "id": "sch-daad-germany",
+      "program": "DAAD EPOS & Master's Scholarships / German Public Tuition-Free M.Sc.",
+      "country": "Germany",
+      "degree": "M.Sc. Data Science, Biostatistics & Quantitative Economics",
+      "moi_accepted": "Restricted",
+      "moi_note": "Honest caveat: German public universities & Dhaka Embassy APS/visa desks vary strictly; most require IELTS 6.0–6.5 alongside 2-year work experience for EPOS. Treat as Post-IELTS priority.",
+      "deadline": "Program-specific Aug–Dec; general M.Sc. winter deadlines May–July",
+      "timing_advice": "Pair with IELTS preparation track so all tuition-free German M.Sc. Biostatistics & Data Science portals unlock cleanly.",
+      "funding": "Tuition-free public universities; DAAD stipend EUR 992/month if awarded.",
+      "required_docs": [
+        "APS / Academic Documents Verification (if required)",
+        "IELTS / English Test Score (strongly advised over MOI for Germany)",
+        "CV + Motivation Letter + Transcripts"
+      ],
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+      "portal_url": "https://www2.daad.de/"
+    }
+  ]
+}

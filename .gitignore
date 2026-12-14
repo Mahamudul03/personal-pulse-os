@@ -1,0 +1,10 @@
+*.local.json
+vault.plaintext.json
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+node_modules/
+scratch/
