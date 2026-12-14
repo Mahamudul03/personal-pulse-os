@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T18:23:52.543412+00:00",
+  "updated_at": "2026-12-14T18:28:11.786698+00:00",
   "items": [
     {
       "id": "bukhari-1",
@@ -90,6 +90,16 @@
       "english": "Ibn Buraida (Allah be pleased with him) reported on the authority of his father:A woman came to the Messenger of Allah (ﷺ), and the rest of the hadith is the same, but he said:\" Fasting of one month",
       "bangla": "আবদ ইবনু হুমায়দ (রহঃ) ..... ইবনু বুরায়দাহ (রাযিঃ) থেকে তার পিতার সূত্রে বর্ণিত। তিনি বলেন, একজন স্ত্রীলোক নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর নিকট আসল। ... উপরের হাদীসের অনুরূপ। তবে এ সূত্রে এক মাসের সিয়ামের কথা উল্লেখ আছে। (ইসলামিক ফাউন্ডেশন ২৫৬৬, ইসলামীক সেন্টার)",
       "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/2699.json"
+    },
+    {
+      "id": "muslim-2999",
+      "collection": "Sahih Muslim",
+      "hadith_number": 2999,
+      "chapter_hint": "Sahih Muslim — Patience & Gratitude in Every Affair",
+      "mood_tag": "gratitude",
+      "english": "Amr b. Dinar said:We asked Ibn Umar about a person who came for Umra and circumambulated the House, but he did not run between al-Safa' and al-Marwa, whether he is allowed to (put off Ihram) and have intercourse with his wife. He replied: Allah's Messenger (ﷺ) circumambulated the House seven times and offered two rak'ahs of prayer after staying (at 'Arafat), and ran between al-Safa and al-Marwa seven times.\" Verily there is in Allah's Messenger a model pattern for you\" (xxxill)",
+      "bangla": "যুহায়র ইবনু হারব (রহঃ) ..... আমর ইবনু দীনার (রহঃ) থেকে বর্ণিত। তিনি বলেন, আমরা ইবনু উমার (রাযিঃ) এর নিকট এক লোক সম্পর্কে জিজ্ঞেস করলাম যে, উমরাহ করার উদ্দেশে আগমন করেছে, অতঃপর বায়তুল্লাহ তওয়াফ করেছে কিন্তু সাফা-মারওয়ার মাঝে সাঈ করেনি- সে কি তার স্ত্রীর সাথে মিলতে পারে? ইবনু উমর (রাযিঃ) বললেন, রসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম মাক্কাহ (মক্কাহ) আগমন করে সাতবার বায়তুল্লাহ তওয়াফ করেন, মাকামে ইবরাহীমের পিছনে দু' রাকাআত সালাত (সালাত/নামাজ/নামায) আদায় করেন এবং সাফা-মারওয়ার মাঝে সাতবার সাঈ করেন। আর তোমাদের জন্য অবশ্যই আল্লাহর রসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর মধ্যে উত্তম আদর্শ রয়েছে। (ইসলামিক ফাউন্ডেশন ২৮৬৫, ইসলামীক সেন্টার)",
+      "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/2999.json"
     },
     {
       "id": "muslim-2818",
