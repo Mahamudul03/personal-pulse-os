@@ -1,15 +1,271 @@
 {
-  "updated_at": "2026-12-14T18:43:53.553741+00:00",
+  "updated_at": "2026-12-15T14:55:45.859322+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
   "counts": {
     "bd_govt": 16,
-    "bd_private": 45,
+    "bd_private": 49,
     "international": 28,
-    "total": 89
+    "total": 93
   },
   "jobs": [
+    {
+      "id": "teletalk-15781",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Statistical Assistant (পরিসংখ্যান সহকারী)",
+      "organization": "Bangladesh Bureau of Statistics(BBS)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 16,
+      "posted_at": "2026-12-17",
+      "vacancies": "24",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15781).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 24 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 24",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15781",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797327917697.pdf",
+      "apply_url": "https://bbs.teletalk.com.bd/",
+      "scan_id": "teletalk-15781",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15781.jpg"
+    },
+    {
+      "id": "teletalk-15783",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Editing and Coding Assistant (এডিটিং এন্ড কোডিং অ্যাসিস্ট্যান্ট)",
+      "organization": "Bangladesh Bureau of Statistics(BBS)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 16,
+      "posted_at": "2026-12-17",
+      "vacancies": "04",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15783).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 04",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15783",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797328107481.pdf",
+      "apply_url": "https://bbs.teletalk.com.bd/",
+      "scan_id": "teletalk-15783",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15783.jpg"
+    },
+    {
+      "id": "teletalk-15780",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Office Support Staff (অফিস সহায়ক)",
+      "organization": "Office of the Superintendent of Police, Manikganj(SPMANIKGONJ)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-16",
+      "deadline_iso": "2027-01-16",
+      "days_left": 32,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15780).\nOrganization: Office of the Superintendent of Police, Manikganj(SPMANIKGONJ) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 4714/E. Apply via: https://spmanikganj.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1192?jobId=15780",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797324359731.pdf",
+      "apply_url": "https://spmanikganj.teletalk.com.bd/",
+      "scan_id": "teletalk-15780",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15780.jpg"
+    },
+    {
+      "id": "teletalk-15779",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Steno Typist-cum-Computer Operator (সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর)",
+      "organization": "Office of the Superintendent of Police, Manikganj(SPMANIKGONJ)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-16",
+      "deadline_iso": "2027-01-16",
+      "days_left": 32,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15779).\nOrganization: Office of the Superintendent of Police, Manikganj(SPMANIKGONJ) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 4714/E. Apply via: https://spmanikganj.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1192?jobId=15779",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797324275461.pdf",
+      "apply_url": "https://spmanikganj.teletalk.com.bd/",
+      "scan_id": "teletalk-15779",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15779.jpg"
+    },
+    {
+      "id": "teletalk-15777",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Driver (গাড়িচালক (ড্রাইভার))",
+      "organization": "Sadharan Bima Corporation(SBC)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-05",
+      "deadline_iso": "2027-01-05",
+      "days_left": 21,
+      "posted_at": "2026-12-15",
+      "vacancies": "12",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Banking & Finance"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15777).\nOrganization: Sadharan Bima Corporation(SBC) | Vacancies: 12 | Age: 18-32.\nMemo / Circular No:  53.07.0000.000.201.11.001.26.2451. Apply via: https://sbc.teletalk.com.bd/.\nSadharan Bima Corporation is only state-owned General Insurance Corporation operating under the direct control and supervision of the Ministry of Finance, Government of the People’s Republic of Bangladesh. It emerged on 14th May, 1973 under the Insurance Corporation Act (Act No. VI) of 1973 to deal with all classes of general insurance & re-insuran",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 12",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/799?jobId=15777",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797310376142.pdf",
+      "apply_url": "https://sbc.teletalk.com.bd/",
+      "scan_id": "teletalk-15777",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15777.jpg"
+    },
+    {
+      "id": "teletalk-15778",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "M.L.S.S. (Office Support Staff) (এম.এল.এস.এস. (অফিস সহায়ক))",
+      "organization": "Sadharan Bima Corporation(SBC)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-05",
+      "deadline_iso": "2027-01-05",
+      "days_left": 21,
+      "posted_at": "2026-12-15",
+      "vacancies": "65",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Banking & Finance"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15778).\nOrganization: Sadharan Bima Corporation(SBC) | Vacancies: 65 | Age: 18-32.\nMemo / Circular No:  53.07.0000.000.201.11.001.26.2451. Apply via: https://sbc.teletalk.com.bd/.\nSadharan Bima Corporation is only state-owned General Insurance Corporation operating under the direct control and supervision of the Ministry of Finance, Government of the People’s Republic of Bangladesh. It emerged on 14th May, 1973 under the Insurance Corporation Act (Act No. VI) of 1973 to deal with all classes of general insurance & re-insuran",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 65",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/799?jobId=15778",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797310445214.pdf",
+      "apply_url": "https://sbc.teletalk.com.bd/",
+      "scan_id": "teletalk-15778",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15778.jpg"
+    },
+    {
+      "id": "teletalk-15757",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Audit Officer (অডিট অফিসার)",
+      "organization": "Bangladesh Rice Research Institute (BRRI)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-11",
+      "deadline_iso": "2027-01-11",
+      "days_left": 27,
+      "posted_at": "2026-12-15",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15757).\nOrganization: Bangladesh Rice Research Institute (BRRI) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 12.22.0000.000.032.01.0856.26.1989. Apply via: http://brri.teletalk.com.bd/.\nBRRI is a major component of the National Agricultural Research System (NARS) of Bangladesh, dealing with research and development in relation to rice production, the staple food for our people. The institute was established on October 1, 1970 as the East Pakistan Rice Research Institute (EPRRI) at Joydebpur, a small township 36 km north of the cap",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/564?jobId=15757",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797302141119.pdf",
+      "apply_url": "http://brri.teletalk.com.bd/",
+      "scan_id": "teletalk-15757",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15757.jpg"
+    },
+    {
+      "id": "teletalk-15758",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "SA (Fieldman) (Temporary) (এসএ (ফিল্ডম্যান) (অস্থায়ী))",
+      "organization": "Bangladesh Rice Research Institute (BRRI)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-11",
+      "deadline_iso": "2027-01-11",
+      "days_left": 27,
+      "posted_at": "2026-12-15",
+      "vacancies": "16",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15758).\nOrganization: Bangladesh Rice Research Institute (BRRI) | Vacancies: 16 | Age: 18-32.\nMemo / Circular No: 12.22.0000.000.032.01.0856.26.1989. Apply via: http://brri.teletalk.com.bd/.\nBRRI is a major component of the National Agricultural Research System (NARS) of Bangladesh, dealing with research and development in relation to rice production, the staple food for our people. The institute was established on October 1, 1970 as the East Pakistan Rice Research Institute (EPRRI) at Joydebpur, a small township 36 km north of the cap",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 16",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/564?jobId=15758",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797302264651.pdf",
+      "apply_url": "http://brri.teletalk.com.bd/",
+      "scan_id": "teletalk-15758",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15758.jpg"
+    },
     {
       "id": "teletalk-15752",
       "category": "BD Government",
@@ -21,7 +277,7 @@
       "salary_bdt_est": 25000,
       "deadline": "2027-01-14",
       "deadline_iso": "2027-01-14",
-      "days_left": 31,
+      "days_left": 30,
       "posted_at": "2026-12-15",
       "vacancies": "20",
       "employment_type": "Government / Statutory Circular",
@@ -39,8 +295,7 @@
       "apply_url": "http://lged.teletalk.com.bd/",
       "scan_id": "teletalk-15752",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15752.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15754",
@@ -53,7 +308,7 @@
       "salary_bdt_est": 25000,
       "deadline": "2027-01-14",
       "deadline_iso": "2027-01-14",
-      "days_left": 31,
+      "days_left": 30,
       "posted_at": "2026-12-15",
       "vacancies": "223",
       "employment_type": "Government / Statutory Circular",
@@ -71,40 +326,7 @@
       "apply_url": "http://lged.teletalk.com.bd/",
       "scan_id": "teletalk-15754",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15754.jpg"
-    },
-    {
-      "id": "teletalk-15748",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Officer (Mild Hydrocracking) (অফিসার (মাইল্ড হাইড্রোক্রাকিং))",
-      "organization": "Eastern Refinery Limited(ERLB)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-14",
-      "deadline_iso": "2027-01-14",
-      "days_left": 31,
-      "posted_at": "2026-12-15",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15748).\nOrganization: Eastern Refinery Limited(ERLB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:  28.25.0000.000.053.11.0002.26-01. Apply via: https://erlb.teletalk.com.bd/.\n1960\nProject was initially conceived & initiated by an Entrepreneur & Reputed Person.\n1963\nIncorporated as a Public Limited Company under Companies Act. 1913\n1966\nCompany started implementation of it's project as a Joint Venture with Burma Oil Company (BOC) of UK and signed a turn-key contract with three French Company TECHNIP, ENSA & COFRI.\n1967\nI",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/582?jobId=15748",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797245098074.pdf",
-      "apply_url": "https://erlb.teletalk.com.bd/",
-      "scan_id": "teletalk-15748",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15748.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15749",
@@ -117,7 +339,7 @@
       "salary_bdt_est": 25000,
       "deadline": "2027-01-14",
       "deadline_iso": "2027-01-14",
-      "days_left": 31,
+      "days_left": 30,
       "posted_at": "2026-12-15",
       "vacancies": "01",
       "employment_type": "Government / Statutory Circular",
@@ -135,8 +357,38 @@
       "apply_url": "https://erlb.teletalk.com.bd/",
       "scan_id": "teletalk-15749",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15749.jpg"
+      "live": true
+    },
+    {
+      "id": "teletalk-15751",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Officer (Technical Service) (অফিসার (টেকনিক্যাল সার্ভিস))",
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-14",
+      "deadline_iso": "2027-01-14",
+      "days_left": 30,
+      "posted_at": "2026-12-15",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15751).\nOrganization: Eastern Refinery Limited(ERLB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:  28.25.0000.000.053.11.0002.26-01. Apply via: https://erlb.teletalk.com.bd/.\n1960\nProject was initially conceived & initiated by an Entrepreneur & Reputed Person.\n1963\nIncorporated as a Public Limited Company under Companies Act. 1913\n1966\nCompany started implementation of it's project as a Joint Venture with Burma Oil Company (BOC) of UK and signed a turn-key contract with three French Company TECHNIP, ENSA & COFRI.\n1967\nI",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/582?jobId=15751",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797245289995.pdf",
+      "apply_url": "https://erlb.teletalk.com.bd/",
+      "scan_id": "teletalk-15751",
+      "http_verified": true,
+      "live": true
     },
     {
       "id": "teletalk-15737",
@@ -149,7 +401,7 @@
       "salary_bdt_est": 25000,
       "deadline": "2027-01-19",
       "deadline_iso": "2027-01-19",
-      "days_left": 36,
+      "days_left": 35,
       "posted_at": "2026-12-20",
       "vacancies": "02",
       "employment_type": "Government / Statutory Circular",
@@ -167,8 +419,7 @@
       "apply_url": "https://digraj.teletalk.com.bd/digraj2026/",
       "scan_id": "teletalk-15737",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15737.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15735",
@@ -181,7 +432,7 @@
       "salary_bdt_est": 25000,
       "deadline": "2027-01-15",
       "deadline_iso": "2027-01-15",
-      "days_left": 32,
+      "days_left": 31,
       "posted_at": "2026-12-17",
       "vacancies": "01",
       "employment_type": "Government / Statutory Circular",
@@ -199,8 +450,7 @@
       "apply_url": "https://tgtdplc.teletalk.com.bd/",
       "scan_id": "teletalk-15735",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15735.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15734",
@@ -213,7 +463,7 @@
       "salary_bdt_est": 25000,
       "deadline": "2027-01-15",
       "deadline_iso": "2027-01-15",
-      "days_left": 32,
+      "days_left": 31,
       "posted_at": "2026-12-17",
       "vacancies": "01",
       "employment_type": "Government / Statutory Circular",
@@ -231,8 +481,7 @@
       "apply_url": "https://tgtdplc.teletalk.com.bd/",
       "scan_id": "teletalk-15734",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15734.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15732",
@@ -245,7 +494,7 @@
       "salary_bdt_est": 25000,
       "deadline": "2027-01-16",
       "deadline_iso": "2027-01-16",
-      "days_left": 33,
+      "days_left": 32,
       "posted_at": "2026-12-17",
       "vacancies": "06",
       "employment_type": "Government / Statutory Circular",
@@ -263,255 +512,6 @@
       "apply_url": "https://dclakshmipur.teletalk.com.bd/",
       "scan_id": "teletalk-15732",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15732.jpg"
-    },
-    {
-      "id": "teletalk-15730",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Cash Sarkar (ক্যাশ সরকার)",
-      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-14",
-      "deadline_iso": "2027-01-14",
-      "days_left": 31,
-      "posted_at": "2026-12-15",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15730).\nOrganization: Bangladesh Industrial Technical Assistance Center (BITAC) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 36.06.0000.000.007.11.0001.26.269. Apply via: https://bitac.teletalk.com.bd/bitac2026/.\nBangladesh Industrial Technical Assistance Centre other-wise known as BITAC is the successor to Pakistan Industrial Technical Centre (PITAC). It was renamed BITAC after the independence of Bangladesh. BITAC was established in 1962 by merging two other productivity oriented public sector organizations namely IRDC & PIPS. With the establishment of BI",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/746?jobId=15730",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797235592583.pdf",
-      "apply_url": "https://bitac.teletalk.com.bd/bitac2026/",
-      "scan_id": "teletalk-15730",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15724",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Junior Technician (Electrical) (জুনিয়র টেকনিশিয়ান (ইলেক্ট্রিক্যাল))",
-      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-14",
-      "deadline_iso": "2027-01-14",
-      "days_left": 31,
-      "posted_at": "2026-12-15",
-      "vacancies": "03",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15724).\nOrganization: Bangladesh Industrial Technical Assistance Center (BITAC) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No: 36.06.0000.000.007.11.0001.26.269. Apply via: https://bitac.teletalk.com.bd/bitac2026/.\nBangladesh Industrial Technical Assistance Centre other-wise known as BITAC is the successor to Pakistan Industrial Technical Centre (PITAC). It was renamed BITAC after the independence of Bangladesh. BITAC was established in 1962 by merging two other productivity oriented public sector organizations namely IRDC & PIPS. With the establishment of BI",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 03",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/746?jobId=15724",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797235157232.pdf",
-      "apply_url": "https://bitac.teletalk.com.bd/bitac2026/",
-      "scan_id": "teletalk-15724",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15705",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Copyist (কপিস্ট)",
-      "organization": "District Council, Kushtia(DCKUSHTIA)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-10",
-      "deadline_iso": "2027-01-10",
-      "days_left": 27,
-      "posted_at": "2026-12-15",
-      "vacancies": "03",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15705).\nOrganization: District Council, Kushtia(DCKUSHTIA) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No:  05.44.5000.000.002.11.0007.26.118. Apply via: https://dckushtia.teletalk.com.bd/dckushtia2026/.\n১৭২৫ সালে কুষ্টিয়া নাটোর জমিদারীর অধীনে ছিল এবং এর পরিচিতি আসে কান্ডানগর পরগণার রাজশাহী ফৌজদারীর সিভিল প্রশাসনের অন্তর্ভূক্তিতে। পরে বৃটিশ ইস্ট ইন্ডিয়া কোম্পানী ১৭৭৬ সালে কুষ্টিয়াকে যশোর জেলার অন্তর্ভূক্ত করে। কিন্তু ১৮২৮ সালে এটি পাবনা জেলার অন্তর্ভূক্ত হয়। ১৮৬১ সালে নীল বিদ্রোহের কারণে কুষ্টিয়া মহকুমা প্রতিষ্ঠা করা হয় এবং ১৮৭১ সালে কুমারখালী ও খো",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 03",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/339?jobId=15705",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797233437878.pdf",
-      "apply_url": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
-      "scan_id": "teletalk-15705",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15703",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Computer Operator (কম্পিউটার  অপারেটর)",
-      "organization": "District Council, Kushtia(DCKUSHTIA)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-10",
-      "deadline_iso": "2027-01-10",
-      "days_left": 27,
-      "posted_at": "2026-12-15",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15703).\nOrganization: District Council, Kushtia(DCKUSHTIA) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:  05.44.5000.000.002.11.0007.26.118. Apply via: https://dckushtia.teletalk.com.bd/dckushtia2026/.\n১৭২৫ সালে কুষ্টিয়া নাটোর জমিদারীর অধীনে ছিল এবং এর পরিচিতি আসে কান্ডানগর পরগণার রাজশাহী ফৌজদারীর সিভিল প্রশাসনের অন্তর্ভূক্তিতে। পরে বৃটিশ ইস্ট ইন্ডিয়া কোম্পানী ১৭৭৬ সালে কুষ্টিয়াকে যশোর জেলার অন্তর্ভূক্ত করে। কিন্তু ১৮২৮ সালে এটি পাবনা জেলার অন্তর্ভূক্ত হয়। ১৮৬১ সালে নীল বিদ্রোহের কারণে কুষ্টিয়া মহকুমা প্রতিষ্ঠা করা হয় এবং ১৮৭১ সালে কুমারখালী ও খো",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/339?jobId=15703",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797233301067.pdf",
-      "apply_url": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
-      "scan_id": "teletalk-15703",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15702",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Assistant Cum Computer Typist (অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক)",
-      "organization": "DC Office Chandpur ( DCCHANDPUR )",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-15",
-      "deadline_iso": "2027-01-15",
-      "days_left": 32,
-      "posted_at": "2026-12-17",
-      "vacancies": "04",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15702).\nOrganization: DC Office Chandpur ( DCCHANDPUR ) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No: 05.42.1300.000.027.01.0061.26-643. Apply via: https://dcchandpur.teletalk.com.bd/.\nNaming of Chandpur\nOnce upon a time, it is believed that folk-tale famous Chand Sawdagor with his seven commercial boats sailed here and his name contributes to the name of this land. Someone thinks that the name is derived from Chand Fakir of Purindapur (Koralia at present) mahalla of the town. During the ruling of BaroBhuiyan, this land was under",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 04",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/435?jobId=15702",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797222099755.pdf",
-      "apply_url": "https://dcchandpur.teletalk.com.bd/",
-      "scan_id": "teletalk-15702",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15700",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Security Guard (নিরাপত্তা প্রহরী)",
-      "organization": "DC Office Shariatpur(DCSHARIATPUR)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-04",
-      "deadline_iso": "2027-01-04",
-      "days_left": 21,
-      "posted_at": "2026-12-15",
-      "vacancies": "04",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15700).\nOrganization: DC Office Shariatpur(DCSHARIATPUR) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No: 05.30.8600.007.12.0089.26-380. Apply via: https://dcshariatpur.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 04",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1044?jobId=15700",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797221087454.pdf",
-      "apply_url": "https://dcshariatpur.teletalk.com.bd/",
-      "scan_id": "teletalk-15700",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15698",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Accounts Assistant (হিসাব সহকারী)",
-      "organization": "DC Office Shariatpur(DCSHARIATPUR)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-04",
-      "deadline_iso": "2027-01-04",
-      "days_left": 21,
-      "posted_at": "2026-12-15",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Banking & Finance"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15698).\nOrganization: DC Office Shariatpur(DCSHARIATPUR) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 05.30.8600.007.12.0089.26-380. Apply via: https://dcshariatpur.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1044?jobId=15698",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797220914929.pdf",
-      "apply_url": "https://dcshariatpur.teletalk.com.bd/",
-      "scan_id": "teletalk-15698",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15694",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Junior Assistant Manager (HR) (জুনিয়র অ্যাসিস্ট্যান্ট ম্যানেজার (এইচআর))",
-      "organization": "RPCL-NORINCO INTL POWER LIMITED (RNPL)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-13",
-      "deadline_iso": "2027-01-13",
-      "days_left": 30,
-      "posted_at": "2026-12-14",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15694).\nOrganization: RPCL-NORINCO INTL POWER LIMITED (RNPL) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: RNPL/1320/2026/2755. Apply via: https://rnpl.teletalk.com.bd/.\nName of the Project: Patuakhali 1320 (2x660) MW Coal Fired Thermal Power Plant\nProject Location: Mouza: Dhankhali, Nishanbaria, Londa; Union: Dhankhali; Upazilla: Kalapara; District: Patuakhali.\nCapacity: 1320 (2x660) MW\nProject Cost: USD 2.54 Billion\nDebt : Equity: 70:30\nRequired Land: 500 acres\nType of the Power Plant: Ultra Supercritical\nCooling",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/628?jobId=15694",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797217535146.pdf",
-      "apply_url": "https://rnpl.teletalk.com.bd/",
-      "scan_id": "teletalk-15694",
-      "http_verified": true,
       "live": true
     },
     {
@@ -525,7 +525,7 @@
       "salary_bdt_est": 20000,
       "deadline": "2026-12-21",
       "deadline_iso": "2026-12-21",
-      "days_left": 7,
+      "days_left": 6,
       "posted_at": "2026-11-21",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -547,6 +547,35 @@
       "scan_img": "assets/data/scans/bdjobs-1558734.jpg"
     },
     {
+      "id": "bdjobs-1568085",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Business Development Analyst - Night Shift",
+      "organization": "Apex Data Management & IT Ltd",
+      "location": "Banani",
+      "salary": "Tk. 40000 - 50000 (Monthly)",
+      "salary_bdt_est": 50000,
+      "deadline": "2027-01-14",
+      "deadline_iso": "2027-01-14",
+      "days_left": 30,
+      "posted_at": "2026-12-15",
+      "vacancies": "6",
+      "employment_type": "FullTime",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Build your career. Take ownership. Grow with Apex.\nApex DMIT Limited is hiring\nBusiness Development Analyst — Night Shift\nBanani, Dhaka | 6 vacancies | Full-time\nMonday–Friday | Saturday & Sunday off\nShifts: Male: 6 PM–3 AM and Female: 9 PM–6 AM\nYour work will matter.\nYou’ll support North American clients, coordinate with vendors and colleagues, keep work on schedule, resolve operational issues, and maintain accurate reports.\nWhat we’re looking for\nConfident spoken and written English.\nStrong attention to detail, computer skills, and follow-through.\nWillingness to learn, take feedback, and accept responsibility.\nBachelor’s degree, minimum CGPA 3.00, and combined SSC + HSC GPA of at least 9.00.\nFresh graduates and professionals with up to three years of relevant experience are welcome.\nWhat you can look forward to\nStructured learning and mentoring.\nMonthly travel allowance.\nTwo festival b",
+      "requirements": [
+        "NA"
+      ],
+      "url": "https://bdjobs.com/h/details/1568085?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1568085?ln=1",
+      "scan_id": "bdjobs-1568085",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/bdjobs-1568085.jpg"
+    },
+    {
       "id": "bdjobs-1560937",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -557,7 +586,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-24",
       "deadline_iso": "2026-12-24",
-      "days_left": 10,
+      "days_left": 9,
       "posted_at": "2026-11-26",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -586,7 +615,7 @@
       "salary_bdt_est": 20000,
       "deadline": "2027-01-06",
       "deadline_iso": "2027-01-06",
-      "days_left": 23,
+      "days_left": 22,
       "posted_at": "2026-12-07",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -616,7 +645,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2027-01-06",
       "deadline_iso": "2027-01-06",
-      "days_left": 23,
+      "days_left": 22,
       "posted_at": "2026-12-07",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -647,7 +676,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-25",
       "deadline_iso": "2026-12-25",
-      "days_left": 11,
+      "days_left": 10,
       "posted_at": "2026-12-14",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -678,7 +707,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2027-01-11",
       "deadline_iso": "2027-01-11",
-      "days_left": 28,
+      "days_left": 27,
       "posted_at": "2026-12-12",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -708,7 +737,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2027-01-05",
       "deadline_iso": "2027-01-05",
-      "days_left": 22,
+      "days_left": 21,
       "posted_at": "2026-12-06",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -729,35 +758,6 @@
       "scan_img": "assets/data/scans/bdjobs-1564332.jpg"
     },
     {
-      "id": "bdjobs-1560969",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Analyst, Business Intelligence",
-      "organization": "Gildan-G.A.B. Limited",
-      "location": "GULSHAN 2",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-26",
-      "deadline_iso": "2026-12-26",
-      "days_left": 12,
-      "posted_at": "2026-11-26",
-      "vacancies": "1",
-      "employment_type": "FullTime",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "As a Business intelligence analyst, you will be responsible of enterprise wide data and analytics solutions. You will be participating in design, development, documenting and testing of the BI solutions. You will be working closely with the internal business lines, IT functional business analysts and the BI development team. You will be responsible to supervise and ensure the quality of BI solutions. In this role, you will enforce the governance of the BI solutions portfolio.\nAnalyze and provide data management and data analysis solutions through visualization tools such as Tableau.\nSupport the core business processes, such as but not limited to: Sales, Marketing, Manufacturing and Finance.\nConvert business logic into code (SQL)\nCreate technical specification for data flow and transformation\nDocument solution design (architecture, schedule, monitoring, support, etc.)\nConduct reviews, wal",
-      "requirements": [
-        "Bachelor of Science (BSc)"
-      ],
-      "url": "https://bdjobs.com/h/details/1560969?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1560969?ln=1",
-      "scan_id": "bdjobs-1560969",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/bdjobs-1560969.jpg"
-    },
-    {
       "id": "bdjobs-1563002",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -768,7 +768,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-20",
       "deadline_iso": "2026-12-20",
-      "days_left": 6,
+      "days_left": 5,
       "posted_at": "2026-12-03",
       "vacancies": "6",
       "employment_type": "FullTime",
@@ -800,7 +800,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-28",
       "deadline_iso": "2026-12-28",
-      "days_left": 14,
+      "days_left": 13,
       "posted_at": "2026-12-13",
       "vacancies": "5",
       "employment_type": "Intern",
@@ -820,6 +820,35 @@
       "scan_img": "assets/data/scans/bdjobs-1566941.jpg"
     },
     {
+      "id": "bdjobs-1567812",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Management Trainee - Civil",
+      "organization": "GMS Composite Knitting Ind. Ltd.",
+      "location": "Gazipur",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 16,
+      "posted_at": "2026-12-14",
+      "vacancies": "2",
+      "employment_type": "FullTime",
+      "tracks": [
+        "MTO & Trainee"
+      ],
+      "description": "Assist in supervising daily civil construction, renovation, and maintenance activities.\nMonitor construction works, including reinforcement, shuttering, concrete casting, brickwork, plastering, and finishing.\nAssist in reviewing architectural and structural drawings and construction specifications.\nParticipate in factory building inspections and identify visible defects such as cracks, dampness, and water leakage.\nAssist in preparing BOQs, cost estimates, material requisitions, and contractor measurements.\nSupport quality control through material inspection and construction testing.\nLearn and assist in implementing BNBC 2020, RSC requirements, and structural safety-related CAPs.\nPrepare site inspection reports, daily progress reports, and technical documentation.\nCoordinate with contractors and relevant departments to ensure smooth execution of assigned works.\nFollow construction safety ",
+      "requirements": [
+        "Bachelor of Science (BSc) in Civil Engineering",
+        "B.Sc. in Civil Engineering from a recognized Public university On"
+      ],
+      "url": "https://bdjobs.com/h/details/1567812?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1567812?ln=1",
+      "scan_id": "bdjobs-1567812",
+      "http_verified": true,
+      "live": true
+    },
+    {
       "id": "bdjobs-1561218",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -830,7 +859,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-28",
       "deadline_iso": "2026-12-28",
-      "days_left": 14,
+      "days_left": 13,
       "posted_at": "2026-11-28",
       "vacancies": "20",
       "employment_type": "FullTime",
@@ -860,7 +889,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-17",
       "deadline_iso": "2026-12-17",
-      "days_left": 3,
+      "days_left": 2,
       "posted_at": "2026-11-17",
       "vacancies": "20",
       "employment_type": "FullTime",
@@ -891,7 +920,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-22",
       "deadline_iso": "2026-12-22",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-11-22",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -920,7 +949,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-17",
       "deadline_iso": "2026-12-17",
-      "days_left": 3,
+      "days_left": 2,
       "posted_at": "2026-11-17",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -949,7 +978,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-24",
       "deadline_iso": "2026-12-24",
-      "days_left": 10,
+      "days_left": 9,
       "posted_at": "2026-12-07",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -978,7 +1007,7 @@
       "salary_bdt_est": 27720,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 17,
+      "days_left": 16,
       "posted_at": "2026-12-06",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1006,7 +1035,7 @@
       "salary_bdt_est": 50000,
       "deadline": "2026-12-18",
       "deadline_iso": "2026-12-18",
-      "days_left": 4,
+      "days_left": 3,
       "posted_at": "2026-11-18",
       "vacancies": "10",
       "employment_type": "FullTime",
@@ -1036,7 +1065,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-20",
       "deadline_iso": "2026-12-20",
-      "days_left": 6,
+      "days_left": 5,
       "posted_at": "2026-12-05",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1065,7 +1094,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-18",
       "deadline_iso": "2026-12-18",
-      "days_left": 4,
+      "days_left": 3,
       "posted_at": "2026-11-19",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1094,7 +1123,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-18",
       "deadline_iso": "2026-12-18",
-      "days_left": 4,
+      "days_left": 3,
       "posted_at": "2026-11-19",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1123,7 +1152,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 17,
+      "days_left": 16,
       "posted_at": "2026-12-01",
       "vacancies": "2",
       "employment_type": "FullTime",
@@ -1145,34 +1174,6 @@
       "live": true
     },
     {
-      "id": "bdjobs-1567805",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Junior Research Associate",
-      "organization": "K. M. Hasan & Jurists",
-      "location": "Dhaka",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-24",
-      "deadline_iso": "2026-12-24",
-      "days_left": 10,
-      "posted_at": "2026-12-14",
-      "vacancies": "3",
-      "employment_type": "FullTime",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "“K. M. Hasan & Jurists – Legal Advice Centre”\nOne of the renowned corporate law chambers in the country, is seeking application from competent, dynamic, dedicated and self-motivated individuals to fill up the following position:\nMajor Responsibilities: The responsibility of the selected intern shall be as follows :\nTo prepare various kinds of legal drafts.\nTo conduct research as and when instructed.\nTo maintain regular reports on the cases.",
-      "requirements": [
-        "1 to 2 years"
-      ],
-      "url": "https://bdjobs.com/h/details/1567805?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1567805?ln=1",
-      "scan_id": "bdjobs-1567805",
-      "http_verified": true,
-      "live": true
-    },
-    {
       "id": "bdjobs-1567608",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -1183,7 +1184,7 @@
       "salary_bdt_est": 185000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 17,
+      "days_left": 16,
       "posted_at": "2026-12-14",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1214,7 +1215,7 @@
       "salary_bdt_est": 200000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 17,
+      "days_left": 16,
       "posted_at": "2026-12-01",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1233,6 +1234,35 @@
       "live": true
     },
     {
+      "id": "bdjobs-1559241",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Senior Manager (Research & Development)",
+      "organization": "A Group of Company",
+      "location": "Anywhere in Bangladesh",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2026-12-22",
+      "deadline_iso": "2026-12-22",
+      "days_left": 7,
+      "posted_at": "2026-11-22",
+      "vacancies": "1",
+      "employment_type": "FullTime",
+      "tracks": [
+        "Research & M&E",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Lead research, design, development, and innovation of LED lighting, switches, sockets, ceiling fans, electrical wires & cables, and other electrical products.\nDevelop new products and improve existing product designs, functionality, durability, safety, and cost efficiency.\nOversee product prototyping, technical testing, validation, and commercial production readiness.\nConduct competitor product benchmarking and market analysis, focusing on leading electrical and electronics brands in Bangladesh.\nDrive value engineering, product localization, raw material optimization, and manufacturing cost reduction without compromising quality.\nSupervise technical testing of LED performance, electrical safety, fan efficiency, switch/socket durability, and cable conductor resistance, insulation, and electrical properties.\nEnsure compliance with applicable BSTI, BDS, IEC, and other relevant national and ",
+      "requirements": [
+        "Bachelor of Science (BSc) in Electrical & Electronic Engineering"
+      ],
+      "url": "https://bdjobs.com/h/details/1559241?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1559241?ln=1",
+      "scan_id": "bdjobs-1559241",
+      "http_verified": true,
+      "live": true
+    },
+    {
       "id": "bdjobs-1558933",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -1243,7 +1273,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-18",
       "deadline_iso": "2026-12-18",
-      "days_left": 4,
+      "days_left": 3,
       "posted_at": "2026-11-21",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1262,6 +1292,98 @@
       "live": true
     },
     {
+      "id": "brac-3234",
+      "category": "BD Private",
+      "source": "BRAC Careers Live API",
+      "title": "Senior Officer, MIS and Data Analyst, Safeguarding and Grievance Management Department (SGMD)",
+      "organization": "BRAC Bangladesh",
+      "location": "Head Office",
+      "salary": "Negotiable",
+      "salary_bdt_est": 40000,
+      "deadline": "2026-12-26",
+      "deadline_iso": "2026-12-26",
+      "days_left": 11,
+      "posted_at": "2026-12-15",
+      "employment_type": "REGULAR",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "The purpose of this role is to ensure effective management, analysis and reporting of complaint-related data through a reliable and efficient complaint management system. The role generates timely, accurate and evidence-based reports, provides analytical insights for decision-making, and ensures data quality, confidentiality and continuous system improvement.",
+      "requirements": [
+        "• Computer literacy in MS Office and Excel",
+        "• SPSS (Statistical Package for the Social Sciences)",
+        "• Starter software",
+        "• Office management",
+        "• Excellent communication skills in Bangla and English",
+        "• PowerPoint presentation"
+      ],
+      "url": "https://careers.brac.net/jobs/senior-officer-mis-and-data-analyst-safeguarding-and-grievance-management-department-sgmd-3234",
+      "apply_url": "https://careers.brac.net/jobs/senior-officer-mis-and-data-analyst-safeguarding-and-grievance-management-department-sgmd-3234",
+      "scan_id": "brac-3234",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "brac-3233",
+      "category": "BD Private",
+      "source": "BRAC Careers Live API",
+      "title": "Office Assistant; Climate and Environmental Innovation Programme",
+      "organization": "BRAC Bangladesh",
+      "location": "Savar",
+      "salary": "Negotiable",
+      "salary_bdt_est": 40000,
+      "deadline": "2026-12-22",
+      "deadline_iso": "2026-12-22",
+      "days_left": 7,
+      "posted_at": "2026-12-15",
+      "employment_type": "PROJECT",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "To provide reliable day-to-day administrative, logistical, and record-keeping support for the office. She/he will support to smooth office operations, filing documentation, and logistical assistance for daily programme implementation related activities.",
+      "requirements": [
+        "●       Bangla communication verbal and written."
+      ],
+      "url": "https://careers.brac.net/jobs/office-assistant-climate-and-environmental-innovation-programme-3233",
+      "apply_url": "https://careers.brac.net/jobs/office-assistant-climate-and-environmental-innovation-programme-3233",
+      "scan_id": "brac-3233",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "brac-3232",
+      "category": "BD Private",
+      "source": "BRAC Careers Live API",
+      "title": "ETP Operator, BRAC Dairy and Food Project",
+      "organization": "BRAC Bangladesh",
+      "location": "BDFP Factory, Gazipur Sadar, Gazipur",
+      "salary": "Negotiable",
+      "salary_bdt_est": 40000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 16,
+      "posted_at": "2026-12-15",
+      "employment_type": "SERVICE",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "The role is responsible for maintaining required water quality standards, supporting preventive maintenance, and ensuring compliance with environmental, safety, and company regulations.",
+      "requirements": [
+        "Troubleshooting and minor repair",
+        "Record keeping and report preparation",
+        "Ability to manage multiple tasks with prioritizing deadlines and opportunities with flexibility",
+        "Good Communication and interpersonal skills",
+        "Analytical ability",
+        "problem solving and reporting",
+        "Self-motivated and people management skills"
+      ],
+      "url": "https://careers.brac.net/jobs/etp-operator-brac-dairy-and-food-project-3232",
+      "apply_url": "https://careers.brac.net/jobs/etp-operator-brac-dairy-and-food-project-3232",
+      "scan_id": "brac-3232",
+      "http_verified": true,
+      "live": true
+    },
+    {
       "id": "brac-3230",
       "category": "BD Private",
       "source": "BRAC Careers Live API",
@@ -1272,7 +1394,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-23",
       "deadline_iso": "2026-12-23",
-      "days_left": 9,
+      "days_left": 8,
       "posted_at": "2026-12-14",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1305,7 +1427,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-23",
       "deadline_iso": "2026-12-23",
-      "days_left": 9,
+      "days_left": 8,
       "posted_at": "2026-12-14",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1338,7 +1460,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-23",
       "deadline_iso": "2026-12-23",
-      "days_left": 9,
+      "days_left": 8,
       "posted_at": "2026-12-14",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1368,7 +1490,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-26",
       "deadline_iso": "2026-12-26",
-      "days_left": 12,
+      "days_left": 11,
       "posted_at": "2026-12-14",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1401,7 +1523,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-23",
       "deadline_iso": "2026-12-23",
-      "days_left": 9,
+      "days_left": 8,
       "posted_at": "2026-12-14",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1434,7 +1556,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-26",
       "deadline_iso": "2026-12-26",
-      "days_left": 12,
+      "days_left": 11,
       "posted_at": "2026-12-14",
       "employment_type": "SERVICE",
       "tracks": [
@@ -1466,7 +1588,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-19",
       "deadline_iso": "2026-12-19",
-      "days_left": 5,
+      "days_left": 4,
       "posted_at": "2026-12-13",
       "employment_type": "PROJECT",
       "tracks": [
@@ -1499,7 +1621,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-23",
       "deadline_iso": "2026-12-23",
-      "days_left": 9,
+      "days_left": 8,
       "posted_at": "2026-12-13",
       "employment_type": "SERVICE",
       "tracks": [
@@ -1528,7 +1650,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-26",
       "deadline_iso": "2026-12-26",
-      "days_left": 12,
+      "days_left": 11,
       "posted_at": "2026-12-13",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1560,7 +1682,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-22",
       "deadline_iso": "2026-12-22",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-13",
       "employment_type": "CONTRACT",
       "tracks": [
@@ -1593,7 +1715,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-20",
       "deadline_iso": "2026-12-20",
-      "days_left": 6,
+      "days_left": 5,
       "posted_at": "2026-12-09",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1627,7 +1749,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-20",
       "deadline_iso": "2026-12-20",
-      "days_left": 6,
+      "days_left": 5,
       "posted_at": "2026-12-09",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1655,7 +1777,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-19",
       "deadline_iso": "2026-12-19",
-      "days_left": 5,
+      "days_left": 4,
       "posted_at": "2026-12-09",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1688,7 +1810,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-20",
       "deadline_iso": "2026-12-20",
-      "days_left": 6,
+      "days_left": 5,
       "posted_at": "2026-12-09",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1722,7 +1844,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-20",
       "deadline_iso": "2026-12-20",
-      "days_left": 6,
+      "days_left": 5,
       "posted_at": "2026-12-09",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1755,7 +1877,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-16",
       "deadline_iso": "2026-12-16",
-      "days_left": 2,
+      "days_left": 1,
       "posted_at": "2026-12-07",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1788,7 +1910,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-16",
       "deadline_iso": "2026-12-16",
-      "days_left": 2,
+      "days_left": 1,
       "posted_at": "2026-12-06",
       "employment_type": "CONTRACT",
       "tracks": [
@@ -1821,7 +1943,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-18",
       "deadline_iso": "2026-12-18",
-      "days_left": 4,
+      "days_left": 3,
       "posted_at": "2026-12-06",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1851,7 +1973,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-15",
       "deadline_iso": "2026-12-15",
-      "days_left": 1,
+      "days_left": 0,
       "posted_at": "2026-12-06",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1880,7 +2002,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-15",
       "deadline_iso": "2026-12-15",
-      "days_left": 1,
+      "days_left": 0,
       "posted_at": "2026-12-06",
       "employment_type": "REGULAR",
       "tracks": [
@@ -2473,276 +2595,273 @@
       "live": true
     },
     {
-      "id": "arbeitnow-junior-artist-manager-influencer",
+      "id": "arbeitnow-remote-senior-talent-acquisition",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-      "organization": "Lionflence",
-      "location": "Mülheim",
+      "title": "Senior Talent Acquisition Manager (m/w/d)",
+      "organization": "Recare Deutschland GmbH",
+      "location": "Remote job",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-14",
-      "employment_type": "On-site",
+      "posted_at": "2026-12-15",
+      "employment_type": "Remote",
       "tracks": [
-        "Marketing (Non-Sales)"
+        "Data & Statistics"
       ],
-      "description": "Was wir Dir bieten:\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme)\nPerfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistmanager/in und für deine Artists\nEine verantwortungsvolle Position in einem engagierten Team\nEigenverantwortliches Arbeiten\nFreiraum zum aktiven Gestalten durch flache Hierarchien und flexible Strukturen\nEin vielseitiges, anspruchsvolles und spannendes Aufgabengebiet mit renommierten Kunden\nSo sieht Work-Life-Balance aus: 30 Tage Urlaub\nKonstruktives Feedback wird gerne gesehen\nUnsere Firmenkultur hat offene Türen & Ohren, coole Kolleg*innen und Spaß bei der Arbeit\nEin hochmotiviertes, leistungsfähiges Team, welches gemeinsam arbeitet - aber auch gerne gemeinsame Erfolge feiert.\nMitgestalten sta",
+      "description": "About Recare\nAs one of the leading German HealthTech companies, we are reshaping discharge management: technology-driven, patient-centred and free from bureaucracy. Besides our market-leading SaaS platform, we build AI solutions that radically simplify processes in hospitals and for aftercare providers, take load off healthcare professionals and put the focus back on patients. Today we connect two thirds of all German hospitals with more than 650 rehabilitation clinics and 25,000 nursing and homecare providers. We are around 100 people and growing, and we are looking for people with character who want to improve the healthcare system with us.\nWhat we offer\nPurposeful work: your work has a direct impact on patients, their families and healthcare professionals.\nFlat hierarchies, high performance and a team culture built on respect, loyalty and recognition.\nFlexibility: remote-friendly, fle",
       "requirements": [
-        "Social Media Manager"
+        "People & Culture",
+        "Remote"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-267224",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-267224",
-      "scan_id": "arbeitnow-junior-artist-manager-influencer",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-talent-acquisition-manager-berlin-324183",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-talent-acquisition-manager-berlin-324183",
+      "scan_id": "arbeitnow-remote-senior-talent-acquisition",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-artist-manager-influencer",
+      "id": "arbeitnow-fde-trainer-emea-germany-12914",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-      "organization": "Lionflence",
-      "location": "Mülheim",
+      "title": "FDE Trainer - EMEA",
+      "organization": "N8N",
+      "location": "Germany",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-14",
+      "posted_at": "2026-12-15",
       "employment_type": "On-site",
       "tracks": [
-        "Marketing (Non-Sales)"
+        "Data & Statistics"
       ],
-      "description": "Was wir Dir bieten:\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme)\nPerfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistmanager/in und für deine Artists\nEine verantwortungsvolle Position in einem engagierten Team\nEigenverantwortliches Arbeiten\nFreiraum zum aktiven Gestalten durch flache Hierarchien und flexible Strukturen\nEin vielseitiges, anspruchsvolles und spannendes Aufgabengebiet mit renommierten Kunden\nSo sieht Work-Life-Balance aus: 30 Tage Urlaub\nKonstruktives Feedback wird gerne gesehen\nUnsere Firmenkultur hat offene Türen & Ohren, coole Kolleg*innen und Spaß bei der Arbeit\nEin hochmotiviertes, leistungsfähiges Team, welches gemeinsam arbeitet - aber auch gerne gemeinsame Erfolge feiert.\nMitgestalten sta",
+      "description": "The AI orchestration of your wildest imagination.\nn8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact.\nSince our founding in 2019, we’ve grown into a diverse team of over 450 - working across Europe and the US, connected by a shared builder spirit and with our centre of gravity in Berlin. Along the way, we’ve:\nCultivated a community of more than 650,000 active developers and builders\nEarned 210K+ GitHub stars, making us one of the world’s Top 40 most popular projects\nBacked by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us ",
       "requirements": [
-        "Social Media Manager"
+        "Sales"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-42720",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-42720",
-      "scan_id": "arbeitnow-senior-artist-manager-influencer",
+      "url": "https://www.arbeitnow.com/jobs/companies/n8n/fde-trainer-emea-germany-12914",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/n8n/fde-trainer-emea-germany-12914",
+      "scan_id": "arbeitnow-fde-trainer-emea-germany-12914",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-artist-manager-influencer-manage",
+      "id": "arbeitnow-technical-support-engineer-berli",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Artist Manager / Influencer Manager (m/w/d)",
-      "organization": "Lionflence",
-      "location": "Mülheim",
+      "title": "Technical Support Engineer",
+      "organization": "Cribl",
+      "location": "Germany - Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-14",
+      "posted_at": "2026-12-15",
       "employment_type": "On-site",
       "tracks": [
-        "Marketing (Non-Sales)"
+        "Data & Statistics"
       ],
-      "description": "Was wir Dir bieten:\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme)\nPerfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistmanager/in und für deine Artists\nEine verantwortungsvolle Position in einem engagierten Team\nEigenverantwortliches Arbeiten\nFreiraum zum aktiven Gestalten durch flache Hierarchien und flexible Strukturen\nEin vielseitiges, anspruchsvolles und spannendes Aufgabengebiet mit renommierten Kunden\nSo sieht Work-Life-Balance aus: 30 Tage Urlaub\nKonstruktives Feedback wird gerne gesehen\nUnsere Firmenkultur hat offene Türen & Ohren, coole Kolleg*innen und Spaß bei der Arbeit\nEin hochmotiviertes, leistungsfähiges Team, welches gemeinsam arbeitet - aber auch gerne gemeinsame Erfolge feiert.\nMitgestalten sta",
+      "description": "Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what’s next.\nWe’re one of the fastest‑growing private companies and a leading player in a massive, fast‑moving market. With a global workforce, we’re remote‑first and grounded in a simple idea: software is a people business. Cribl is the place where curious, collaborative people can do their best work, grow fast, and bring their full selves to the herd.\nWhy You’ll Love This Role\nCribl is seeking Technical Support Engineers to ensure customer success by provi",
       "requirements": [
-        "Social Media Manager"
+        "All Departments"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-308194",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-308194",
-      "scan_id": "arbeitnow-artist-manager-influencer-manage",
+      "url": "https://www.arbeitnow.com/jobs/companies/cribl/technical-support-engineer-berlin-179688",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/cribl/technical-support-engineer-berlin-179688",
+      "scan_id": "arbeitnow-technical-support-engineer-berli",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-junior-artist-manager-influencer",
+      "id": "arbeitnow-staff-technical-support-engineer",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-      "organization": "Lionflence",
-      "location": "Berlin",
+      "title": "Staff Technical Support Engineer",
+      "organization": "Cribl",
+      "location": "Germany - Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-14",
+      "posted_at": "2026-12-15",
       "employment_type": "On-site",
       "tracks": [
-        "Marketing (Non-Sales)"
+        "Data & Statistics"
       ],
-      "description": "Was wir Dir bieten:\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme)\nPerfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistmanager/in und für deine Artists\nEine verantwortungsvolle Position in einem engagierten Team\nEigenverantwortliches Arbeiten\nFreiraum zum aktiven Gestalten durch flache Hierarchien und flexible Strukturen\nEin vielseitiges, anspruchsvolles und spannendes Aufgabengebiet mit renommierten Kunden\nSo sieht Work-Life-Balance aus: 30 Tage Urlaub\nKonstruktives Feedback wird gerne gesehen\nUnsere Firmenkultur hat offene Türen & Ohren, coole Kolleg*innen und Spaß bei der Arbeit\nEin hochmotiviertes, leistungsfähiges Team, welches gemeinsam arbeitet - aber auch gerne gemeinsame Erfolge feiert.\nMitgestalten sta",
+      "description": "Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what’s next.\nWe’re one of the fastest‑growing private companies and a leading player in a massive, fast‑moving market. With a global workforce, we’re remote‑first and grounded in a simple idea: software is a people business. Cribl is the place where curious, collaborative people can do their best work, grow fast, and bring their full selves to the herd.\nWhy You’ll Love This Role\nCribl is seeking Technical Support Engineers to ensure customer success by provi",
       "requirements": [
-        "Social Media Manager"
+        "All Departments"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-365846",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-365846",
-      "scan_id": "arbeitnow-junior-artist-manager-influencer",
+      "url": "https://www.arbeitnow.com/jobs/companies/cribl/staff-technical-support-engineer-berlin-260323",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/cribl/staff-technical-support-engineer-berlin-260323",
+      "scan_id": "arbeitnow-staff-technical-support-engineer",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-artist-manager-influencer-manage",
+      "id": "arbeitnow-commercial-counsel-europe-german",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Artist Manager / Influencer Manager (m/w/d)",
-      "organization": "Lionflence",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-14",
-      "employment_type": "On-site",
-      "tracks": [
-        "Marketing (Non-Sales)"
-      ],
-      "description": "Was wir Dir bieten:\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme)\nPerfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistmanager/in und für deine Artists\nEine verantwortungsvolle Position in einem engagierten Team\nEigenverantwortliches Arbeiten\nFreiraum zum aktiven Gestalten durch flache Hierarchien und flexible Strukturen\nEin vielseitiges, anspruchsvolles und spannendes Aufgabengebiet mit renommierten Kunden\nSo sieht Work-Life-Balance aus: 30 Tage Urlaub\nKonstruktives Feedback wird gerne gesehen\nUnsere Firmenkultur hat offene Türen & Ohren, coole Kolleg*innen und Spaß bei der Arbeit\nEin hochmotiviertes, leistungsfähiges Team, welches gemeinsam arbeitet - aber auch gerne gemeinsame Erfolge feiert.\nMitgestalten sta",
-      "requirements": [
-        "Social Media Manager"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-409993",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-409993",
-      "scan_id": "arbeitnow-artist-manager-influencer-manage",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-artist-manager-influencer",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-      "organization": "Lionflence",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-14",
-      "employment_type": "On-site",
-      "tracks": [
-        "Marketing (Non-Sales)"
-      ],
-      "description": "Was wir Dir bieten:\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer Marketing und den dazugehörigen Technologien (Software Systeme)\nPerfekt abgestimmte selbst entwickelte Softwaresysteme für dich als Artistmanager/in und für deine Artists\nEine verantwortungsvolle Position in einem engagierten Team\nEigenverantwortliches Arbeiten\nFreiraum zum aktiven Gestalten durch flache Hierarchien und flexible Strukturen\nEin vielseitiges, anspruchsvolles und spannendes Aufgabengebiet mit renommierten Kunden\nSo sieht Work-Life-Balance aus: 30 Tage Urlaub\nKonstruktives Feedback wird gerne gesehen\nUnsere Firmenkultur hat offene Türen & Ohren, coole Kolleg*innen und Spaß bei der Arbeit\nEin hochmotiviertes, leistungsfähiges Team, welches gemeinsam arbeitet - aber auch gerne gemeinsame Erfolge feiert.\nMitgestalten sta",
-      "requirements": [
-        "Social Media Manager"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-288068",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-288068",
-      "scan_id": "arbeitnow-senior-artist-manager-influencer",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-forward-deployed-ai-engineer-mul",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Forward Deployed AI Engineer (m/f/d) – Multi-Agent Systems & AI Venture Building",
-      "organization": "advanced engineering GmbH",
+      "title": "Commercial Counsel - Europe (Germany)",
+      "organization": "Cognition",
       "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-14",
+      "posted_at": "2026-12-15",
       "employment_type": "On-site",
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "Munich · Full-time · Permanent position with advanced engineering GmbH About the role\nFor a client in the automotive industry in Munich, we are looking for an AI engineer who thinks like a founder. The client's innovation unit runs an AI platform that collects ideas from across the company. The next step is a multi-agent system that takes each idea further, through evaluation, market and competitive analysis and a business case, until it becomes a validated venture. You would build this system and work closely with the people who use it. This is not a pure LLM development role. It sits at the intersection of agentic AI, business model innovation and venture building. What you would do\nDesign, build and run multi-agent systems based on LLMs that carry ideas from first concept to business case\nWork on site with the innovation team and business units, understand how they work and ship impro",
+      "description": "We are an applied AI lab building end-to-end software agents.\nWe're the makers of Devin, the first AI software engineer.\nOur team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.\nBuilding Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us. About the Role\nAs Commercial Counsel for EMEA, you will sit at the centre of a fast-moving commercial legal function, managing a high-volume workflow of complex negotiations across AI SaaS licensing, marketing, and partnership agreements. You will be a trusted advisor for enterprise-level deals,",
       "requirements": [
-        "Data Scientist"
+        "General & Administrative"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/forward-deployed-ai-engineer-multi-agent-systems-ai-venture-building-munich-491290",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/forward-deployed-ai-engineer-multi-agent-systems-ai-venture-building-munich-491290",
-      "scan_id": "arbeitnow-forward-deployed-ai-engineer-mul",
+      "url": "https://www.arbeitnow.com/jobs/companies/cognition/commercial-counsel-europe-germany-munich-79706",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/cognition/commercial-counsel-europe-germany-munich-79706",
+      "scan_id": "arbeitnow-commercial-counsel-europe-german",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-email-security-analyst-l1-tier-1",
+      "id": "arbeitnow-head-of-family-office-grafelfing",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Email Security Analyst (L1 / Tier-1 Triage)",
-      "organization": "xorlab AG",
-      "location": "Berlin",
+      "title": "Head of Family Office",
+      "organization": "futrue",
+      "location": "Gräfelfing/Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-14",
-      "employment_type": "Remote",
+      "posted_at": "2026-12-15",
+      "employment_type": "On-site",
       "tracks": [
-        "Banking & Finance",
-        "Data & Statistics"
+        "General Graduate Fit"
       ],
-      "description": "About the role\nWe are building a managed email security service that reviews user reported messages and determines whether they are malicious (phishing, malware, business email compromise, etc.) or legitimate. You will be part of a small, high-accountability team responsible for continuous coverage. Accuracy, speed and clear documentation matter more than volume. Key responsibilities\nReview and classify emails (and related artefacts) as malicious, suspicious or clean.\nAnalyse sender reputation, links, attachments and message content for indicators of compromise.\nUse available tools and playbooks to investigate borderline cases.\nDocument findings clearly and escalate true positives or complex cases according to defined procedures.\nFollow shift handover protocols so coverage remains continuous.\nContribute to improving detection on our customer instances.\nMaintain confidentiality of all cus",
+      "description": "Über uns\nFUTRUE ist mehr als eine international ausgerichtete Healthcare-Gruppe! Mit mittlerweile über 20 Unternehmen und mehr als 90 Arzneimittelzulassungen sind wir u.a. in den Bereichen Brain-Computer-Interfaces, Mikrobiomtherapie, innovative Schmerztherapien sowie chemiefreie Arzneimittel weltweit führend. Zahlreiche unserer Unternehmen, darunter z.B. FUTRUE Neurosciences, SYNformulas, Vertanical und PharmaSGP, gehören zu den weltweit am schnellsten wachsenden Healthcare-Unternehmen. Um diesen Erfolg fortzuführen, setzen wir auf eine neue Generation dynamischer Talente, die den Mut haben, ungewohnte Wege zu gehen. Unser Ziel, so vielen Menschen wie möglich ein neues Leben zu schenken!\nWillst Du die Zukunft mitgestalten? Dann bewirb Dich jetzt! Wir freuen uns darauf, Dich kennenzulernen.\nDeine Mission bei uns\nHier wartet kein Tagesablauf wie jeder andere. Du bist die Person, bei der a",
       "requirements": [
-        "Remote",
-        "IT Security"
+        "Assistance to the Management Board"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/xorlab-ag/email-security-analyst-l1-tier-1-triage-berlin-300885",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/xorlab-ag/email-security-analyst-l1-tier-1-triage-berlin-300885",
-      "scan_id": "arbeitnow-email-security-analyst-l1-tier-1",
+      "url": "https://www.arbeitnow.com/jobs/companies/futrue/head-of-family-office-grafelfing-280504",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/futrue/head-of-family-office-grafelfing-280504",
+      "scan_id": "arbeitnow-head-of-family-office-grafelfing",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-data-engineer-microsoft-f",
+      "id": "arbeitnow-junior-crm-manager-grafelfing-20",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Data Engineer Microsoft Fabric (m/w/d)",
-      "organization": "Power-Korn GmbH",
-      "location": "Siegburg",
+      "title": "(Junior) CRM Manager",
+      "organization": "futrue",
+      "location": "Gräfelfing/Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-14",
+      "posted_at": "2026-12-15",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Über uns\nFUTRUE ist mehr als eine international ausgerichtete Healthcare-Gruppe! Mit mittlerweile über 20 Unternehmen und mehr als 90 Arzneimittelzulassungen sind wir u.a. in den Bereichen Brain-Computer-Interfaces, Mikrobiomtherapie, innovative Schmerztherapien sowie chemiefreie Arzneimittel weltweit führend. Zahlreiche unserer Unternehmen, darunter z.B. FUTRUE Neurosciences, SYNformulas, Vertanical und PharmaSGP, gehören zu den weltweit am schnellsten wachsenden Healthcare-Unternehmen. Um diesen Erfolg fortzuführen, setzen wir auf eine neue Generation dynamischer Talente, die den Mut haben, ungewohnte Wege zu gehen. Unser Ziel, so vielen Menschen wie möglich ein neues Leben zu schenken!\nWillst Du die Zukunft mitgestalten? Dann bewirb Dich jetzt! Wir freuen uns darauf, Dich kennenzulernen.\nDeine Mission bei uns\nDu hast Spaß an technischen Themen und zeichnest Dich durch Deine Affinität ",
+      "requirements": [
+        "CRM Operations"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/futrue/junior-crm-manager-grafelfing-208832",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/futrue/junior-crm-manager-grafelfing-208832",
+      "scan_id": "arbeitnow-junior-crm-manager-grafelfing-20",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-manager-event-vertriebsinnendien",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Manager Event & Vertriebsinnendienst - Healthcare",
+      "organization": "futrue",
+      "location": "Gräfelfing/Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-15",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Über uns\nFUTRUE ist mehr als eine international ausgerichtete Healthcare-Gruppe! Mit mittlerweile über 20 Unternehmen und mehr als 90 Arzneimittelzulassungen sind wir u.a. in den Bereichen Brain-Computer-Interfaces, Mikrobiomtherapie, innovative Schmerztherapien sowie chemiefreie Arzneimittel weltweit führend. Zahlreiche unserer Unternehmen, darunter z.B. FUTRUE Neurosciences, SYNformulas, Vertanical und PharmaSGP, gehören zu den weltweit am schnellsten wachsenden Healthcare-Unternehmen. Um diesen Erfolg fortzuführen, setzen wir auf eine neue Generation dynamischer Talente, die den Mut haben, ungewohnte Wege zu gehen. Unser Ziel, so vielen Menschen wie möglich ein neues Leben zu schenken!\nWillst Du die Zukunft mitgestalten? Dann bewirb Dich jetzt! Wir freuen uns darauf, Dich kennenzulernen.\nDeine Mission bei uns\nBist Du ein echtes Organisationstalent, behältst auch bei parallelen Aufgabe",
+      "requirements": [
+        "Sales Excellence"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/futrue/manager-event-vertriebsinnendienst-healthcare-grafelfing-15403",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/futrue/manager-event-vertriebsinnendienst-healthcare-grafelfing-15403",
+      "scan_id": "arbeitnow-manager-event-vertriebsinnendien",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-software-engineer-fabrica",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Software Engineer – Fabrication Data Mining & Analysis Tools (m/f/d)",
+      "organization": "Qant",
+      "location": "Stuttgart",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-15",
       "employment_type": "On-site",
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "Über uns\nDie Power-Korn GmbH sitzt in Siegburg, zwischen Köln und Bonn. Wir bauen Datenplattformen mit Microsoft Fabric und entwickeln mit B1Hub ein eigenes Produkt: eine Analyseplattform für SAP Business One. Wir arbeiten gemeinsam im Büro in Siegburg. Bei uns verantwortest du Datenplattformen von der Architektur bis zum Betrieb, mit direktem Draht zum Kunden und zur Geschäftsführung. Aufgaben\nDeine Aufgaben\nArchitektur von Datenplattformen\nDu entwirfst Plattformen in Microsoft Fabric mit Lakehouse, Warehouse und OneLake.\nAufbau von Datenstrecken\nDu bringst Daten aus den Quellsystemen ins auswertbare Modell, mit Pipelines, Notebooks, SQL und PySpark.\nDatenmodellierung\nDu modellierst nach Kimball und lieferst das semantische Modell, auf dem die Berichte aufsetzen.\nBetrieb und Qualität\nDu sorgst für Berechtigungen, Tests, Monitoring, Performance und Kostenkontrolle.\nAutomatisierung\nDu aut",
+      "description": "About Q.ANT\nQ.ANT develops photonic processors that compute with light instead of electrons. Our technology is built on thin-film lithium niobate (TFLN) photonic integrated circuits (PICs). It promises faster and far more energy-efficient computing for AI and high-performance applications. Join our team and help shape the next generation of photonic computing.\nYour mission\nThe future of AI computing is light, not electrons.\nAt Q.ANT , we are building photonic processing systems that compute with light—delivering a scalable, energy-efficient alternative to transistor-based architectures for next-generation AI and high-performance computing.\nAs a Senior Software Engineer – Fabrication Data Mining & Analysis (m/f/d) , you will play a key role in transforming complex fabrication data into a living, scalable, and user-friendly data platform. Your work will directly support our photonics Integ",
       "requirements": [
-        "Data Processing",
-        "Data Engineer"
+        "CTO Office"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/power-korn-gmbh/senior-data-engineer-microsoft-fabric-siegburg-386868",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/power-korn-gmbh/senior-data-engineer-microsoft-fabric-siegburg-386868",
-      "scan_id": "arbeitnow-senior-data-engineer-microsoft-f",
+      "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-software-engineer-fabrication-data-mining-analysis-tools-stuttgart-395581",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/qant/senior-software-engineer-fabrication-data-mining-analysis-tools-stuttgart-395581",
+      "scan_id": "arbeitnow-senior-software-engineer-fabrica",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-e-commerce-manager-lead-e",
+      "id": "arbeitnow-senior-integrated-photonics-pack",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior E-Commerce Manager / Lead E-Commerce Shopware 6",
-      "organization": "raucherpause.de",
-      "location": "Berlin",
+      "title": "Senior Integrated Photonics Packaging Engineer (RF) (m/f/d)",
+      "organization": "Qant",
+      "location": "Stuttgart",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-14",
-      "employment_type": "Remote",
+      "posted_at": "2026-12-15",
+      "employment_type": "On-site",
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "Senior E-Commerce Manager / E-Commerce Lead – Shopware 6 (m/w/d) Über uns\nWir sind ein dynamisch wachsendes E-Commerce-Unternehmen im FMCG-Sektor mit einer modernen, hochautomatisierten Technologie- und Systemlandschaft. Unser Fokus liegt auf skalierbaren Geschäftsprozessen, datengetriebenen Entscheidungen und technologischer Innovation.\nZur weiteren Skalierung unseres Geschäfts suchen wir eine erfahrene Persönlichkeit, die unseren E-Commerce operativ, technologisch und strategisch weiterentwickelt. Deine Aufgaben\nEigenverantwortliche Betreuung und Weiterentwicklung unserer Shopware-6-Plattform\nManagement unserer E-Commerce-Systemlandschaft und Schnittstellen (ERP, CRM, Payment, Logistik, Loyalty)\nWeiterentwicklung von SEO, Conversion Rate und Customer Experience\nOptimierung und Automatisierung digitaler Geschäftsprozesse\nSteuerung von Entwicklern, Agenturen und Technologiepartnern\nVeran",
+      "description": "About Q.ANT\nQ.ANT develops photonic processors that compute with light instead of electrons. Our technology is built on thin-film lithium niobate (TFLN) photonic integrated circuits (PICs). It promises faster and far more energy-efficient computing for AI and high-performance applications. Join our team and help shape the next generation of photonic computing.\nYour mission\nThe future of AI computing is light, not electrons.\nAt Q.ANT, we are building photonic processing systems that compute with light - delivering a scalable, energy-efficient alternative to transistor based architectures for next-generation AI and high-performance computing.\nAs Senior Integrated Photonics Packaging Engineer (m/f/d) in our PIC OPS team, you will drive the transition of Q.ANT’s photonic computing technology from R&D prototypes to miniaturized, high-performance photonic modules. Focusing on RF and electro-op",
       "requirements": [
-        "Remote",
-        "Online Marketing"
+        "CTO Office"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/raucherpausede/senior-e-commerce-manager-lead-e-commerce-shopware-6-berlin-302037",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/raucherpausede/senior-e-commerce-manager-lead-e-commerce-shopware-6-berlin-302037",
-      "scan_id": "arbeitnow-senior-e-commerce-manager-lead-e",
+      "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-integrated-photonics-packaging-engineer-rf-stuttgart-6838",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/qant/senior-integrated-photonics-packaging-engineer-rf-stuttgart-6838",
+      "scan_id": "arbeitnow-senior-integrated-photonics-pack",
       "http_verified": true,
       "live": true
     }
