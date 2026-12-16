@@ -1,15 +1,47 @@
 {
-  "updated_at": "2026-12-16T07:38:33.166057+00:00",
+  "updated_at": "2026-12-16T18:41:42.515202+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
   "counts": {
     "bd_govt": 16,
     "bd_private": 47,
-    "international": 27,
-    "total": 90
+    "international": 28,
+    "total": 91
   },
   "jobs": [
+    {
+      "id": "teletalk-15794",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Driver (গাড়িচালক)",
+      "organization": "Bangladesh Bureau of Statistics(BBS)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 15,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15794).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15794",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797328859623.pdf",
+      "apply_url": "https://bbs.teletalk.com.bd/",
+      "scan_id": "teletalk-15794",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15794.jpg"
+    },
     {
       "id": "teletalk-15781",
       "category": "BD Government",
@@ -41,38 +73,6 @@
       "http_verified": true,
       "live": true,
       "scan_img": "assets/data/scans/teletalk-15781.jpg"
-    },
-    {
-      "id": "teletalk-15783",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Editing and Coding Assistant (এডিটিং এন্ড কোডিং অ্যাসিস্ট্যান্ট)",
-      "organization": "Bangladesh Bureau of Statistics(BBS)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 15,
-      "posted_at": "2026-12-17",
-      "vacancies": "04",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15783).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 04",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15783",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797328107481.pdf",
-      "apply_url": "https://bbs.teletalk.com.bd/",
-      "scan_id": "teletalk-15783",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15783.jpg"
     },
     {
       "id": "teletalk-15780",
@@ -910,6 +910,35 @@
       "live": true
     },
     {
+      "id": "bdjobs-1568310",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Management Trainee Officer - Export",
+      "organization": "RFL Group",
+      "location": "Kaliganj",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2027-01-15",
+      "deadline_iso": "2027-01-15",
+      "days_left": 30,
+      "posted_at": "2026-12-16",
+      "vacancies": "10",
+      "employment_type": "FullTime",
+      "tracks": [
+        "MTO & Trainee"
+      ],
+      "description": "Job Overview:\nPRAN-RFL Group, one of the largest and most diversified conglomerates in Bangladesh, is widely recognized for its legacy of excellence, innovation, and uncompromising commitment to quality. As part of our continued expansion in international markets, we are seeking dynamic, ambitious, and highly motivated individuals to join us as M anagement Trainee Officer – Export.\nThis role offers a valuable opportunity to gain hands-on experience in global trade operations, export management, and international market development, while contributing to the growing global footprint of one of Bangladesh’s leading business groups.\nJob Location: RFL Industrial Park, Gazipur\nThis position serves as a strong gateway for young professionals to build a solid foundation in international trade. The selected candidates will gain practical exposure to export documentation, international client coor",
+      "requirements": [
+        "MBA in Marketing, International Business, Finance & Banking, Mana",
+        "M.Sc. or B.Sc. in Engineering, Statistics, or Social Science grad"
+      ],
+      "url": "https://bdjobs.com/h/details/1568310?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1568310?ln=1",
+      "scan_id": "bdjobs-1568310",
+      "http_verified": true,
+      "live": true
+    },
+    {
       "id": "bdjobs-1559148",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -1259,34 +1288,6 @@
       "url": "https://bdjobs.com/h/details/1559241?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1559241?ln=1",
       "scan_id": "bdjobs-1559241",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "bdjobs-282998",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "পরিসংখ্যান সহকারী",
-      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
-      "location": "Dhaka",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 15,
-      "posted_at": "2026-12-15",
-      "vacancies": "1",
-      "employment_type": "FullTime",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "",
-      "requirements": [
-        "NA"
-      ],
-      "url": "https://bdjobs.com/h/details/282998?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/282998?ln=1",
-      "scan_id": "bdjobs-282998",
       "http_verified": true,
       "live": true
     },
@@ -2535,65 +2536,40 @@
       "live": true
     },
     {
-      "id": "arbeitnow-senior-creative-strategist-paid-",
+      "id": "arbeitnow-istqb-advanced-level-softwaretes",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Creative Strategist – Paid Social / Online Video (m/f/d)",
-      "organization": "autoscout24",
-      "location": "",
+      "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
+      "organization": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
+      "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
       "posted_at": "2026-12-16",
-      "employment_type": "On-site",
+      "employment_type": "Remote",
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "<p><strong><span data-contrast=\"auto\">A career driven by you.</span></strong><span data-contrast=\"auto\">&nbsp;Join AutoScout24 Group&nbsp;and experience life in the fast lane.&nbsp;We’re&nbsp;not just leading the market;&nbsp;we’re&nbsp;creating it.&nbsp;We’re&nbsp;constantly innovating,&nbsp;evolving&nbsp;and transforming things for our customers.&nbsp;We’re&nbsp;driven,&nbsp;ambitious&nbsp;and determined to do our best&nbsp;work,&nbsp;together. For a career that&nbsp;doesn’t&nbsp;stand still, where you can put your ideas in the driving seat and change the way the world moves, join our global community.&nbsp;&nbsp;&nbsp;</span><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">As&nbsp;</span><strong><span data-contrast=\"auto\">Senior Creative Strategist</span></strong><span data-contrast=\"auto\">, you will shape how our brand shows up across paid social, YouTube, cr",
+      "description": "Du übersetzt fachliche Anforderungen in durchdachte Testfälle und dokumentierst Fehler so, dass Entwicklungsteams direkt damit arbeiten können.\nDein Schwerpunkt liegt im fachlichen Systemtest von Webanwendungen . Der erste Einsatz ist in einem laufenden Projekt bei einem Energieversorger vorgesehen. Darüber hinaus bringst du deine Erfahrung in unterschiedliche Kundenprojekte ein.\nWichtig: Wir suchen gezielt Test-Engineers mit ISTQB Advanced Level Zertifizierung. Dabei übernimmst du folgende Aufgaben:\nDu leitest eigenständig Testfälle aus Fachkonzepten ab und baust passende Testdaten auf.\nDu prüfst fachliche Funktionen, Browserkompatibilität, Responsivität und Barrierefreiheit.\nDu dokumentierst Fehler reproduzierbar, hältst Tickets kontinuierlich aktuell und verfolgst die Behebung durch gezielte Nachtests.\nJe nach Erfahrung unterstützt du außerdem bei Schnittstellentests und begleitest Pe",
       "requirements": [
-        "Marketing & Communications"
+        "Remote",
+        "Quality Assurance",
+        "Inspection"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-creative-strategist-paid-social-online-video-70713",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-creative-strategist-paid-social-online-video-70713",
-      "scan_id": "arbeitnow-senior-creative-strategist-paid-",
+      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
+      "scan_id": "arbeitnow-istqb-advanced-level-softwaretes",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-engineering-manager-data-platfor",
+      "id": "arbeitnow-campaign-coordinatorin-influence",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Engineering Manager - Data Platform (m/f/d)",
-      "organization": "autoscout24",
-      "location": "",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-16",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "<p><span data-contrast=\"none\">At <strong>AutoScout24</strong>, our Data Platform Engineering team builds and operates the AWS-based platform that enables teams across the company to work with data independently. Built around Data Mesh principles, it provides the infrastructure, self-service tooling, and governance that allow domain teams to own and manage their data products.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:60,&quot;335559739&quot;:60}\">&nbsp;</span></p>\n<p>&nbsp;<br><span data-contrast=\"none\">As </span><strong><span data-contrast=\"none\">Engineering Manager</span></strong><span data-contrast=\"none\">, you'll lead the team responsible for developing and operating this platform. The role combines people leadership with strong technical involvement, from architecture and complex engineering problems to reliability, pe",
-      "requirements": [
-        "Data & Analytics"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/engineering-manager-data-platform-120158",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/autoscout24/engineering-manager-data-platform-120158",
-      "scan_id": "arbeitnow-engineering-manager-data-platfor",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-marketing-manager-brand-events-b",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Marketing Manager (Brand & Events)",
-      "organization": "Andercore",
+      "title": "Campaign Coordinator:in Influencer Marketing",
+      "organization": "rsa Media GmbH",
       "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2603,26 +2579,25 @@
       "posted_at": "2026-12-16",
       "employment_type": "On-site",
       "tracks": [
-        "Banking & Finance",
         "Marketing (Non-Sales)"
       ],
-      "description": "About Andercore\nAndercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry.\nIndustrial procurement is a €900B market in Europe alone and the largest manual market on earth. 95% of customers have no direct access to global supply chains. Materials pass through four or five intermediaries before they reach a site, and 40% of the margin evaporates on the way. For decades, the operating system of this industry was people: people to source, negotiate, finance, ship, and sell.\nWe built the alternative from scratch. We are the supplier. We buy from global sources and sell to European customers on our own account. Our AI runs the full trade: sourcing, quality, pricing, sales, logistics, credit, and",
+      "description": "Du bist im Social Web zu Hause und weißt, wie Creator:innen kommunizieren und was Briefings brauchen, damit sie funktionieren.\nDu hast ein Gespür dafür, welche Inhalte landen und warum, und kannst das in Worte fassen, die andere verstehen.\nDu willst nicht mehr nur recherchieren und vorbereiten, sondern direkt in der Umsetzung stecken. Mit echten Gesprächspartner:innen auf beiden Seiten, echten Deadlines und echter Verantwortung für das Ergebnis.\nWenn das so klingt wie dein nächster Schritt, bist du hier richtig. Aufgaben\nDu unterstützt die operative Umsetzung von Influencer-Marketing-Kampagnen mit klarem Fokus auf Creator-Kommunikation, Briefings und inhaltlicher Vorbereitung. Du arbeitest eng mit den Project Manager:innen zusammen und trägst dafür Verantwortung, dass Abläufe, Informationen und Materialien vollständig und strukturiert vorliegen.\nDie Rolle ist auf 12-24 Monate angelegt, m",
       "requirements": [
-        "CEO Office"
+        "Social Media Manager"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/andercore/marketing-manager-brand-events-berlin-224452",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/andercore/marketing-manager-brand-events-berlin-224452",
-      "scan_id": "arbeitnow-marketing-manager-brand-events-b",
+      "url": "https://www.arbeitnow.com/jobs/companies/rsa-media-gmbh/campaign-coordinatorin-influencer-marketing-berlin-316281",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/rsa-media-gmbh/campaign-coordinatorin-influencer-marketing-berlin-316281",
+      "scan_id": "arbeitnow-campaign-coordinatorin-influence",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-engineering-manager-control-low-",
+      "id": "arbeitnow-working-student-flight-software-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Engineering Manager – Control & Low-Level Software (m/f/d)",
-      "organization": "RobCo",
-      "location": "Munich",
+      "title": "Working Student – Flight Software Engineering (PX4 / Autopilot) (All Genders)",
+      "organization": "Skdse",
+      "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2631,25 +2606,25 @@
       "posted_at": "2026-12-16",
       "employment_type": "On-site",
       "tracks": [
-        "General Graduate Fit"
+        "Marketing (Non-Sales)"
       ],
-      "description": "About the Role at RobCo\nRobCo is building the category of Autonomous Industrial Robotics and we're doing it fast. We believe that automating the ordinary frees humans to do the extraordinary, and we're building the end-to-end robotics infrastructure to make that possible - hardware, software, and AI in one stack that just works.\nAt RobCo, we don’t just build robots, we are redefining the relationship between hardware and AI. Our end-to-end solutions seamlessly combine advanced, scalable industrial hardware with a central software suite powered by Physical AI to make manufacturing truly autonomous, efficient, and scalable. By delivering field-ready robotic solutions that just work, we empower industrial companies to automate without complexity and successfully solve the global labor shortage.\nAt RobCo, we automate the ordinary, so humans can do the extraordinary. To achieve this, we are l",
+      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
       "requirements": [
         "Engineering"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/robco/engineering-manager-control-low-level-software-munich-302280",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/robco/engineering-manager-control-low-level-software-munich-302280",
-      "scan_id": "arbeitnow-engineering-manager-control-low-",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/working-student-flight-software-engineering-px4-autopilot-all-genders-88403",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/working-student-flight-software-engineering-px4-autopilot-all-genders-88403",
+      "scan_id": "arbeitnow-working-student-flight-software-",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-founding-account-executive-dach-",
+      "id": "arbeitnow-senior-cloud-engineer-all-gender",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Founding Account Executive (DACH)",
-      "organization": "Condukt",
-      "location": "Germany",
+      "title": "Senior Cloud Engineer (All genders)",
+      "organization": "Skdse",
+      "location": "Munich, Bavaria",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2658,25 +2633,24 @@
       "posted_at": "2026-12-16",
       "employment_type": "On-site",
       "tracks": [
-        "Banking & Finance",
-        "Data & Statistics"
+        "Marketing (Non-Sales)"
       ],
-      "description": "About Us\nCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity.\nAlways-on and policy-aware, Condukt enables financial institutions and fintechs to gain actionable insights into business verification - unlocking growth, increasing efficiency, and strengthening compliance.\nWe were founded by former operators and builders with deep experience in banking, payments, and lending. Today, our team spans across London and Porto, bringing together engineers, product owners, and operators from companies like Revolut, Meta, Block (Square), SumUp, American Express, Yandex, Taktile, Vertice, and OakNorth.\nTrusted by leading regulated entities, including Wise, Tide, Mollie, Shift4, Flatpay, and myPOS, Condukt is backed by top investors, including Lightspeed Venture Partners and MMC Ventures.\nPosition Overv",
+      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
       "requirements": [
-        "GTM"
+        "Corporate IT"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-69442",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-69442",
-      "scan_id": "arbeitnow-founding-account-executive-dach-",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-cloud-engineer-all-genders-munich-bavaria-11908",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-cloud-engineer-all-genders-munich-bavaria-11908",
+      "scan_id": "arbeitnow-senior-cloud-engineer-all-gender",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-growth-lead-berlin-269691",
+      "id": "arbeitnow-flight-test-engineer-all-genders",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Growth Lead",
-      "organization": "Zelara.ai",
+      "title": "Flight Test Engineer (All genders)",
+      "organization": "Skdse",
       "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2688,76 +2662,22 @@
       "tracks": [
         "Marketing (Non-Sales)"
       ],
-      "description": "Why Zelara, why now\nLifecycle marketing still runs on static campaigns and broad segments. Zelara is agentic lifecycle marketing that improves with every interaction. It decides the next best message for each customer, on the CRM stack a brand already uses.\nbunq and other B2C brands run Zelara in production. With bunq: +7.4% activation and +66% reactivation uplift vs. a control group. We raised a €3M pre-seed and need someone who turns interest into a steady flow of leads.\nThe role\nYou are Zelara's first growth hire, and you build the top of the funnel yourself. One number matters most: Qualified leads that sales is excited to talk to.\nThere's no playbook and no team to hand work to. You pick the channels, run the events, write the copy, set up the tools and ship, with the founders and the other GTM leads beside you. You'll build it AI-native from day one, so one person ships like a team",
+      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
       "requirements": [
-        "GTM"
+        "OWE-Q"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/zelaraai/growth-lead-berlin-269691",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/zelaraai/growth-lead-berlin-269691",
-      "scan_id": "arbeitnow-growth-lead-berlin-269691",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/flight-test-engineer-all-genders-berlin-343163",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/flight-test-engineer-all-genders-berlin-343163",
+      "scan_id": "arbeitnow-flight-test-engineer-all-genders",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-projektmanagerin-kommunikation-k",
+      "id": "arbeitnow-devops-engineer-all-genders-berl",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Projektmanager:in Kommunikation & KI (m/w/d)",
-      "organization": "Spotlight Marketing GmbH",
-      "location": "Leverkusen",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-16",
-      "employment_type": "On-site",
-      "tracks": [
-        "Marketing (Non-Sales)"
-      ],
-      "description": "Spotlight Marketing GmbH, Leverkusen / hybrid, Vollzeit, Festanstellung\nSpotlight ist eine Agentur für Kampagnen, Content und Online-Schulungen. Wir arbeiten für Marken und Unternehmen genauso wie für öffentliche Einrichtungen, und wir setzen dabei konsequent auf KI. Für unser Wachstum suchen wir eine Person, die gern Verantwortung übernimmt und Dinge schnell und sauber umsetzt. Deine Aufgaben\nProjekte steuern und Ansprechperson für unsere Kunden sein: Abstimmungen, Freigaben, Termine\nAngebote, Konzepte und Präsentationen erstellen, auch für Ausschreibungen\nErgebnisse präsentieren, online und vor Ort\nUmsetzung mit KI-Unterstützung: Websites (WordPress), Newsletter, Grafik, Social Media\nNeue Aufträge mit uns aufspüren und gewinnen Dein Profil\nDu nutzt KI-Tools wie Claude oder ChatGPT selbstverständlich im Arbeitsalltag\nDu trittst sicher auf und präsentierst gern\nSehr gutes Deutsch in Wort",
-      "requirements": [
-        "Marketing and Communication"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/spotlight-marketing-gmbh/projektmanagerin-kommunikation-ki-leverkusen-351339",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/spotlight-marketing-gmbh/projektmanagerin-kommunikation-ki-leverkusen-351339",
-      "scan_id": "arbeitnow-projektmanagerin-kommunikation-k",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-ai-specialist-ki-agenten-automat",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "AI Specialist (m/w/d) – KI-Agenten & Automatisierung",
-      "organization": "The Good Caf GmbH",
-      "location": "Erfurt",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-16",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "NO COFFEE macht entkoffeinierten Kaffee, der schmeckt: ausschließlich mit Wasser entkoffeiniert, ausschließlich Bio-Arabica. Seit 2020 wachsen wir von Erfurt aus, ohne Investoren, mit einem kleinen Team und kurzen Wegen. Unser Kaffee geht an Endkunden über unseren eigenen Shop, über Amazon, in den Handel und an Bio-Großhändler. Und wir setzen KI nicht als Buzzword ein, sondern als täglichen Hebel.\nFür unser wachsendes AI-Team suchen wir dich: jemanden, der aus Ideen laufende Systeme baut.\nDeine Aufgaben\nDu baust KI-Agenten und Automatisierungen, die dem Team spürbar Arbeit abnehmen, zum Beispiel im Kundenservice, bei Retouren und Bestellabwicklung, im Marketing und im Reporting.\nDu entwickelst Workflows mit n8n und Claude und bindest über APIs und MCP unsere Systeme an: Shop, Lager und Logistik, CRM, Support und Werbekanäle.\nDu übersetzt Prozesse aus den Fachbereichen in stabile, dokumen",
-      "requirements": [
-        "Data Scientist"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/the-good-caf-gmbh/ai-specialist-ki-agenten-automatisierung-erfurt-461020",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/the-good-caf-gmbh/ai-specialist-ki-agenten-automatisierung-erfurt-461020",
-      "scan_id": "arbeitnow-ai-specialist-ki-agenten-automat",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-account-executive-berlin-400312",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Account Executive",
-      "organization": "airbnb",
+      "title": "DevOps Engineer (All genders)",
+      "organization": "Skdse",
       "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2767,16 +2687,128 @@
       "posted_at": "2026-12-16",
       "employment_type": "On-site",
       "tracks": [
-        "Banking & Finance",
         "Marketing (Non-Sales)"
       ],
-      "description": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><p><strong>The Community You Will Join:&nbsp;</strong></p>\n<p>The team is a fun, fast-growing group leading Airbnb's expansion. Operating with an entrepreneurial spirit, this team combines the simplicity, product excellence, and guest-centered ethos that define Airbnb. Its mission is to deliver the smoothest, most intuitive booking experience for guests, while helping hosts easily drive incremental bookings so they",
+      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
       "requirements": [
-        "Geos"
+        "Corp IT Core"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/airbnb/account-executive-berlin-400312",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/airbnb/account-executive-berlin-400312",
-      "scan_id": "arbeitnow-account-executive-berlin-400312",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/devops-engineer-all-genders-berlin-496169",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/devops-engineer-all-genders-berlin-496169",
+      "scan_id": "arbeitnow-devops-engineer-all-genders-berl",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-data-engineer-all-genders-munich",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Data Engineer (All Genders)",
+      "organization": "Skdse",
+      "location": "Munich, Bavaria",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-16",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
+      "requirements": [
+        "Flight Science"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/data-engineer-all-genders-munich-bavaria-433598",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/data-engineer-all-genders-munich-bavaria-433598",
+      "scan_id": "arbeitnow-data-engineer-all-genders-munich",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-partner-investment-media-",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Partner Investment - Media Investment (Mensch)",
+      "organization": "wppmedia",
+      "location": "Dusseldorf",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-16",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "<div class=\"content-intro\"><p><strong>About WPP Media</strong></p>\n<p>WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. </p>\n<p>WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working.</p>\n<p>For more information, visit <a href=\"wppmedia.com\">wppmedia.com</a>.</p></div><h2>Das bieten wir dir:</h2>\n<ul>\n<li><strong>Work-Life-Balance</strong>: Dank flexibler Arbeitszeiten mit Schwerpunkt auf dem persönlichen Aust",
+      "requirements": [
+        "Operations"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-partner-investment-media-investment-mensch-dusseldorf-304337",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-partner-investment-media-investment-mensch-dusseldorf-304337",
+      "scan_id": "arbeitnow-senior-partner-investment-media-",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-mediaberater-mensch-finan",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Mediaberater (Mensch) Finance",
+      "organization": "wppmedia",
+      "location": "Frankfurt",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-16",
+      "employment_type": "On-site",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "<div class=\"content-intro\"><p><strong>About WPP Media</strong></p>\n<p>WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. </p>\n<p>WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working.</p>\n<p>For more information, visit <a href=\"wppmedia.com\">wppmedia.com</a>.</p></div><p>Die Brand Mindshare steht für Good Growth. Als Wachstumsarchitekten fördern wir ein nachhaltiges Wachstum, das Menschen, Planeten und Geschäf",
+      "requirements": [
+        "Client Teams"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-mediaberater-mensch-finance-frankfurt-102547",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-mediaberater-mensch-finance-frankfurt-102547",
+      "scan_id": "arbeitnow-senior-mediaberater-mensch-finan",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-consultant-media-mensch-d",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Consultant Media (Mensch)",
+      "organization": "wppmedia",
+      "location": "Dusseldorf",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-16",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "<div class=\"content-intro\"><p><strong>About WPP Media</strong></p>\n<p>WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. </p>\n<p>WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clients see exactly where, how, and why their media investment is working.</p>\n<p>For more information, visit <a href=\"wppmedia.com\">wppmedia.com</a>.</p></div><p>Bei der Brand Wavemaker fördern wir das Wachstum unserer Kunden, indem wir Entscheidungen und Erlebnisse der Verbraucher durch Medien, Inhalt",
+      "requirements": [
+        "Client Teams"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-consultant-media-mensch-dusseldorf-224968",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-consultant-media-mensch-dusseldorf-224968",
+      "scan_id": "arbeitnow-senior-consultant-media-mensch-d",
       "http_verified": true,
       "live": true
     }

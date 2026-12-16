@@ -1,8 +1,57 @@
 {
-  "updated_at": "2026-12-16T07:38:33.166057+00:00",
+  "updated_at": "2026-12-16T18:41:42.515202+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "items": [
+    {
+      "id": "oc-28025",
+      "program": "World Press Institute Fellowship 2027 in USA (Fully Funded)",
+      "country": "USA",
+      "degree": "Master's / PhD / Research",
+      "moi_accepted": "Check Portal",
+      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
+      "deadline": "15th February 2027",
+      "deadline_iso": "2027-02-15",
+      "days_left": 61,
+      "published_date": "2026-12-16",
+      "timing_advice": "Applications are now open for the World Press Institute Fellowship 2027 in the USA. The fellowship invites professional journalists from all around the world to explore American media, culture, politics, and current affairs. The World Press",
+      "funding": "See Live Call (Official Portal Terms)",
+      "required_docs": [
+        "Transcript & Provisional Cert",
+        "Official English MOI / Test",
+        "CV & Motivation Letter"
+      ],
+      "url": "https://worldpressinstitute.org/fellowships/#next",
+      "source_article_url": "https://opportunitiescorners.com/world-press-institute-fellowship-2027/",
+      "scan_id": "oc-28025",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/oc-28025.jpg"
+    },
+    {
+      "id": "oc-28022",
+      "program": "Aalto University Excellence Scholarship 2027 (Study in Finland)",
+      "country": "International",
+      "degree": "Master's / PhD / Research",
+      "moi_accepted": "Check Portal",
+      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
+      "deadline": "5 January 2027",
+      "deadline_iso": "2027-01-05",
+      "days_left": 20,
+      "published_date": "2026-12-16",
+      "timing_advice": "Applications are now open for the Aalto University Excellence Scholarship 2027 in Finland. International students worldwide can apply for admission to Aalto University’s two-year master’s degree programmes for the autumn 2027 intake. Aalto ",
+      "funding": "See Live Call (Official Portal Terms)",
+      "required_docs": [
+        "Academic Transcript & Provisional Cert",
+        "SOP / Study Plan"
+      ],
+      "url": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes",
+      "source_article_url": "https://opportunitiescorners.com/aalto-university-excellence-scholarship/",
+      "scan_id": "oc-28022",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/oc-28022.jpg"
+    },
     {
       "id": "oc-28016",
       "program": "M3 Fellowship 2027 in London, UK (Fully Funded)",
@@ -172,8 +221,7 @@
       "source_article_url": "https://opportunitiescorners.com/global-youth-convention-2027-in-germany/",
       "scan_id": "oc-27974",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/oc-27974.jpg"
+      "live": true
     },
     {
       "id": "oc-27969",
@@ -197,8 +245,7 @@
       "source_article_url": "https://opportunitiescorners.com/gcf-internship-2027-south-korea/",
       "scan_id": "oc-27969",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/oc-27969.jpg"
+      "live": true
     },
     {
       "id": "oc-27958",
@@ -244,28 +291,6 @@
       "url": "https://woven.toyota/en/careers/internship/",
       "source_article_url": "https://opportunitiescorners.com/woven-toyota-japan-internship-2027/",
       "scan_id": "oc-27951",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "oc-27926",
-      "program": "List of Summer Programs in Japan for 2027 (Fully Funded)",
-      "country": "Japan",
-      "degree": "Fellowship / Summer Research",
-      "moi_accepted": "IELTS / MOI (Check Dept)",
-      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
-      "deadline": "Each Program has its deadline",
-      "deadline_iso": "",
-      "days_left": null,
-      "published_date": "2026-12-05",
-      "timing_advice": "Whether you are looking for a Summer Internship or Summer Camps, or are thinking of being a Part of a Program that can change your life. Japan has everything to offer. I have prepared a List of Summer Programs in Japan for 2027. These Progr",
-      "funding": "See Live Call (Official Portal Terms)",
-      "required_docs": [
-        "IELTS / Language Proof"
-      ],
-      "url": "https://opportunitiescorners.com/list-of-summer-programs-in-japan-2027/",
-      "source_article_url": "https://opportunitiescorners.com/list-of-summer-programs-in-japan-2027/",
-      "scan_id": "oc-27926",
       "http_verified": true,
       "live": true
     },
