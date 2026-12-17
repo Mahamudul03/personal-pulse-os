@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:19:19.690703+00:00",
+  "updated_at": "2026-12-17T10:49:07.508440+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "items": [
@@ -268,29 +268,6 @@
       "url": "https://www.isdb.org/scholarships",
       "source_article_url": "https://opportunitiescorners.com/islamic-development-bank-isdb-scholarship-2027/",
       "scan_id": "oc-27958",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "oc-27951",
-      "program": "Woven Toyota Japan Internship 2027 (Fully Funded)",
-      "country": "Japan",
-      "degree": "Fellowship / Summer Research",
-      "moi_accepted": "IELTS / MOI (Check Dept)",
-      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
-      "deadline": "1 February 2027",
-      "deadline_iso": "2027-02-01",
-      "days_left": 46,
-      "published_date": "2026-12-06",
-      "timing_advice": "Applications are open for the Woven Toyota Japan Internship 2027. It is a Fully Funded International Internship in Japan for International and Japanese students. The Internship is open to currently enrolled Bachelor’s, Master’s, and PhD stu",
-      "funding": "See Live Call (Official Portal Terms)",
-      "required_docs": [
-        "IELTS / Language Proof",
-        "Academic CV"
-      ],
-      "url": "https://woven.toyota/en/careers/internship/",
-      "source_article_url": "https://opportunitiescorners.com/woven-toyota-japan-internship-2027/",
-      "scan_id": "oc-27951",
       "http_verified": true,
       "live": true
     },

@@ -1,15 +1,271 @@
 {
-  "updated_at": "2026-12-17T01:19:19.690703+00:00",
+  "updated_at": "2026-12-17T10:49:07.508440+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
   "counts": {
     "bd_govt": 16,
-    "bd_private": 45,
+    "bd_private": 47,
     "international": 28,
-    "total": 89
+    "total": 91
   },
   "jobs": [
+    {
+      "id": "teletalk-15653",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Cashier (ক্যাশিয়ার)",
+      "organization": "Anti-Corruption Commission(ACC)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 14,
+      "posted_at": "2026-12-09",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15653).\nOrganization: Anti-Corruption Commission(ACC) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:  04.01.0000.104.99.009.26.50117. Apply via: https://acc.teletalk.com.bd/acc_2026/.\nCommission comprises of one Chairman and two Commissioners. Presently, Ex Sr. Secretary of the Government Mr. Mohammad Moinuddin Abdullah holds the post of the Chairman while the two Commissioners are Ex Distrct Judge Mr Md Jahurul Haque and Ex Senior Secretary to the Government Dr Md Mozammel Haque Khan. The chairman presides over all the meetings",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15653",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1796696735966.pdf",
+      "apply_url": "https://acc.teletalk.com.bd/acc_2026/",
+      "scan_id": "teletalk-15653",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15653.jpg"
+    },
+    {
+      "id": "teletalk-15652",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Data Entry/Control Operator (ডাটা এন্ট্রি/কন্ট্রোল অপারেটর)",
+      "organization": "Anti-Corruption Commission(ACC)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 14,
+      "posted_at": "2026-12-09",
+      "vacancies": "120",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15652).\nOrganization: Anti-Corruption Commission(ACC) | Vacancies: 120 | Age: 18-32.\nMemo / Circular No:  04.01.0000.104.99.009.26.50117. Apply via: https://acc.teletalk.com.bd/acc_2026/.\nCommission comprises of one Chairman and two Commissioners. Presently, Ex Sr. Secretary of the Government Mr. Mohammad Moinuddin Abdullah holds the post of the Chairman while the two Commissioners are Ex Distrct Judge Mr Md Jahurul Haque and Ex Senior Secretary to the Government Dr Md Mozammel Haque Khan. The chairman presides over all the meetings",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 120",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15652",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1796696671735.pdf",
+      "apply_url": "https://acc.teletalk.com.bd/acc_2026/",
+      "scan_id": "teletalk-15652",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15652.jpg"
+    },
+    {
+      "id": "teletalk-15828",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Office Assistant-cum-Computer Typist (অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক)",
+      "organization": "Ministry of Religious Affairs (MORA)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-10",
+      "deadline_iso": "2027-01-10",
+      "days_left": 24,
+      "posted_at": "2026-12-20",
+      "vacancies": "04",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15828).\nOrganization: Ministry of Religious Affairs (MORA) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No: 16.00.0000.001.18.018.26.1471. Apply via: https://mora.teletalk.com.bd/.\nWelcome to the official website of Ministry of Religious Affairs.After the independence of Bangladesh, Religious Affairs activities started under Ministry of Education. Then, the Ministry was under the Ministry of Sports, Culture and Religion. In January 25, 1980 Ministry of Religious Affairs started as a separate Ministry of the Government of the ",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 04",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/480?jobId=15828",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797492416728.pdf",
+      "apply_url": "https://mora.teletalk.com.bd/",
+      "scan_id": "teletalk-15828",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15828.jpg"
+    },
+    {
+      "id": "teletalk-15829",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Office Assistant (অফিস সহায়ক)",
+      "organization": "Ministry of Religious Affairs (MORA)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-10",
+      "deadline_iso": "2027-01-10",
+      "days_left": 24,
+      "posted_at": "2026-12-20",
+      "vacancies": "06",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15829).\nOrganization: Ministry of Religious Affairs (MORA) | Vacancies: 06 | Age: 18-32.\nMemo / Circular No:  16.00.0000.001.18.018.26.1471. Apply via: https://mora.teletalk.com.bd/.\nWelcome to the official website of Ministry of Religious Affairs.After the independence of Bangladesh, Religious Affairs activities started under Ministry of Education. Then, the Ministry was under the Ministry of Sports, Culture and Religion. In January 25, 1980 Ministry of Religious Affairs started as a separate Ministry of the Government of the ",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 06",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/480?jobId=15829",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797492495623.pdf",
+      "apply_url": "https://mora.teletalk.com.bd/",
+      "scan_id": "teletalk-15829",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15829.jpg"
+    },
+    {
+      "id": "teletalk-15819",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Computer Operator ((কম্পিউটার অপারেটর))",
+      "organization": "Civil Surgeon Office, Jashore(CSJASHORE)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 14,
+      "posted_at": "2026-12-17",
+      "vacancies": "03",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15819).\nOrganization: Civil Surgeon Office, Jashore(CSJASHORE) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No: CSJ/PROSHA-1/TRITTIO CHOTURTHA SRENI NIYOUG/2026/3583. Apply via: http://csjashore.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 03",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15819",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797482990420.pdf",
+      "apply_url": "http://csjashore.teletalk.com.bd/",
+      "scan_id": "teletalk-15819",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15819.jpg"
+    },
+    {
+      "id": "teletalk-15821",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Statistician ((পরিসংখ্যানবিদ))",
+      "organization": "Civil Surgeon Office, Jashore(CSJASHORE)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 14,
+      "posted_at": "2026-12-17",
+      "vacancies": "03",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15821).\nOrganization: Civil Surgeon Office, Jashore(CSJASHORE) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No: CSJ/PROSHA-1/TRITTIO CHOTURTHA SRENI NIYOUG/2026/3583. Apply via: http://csjashore.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 03",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15821",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797483127654.pdf",
+      "apply_url": "http://csjashore.teletalk.com.bd/",
+      "scan_id": "teletalk-15821",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15821.jpg"
+    },
+    {
+      "id": "teletalk-15800",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Steno-Typist-cum-Computer Operator (সাঁট-মুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর)",
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-06",
+      "deadline_iso": "2027-01-06",
+      "days_left": 20,
+      "posted_at": "2026-12-17",
+      "vacancies": "02",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15800).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 02 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 02",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15800",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797480468996.pdf",
+      "apply_url": "https://gsb.teletalk.com.bd/",
+      "scan_id": "teletalk-15800",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15800.jpg"
+    },
+    {
+      "id": "teletalk-15801",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Geophysical Assistant (ভূপদার্থিক সহকারী)",
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-06",
+      "deadline_iso": "2027-01-06",
+      "days_left": 20,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15801).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15801",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797480604391.pdf",
+      "apply_url": "https://gsb.teletalk.com.bd/",
+      "scan_id": "teletalk-15801",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15801.jpg"
+    },
     {
       "id": "teletalk-15794",
       "category": "BD Government",
@@ -39,8 +295,7 @@
       "apply_url": "https://bbs.teletalk.com.bd/",
       "scan_id": "teletalk-15794",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15794.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15781",
@@ -71,8 +326,7 @@
       "apply_url": "https://bbs.teletalk.com.bd/",
       "scan_id": "teletalk-15781",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15781.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15780",
@@ -103,8 +357,7 @@
       "apply_url": "https://spmanikganj.teletalk.com.bd/",
       "scan_id": "teletalk-15780",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15780.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15779",
@@ -135,8 +388,7 @@
       "apply_url": "https://spmanikganj.teletalk.com.bd/",
       "scan_id": "teletalk-15779",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15779.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15776",
@@ -167,8 +419,7 @@
       "apply_url": "https://sbc.teletalk.com.bd/",
       "scan_id": "teletalk-15776",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15776.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15778",
@@ -199,8 +450,7 @@
       "apply_url": "https://sbc.teletalk.com.bd/",
       "scan_id": "teletalk-15778",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15778.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15757",
@@ -231,8 +481,7 @@
       "apply_url": "http://brri.teletalk.com.bd/",
       "scan_id": "teletalk-15757",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15757.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15758",
@@ -262,255 +511,6 @@
       "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797302264651.pdf",
       "apply_url": "http://brri.teletalk.com.bd/",
       "scan_id": "teletalk-15758",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15758.jpg"
-    },
-    {
-      "id": "teletalk-15754",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Surveyor (সার্ভেয়ার)",
-      "organization": "Local Government Engineering Department (LGED)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-14",
-      "deadline_iso": "2027-01-14",
-      "days_left": 28,
-      "posted_at": "2026-12-15",
-      "vacancies": "223",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15754).\nOrganization: Local Government Engineering Department (LGED) | Vacancies: 223 | Age: 18-32.\nMemo / Circular No: 46.02.0000.001.012.005.26-12017. Apply via: http://lged.teletalk.com.bd/.\nস্থানীয় সরকার প্রকৌশল অধিদপ্তর (এলজিইডি) দেশের অন্যতম বৃহৎ প্রকৌশল সংস্থা। ৬০ এর দশকে পল্লীপূর্ত কর্মসূচি বাস্তবায়নের মধ্যদিয়ে কার্যক্রম শুরু করলেও সময়ের পরিক্রমায় এর পরিধি ব্যাপকভাবে বিস্তৃত হয়েছে। দেশের প্রত্যন্ত অঞ্চল থেকে শুরু করে শহরের সীমানায় রয়েছে এলজিইডির বিশাল কর্মযজ্ঞ।\nপল্লি অঞ্চলের সড়ক যোগাযোগ এবং হাট-বাজার ও গ্রোথ সেন্টার উন্নয়নের মাধ্য",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 223",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/687?jobId=15754",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797245672235.pdf",
-      "apply_url": "http://lged.teletalk.com.bd/",
-      "scan_id": "teletalk-15754",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15753",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Upper Division Assistant (উচ্চমান সহকারী)",
-      "organization": "Local Government Engineering Department (LGED)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-14",
-      "deadline_iso": "2027-01-14",
-      "days_left": 28,
-      "posted_at": "2026-12-15",
-      "vacancies": "20",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15753).\nOrganization: Local Government Engineering Department (LGED) | Vacancies: 20 | Age: 18-32.\nMemo / Circular No: 46.02.0000.001.012.005.26-12017. Apply via: http://lged.teletalk.com.bd/.\nস্থানীয় সরকার প্রকৌশল অধিদপ্তর (এলজিইডি) দেশের অন্যতম বৃহৎ প্রকৌশল সংস্থা। ৬০ এর দশকে পল্লীপূর্ত কর্মসূচি বাস্তবায়নের মধ্যদিয়ে কার্যক্রম শুরু করলেও সময়ের পরিক্রমায় এর পরিধি ব্যাপকভাবে বিস্তৃত হয়েছে। দেশের প্রত্যন্ত অঞ্চল থেকে শুরু করে শহরের সীমানায় রয়েছে এলজিইডির বিশাল কর্মযজ্ঞ।\nপল্লি অঞ্চলের সড়ক যোগাযোগ এবং হাট-বাজার ও গ্রোথ সেন্টার উন্নয়নের মাধ্য",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 20",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/687?jobId=15753",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797245614776.pdf",
-      "apply_url": "http://lged.teletalk.com.bd/",
-      "scan_id": "teletalk-15753",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15749",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Fire Officer (ফায়ার অফিসার)",
-      "organization": "Eastern Refinery Limited(ERLB)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-14",
-      "deadline_iso": "2027-01-14",
-      "days_left": 28,
-      "posted_at": "2026-12-15",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15749).\nOrganization: Eastern Refinery Limited(ERLB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:  28.25.0000.000.053.11.0002.26-01. Apply via: https://erlb.teletalk.com.bd/.\n1960\nProject was initially conceived & initiated by an Entrepreneur & Reputed Person.\n1963\nIncorporated as a Public Limited Company under Companies Act. 1913\n1966\nCompany started implementation of it's project as a Joint Venture with Burma Oil Company (BOC) of UK and signed a turn-key contract with three French Company TECHNIP, ENSA & COFRI.\n1967\nI",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/582?jobId=15749",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797245153956.pdf",
-      "apply_url": "https://erlb.teletalk.com.bd/",
-      "scan_id": "teletalk-15749",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15751",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Officer (Technical Service) (অফিসার (টেকনিক্যাল সার্ভিস))",
-      "organization": "Eastern Refinery Limited(ERLB)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-14",
-      "deadline_iso": "2027-01-14",
-      "days_left": 28,
-      "posted_at": "2026-12-15",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15751).\nOrganization: Eastern Refinery Limited(ERLB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:  28.25.0000.000.053.11.0002.26-01. Apply via: https://erlb.teletalk.com.bd/.\n1960\nProject was initially conceived & initiated by an Entrepreneur & Reputed Person.\n1963\nIncorporated as a Public Limited Company under Companies Act. 1913\n1966\nCompany started implementation of it's project as a Joint Venture with Burma Oil Company (BOC) of UK and signed a turn-key contract with three French Company TECHNIP, ENSA & COFRI.\n1967\nI",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/582?jobId=15751",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797245289995.pdf",
-      "apply_url": "https://erlb.teletalk.com.bd/",
-      "scan_id": "teletalk-15751",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15737",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Assistant Cum-Computer Typist (অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক)",
-      "organization": "Office of the Range Deputy Inspector General (DIG) KESHABPUR, RAJSHAHI(DIGRAJ)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-19",
-      "deadline_iso": "2027-01-19",
-      "days_left": 33,
-      "posted_at": "2026-12-20",
-      "vacancies": "02",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15737).\nOrganization: Office of the Range Deputy Inspector General (DIG) KESHABPUR, RAJSHAHI(DIGRAJ) | Vacancies: 02 | Age: 18-32.\nMemo / Circular No: Raj-Range/ Proshashon/9069(20). Apply via: https://digraj.teletalk.com.bd/digraj2026/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 02",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1191?jobId=15737",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797238007482.pdf",
-      "apply_url": "https://digraj.teletalk.com.bd/digraj2026/",
-      "scan_id": "teletalk-15737",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15734",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Assistant Teacher (Business Studies) (সহকারী শিক্ষক (ব্যবসায় শিক্ষা))",
-      "organization": "Titas Gas Transmission & Distribution PLC( TGTDPLC)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-15",
-      "deadline_iso": "2027-01-15",
-      "days_left": 29,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15734).\nOrganization: Titas Gas Transmission & Distribution PLC( TGTDPLC) | Vacancies: 01 | Age: 21-35.\nMemo / Circular No: B30/268,. Apply via: https://tgtdplc.teletalk.com.bd/.\nMN/A",
-      "requirements": [
-        "Age 21-35 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1057?jobId=15734",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797237487902.pdf",
-      "apply_url": "https://tgtdplc.teletalk.com.bd/",
-      "scan_id": "teletalk-15734",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15733",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Assistant Teacher (Mathematics) (সহকারী শিক্ষক (গণিত))",
-      "organization": "Titas Gas Transmission & Distribution PLC( TGTDPLC)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-15",
-      "deadline_iso": "2027-01-15",
-      "days_left": 29,
-      "posted_at": "2026-12-17",
-      "vacancies": "02",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15733).\nOrganization: Titas Gas Transmission & Distribution PLC( TGTDPLC) | Vacancies: 02 | Age: 21-35.\nMemo / Circular No: B30/268,. Apply via: https://tgtdplc.teletalk.com.bd/.\nMN/A",
-      "requirements": [
-        "Age 21-35 yrs",
-        "Vacancies: 02",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1057?jobId=15733",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797237420350.pdf",
-      "apply_url": "https://tgtdplc.teletalk.com.bd/",
-      "scan_id": "teletalk-15733",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15732",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Union Parishad Administrative Officer (ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা)",
-      "organization": "DC Office Lakshmipur (DCLAKSHMIPUR)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-16",
-      "deadline_iso": "2027-01-16",
-      "days_left": 30,
-      "posted_at": "2026-12-17",
-      "vacancies": "06",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15732).\nOrganization: DC Office Lakshmipur (DCLAKSHMIPUR) | Vacancies: 06 | Age: 18-32.\nMemo / Circular No: 05.42.5100.000.008.02.0010.26-475. Apply via: https://dclakshmipur.teletalk.com.bd/.\nOriginal picture of the land that is presently located in Laxmipur district was not the same. Most of the oceanic waves of the Bay of Bengal were drunk. Famous Chinese traveler Hiuen Tsang describes 'Kamalank' as the sea coast in his travelogue 'Siuati'. 'Kamalanka' is now the ancient name of Comilla and Tripura district of Comilla. Poet Kalidas ca",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 06",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/676?jobId=15732",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797237048965.pdf",
-      "apply_url": "https://dclakshmipur.teletalk.com.bd/",
-      "scan_id": "teletalk-15732",
       "http_verified": true,
       "live": true
     },
@@ -635,6 +635,36 @@
       "scan_img": "assets/data/scans/bdjobs-1564642.jpg"
     },
     {
+      "id": "bdjobs-1568434",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Deputy Manager - Data Analyst",
+      "organization": "BRACNet Limited",
+      "location": "Anywhere in Bangladesh",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2027-01-16",
+      "deadline_iso": "2027-01-16",
+      "days_left": 30,
+      "posted_at": "2026-12-17",
+      "vacancies": "1",
+      "employment_type": "FullTime",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Reporting and dashboards\nDesign and maintain dashboards for SLA, first-contact resolution, mean time to respond and resolve, backlog, repeat complaints, CSAT and NPS.\nProduce weekly, monthly and quarterly support performance reports for the COO and HOD meetings.\nReport by district, region, product, channel and customer segment across the 64-district footprint.\nAnalysis and insight\nRun root-cause, trend and Pareto analysis on tickets, outages and complaints; recommend fixes.\nLink support data with network (NOC), billing and CRM data to find churn and revenue-risk drivers.\nBuild forecasting for ticket volume and staffing needs.\nAnalyse partner and vendor SLA performance for escalation and contract reviews.\nBusiness data and decision support\nAnalyse business data alongside support data: sales, revenue, subscriber growth, churn, ARPU, collections, and product and district performance.\nIdenti",
+      "requirements": [
+        "Bachelor of Science (BSc) in Computer Science & Engineering, Elec",
+        "Master of Business Administration (MBA)"
+      ],
+      "url": "https://bdjobs.com/h/details/1568434?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1568434?ln=1",
+      "scan_id": "bdjobs-1568434",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/bdjobs-1568434.jpg"
+    },
+    {
       "id": "bdjobs-1564758",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -725,37 +755,6 @@
       "http_verified": true,
       "live": true,
       "scan_img": "assets/data/scans/bdjobs-1566524.jpg"
-    },
-    {
-      "id": "bdjobs-1564332",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Financial Analyst",
-      "organization": "100% Export Oriented Group of Companies",
-      "location": "GULSHAN 1",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2027-01-05",
-      "deadline_iso": "2027-01-05",
-      "days_left": 19,
-      "posted_at": "2026-12-06",
-      "vacancies": "1",
-      "employment_type": "FullTime",
-      "tracks": [
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "South Asian Brand is engaged in the Frozen and Ready-to-eat Food and other Export oriented Businesses. The Company is looking for an ambitious, analytical, commercially oriented, and highly motivated professional for the position of Financial Analyst .\nThe selected Candidate will play a key role in Financial Modelling, Product Costing, Business Performance Analysis, Budgeting, Feasibility Studies, and Strategic Financial Planning to support business growth, operational efficiency, and profitability.\nKey Responsibilities & Competencies:\nDevelop and maintain comprehensive financial models using financial tools ( Excel, Power BI etc. ) to support business planning, budgeting, forecasting, and management decision-making.\nConduct product-wise costing and profitability analysis, including raw materials, packaging, direct labor, manufacturing overhead, distribution, and other associated expense",
-      "requirements": [
-        "Bachelor of Business Administration (BBA) in Finance",
-        "Master of Business Administration (MBA) in Finance"
-      ],
-      "url": "https://bdjobs.com/h/details/1564332?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1564332?ln=1",
-      "scan_id": "bdjobs-1564332",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/bdjobs-1564332.jpg"
     },
     {
       "id": "bdjobs-1563002",
@@ -927,10 +926,12 @@
       "tracks": [
         "MTO & Trainee"
       ],
-      "description": "Job Overview:\nPRAN-RFL Group, one of the largest and most diversified conglomerates in Bangladesh, is widely recognized for its legacy of excellence, innovation, and uncompromising commitment to quality. As part of our continued expansion in international markets, we are seeking dynamic, ambitious, and highly motivated individuals to join us as M anagement Trainee Officer – Export.\nThis role offers a valuable opportunity to gain hands-on experience in global trade operations, export management, and international market development, while contributing to the growing global footprint of one of Bangladesh’s leading business groups.\nJob Location: RFL Industrial Park, Gazipur\nThis position serves as a strong gateway for young professionals to build a solid foundation in international trade. The selected candidates will gain practical exposure to export documentation, international client coor",
+      "description": "Job Overview:\nPRAN-RFL Group, one of the largest and most diversified conglomerates in Bangladesh, is widely recognized for its legacy of excellence, innovation, and uncompromising commitment to quality. As part of our continued expansion in international markets, we are seeking dynamic, ambitious, and highly motivated individuals to join us as M anagement Trainee Officer – Export.\nThis role offers a valuable opportunity to gain hands-on experience in global trade operations, export management, and international market development, while contributing to the growing global footprint of one of Bangladesh’s leading business groups.\nThis position serves as a strong gateway for young professionals to build a solid foundation in international trade. The selected candidates will gain practical exposure to export documentation, international client coordination, and compliance with global trade ",
       "requirements": [
-        "MBA in Marketing, International Business, Finance & Banking, Mana",
-        "M.Sc. or B.Sc. in Engineering, Statistics, or Social Science grad"
+        "Master of Business Administration (MBA)",
+        "Master of Science (MSc)",
+        "Bachelor of Science (BSc)",
+        "MBA in Marketing, International Business, Finance & Banking, Mana"
       ],
       "url": "https://bdjobs.com/h/details/1568310?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1568310?ln=1",
@@ -1288,6 +1289,71 @@
       "url": "https://bdjobs.com/h/details/1559241?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1559241?ln=1",
       "scan_id": "bdjobs-1559241",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "brac-3238",
+      "category": "BD Private",
+      "source": "BRAC Careers Live API",
+      "title": "Senior Officer, Content Development, BRAC Education Programme",
+      "organization": "BRAC Bangladesh",
+      "location": "Head Office",
+      "salary": "Negotiable",
+      "salary_bdt_est": 40000,
+      "deadline": "2027-01-27",
+      "deadline_iso": "2027-01-27",
+      "days_left": 41,
+      "posted_at": "2026-12-17",
+      "employment_type": "CONTRACT",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "The Senior Officer, Content Development will support the design, development, review, and continuous improvement of curricula and learning materials for Future Ready Club (FRC) and Medhabikash. The role focuses on developing relevant, inclusive, and activity-based learning content that responds to students' needs while strengthening their practical life skills, personal development, leadership, and future readiness. Additionally, the position will ensure the quality and relevance of learning materials to support effective learning experiences aligned with programme objectives.",
+      "requirements": [
+        "Strong curriculum design and training module development skills.",
+        "Excellent Bangla writing",
+        "editing",
+        "and content development skills.",
+        "Ability to develop engaging training materials and learning resources.",
+        "Proficiency in MS Office and digital content development tools."
+      ],
+      "url": "https://careers.brac.net/jobs/senior-officer-content-development-brac-education-programme-3238",
+      "apply_url": "https://careers.brac.net/jobs/senior-officer-content-development-brac-education-programme-3238",
+      "scan_id": "brac-3238",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "brac-3237",
+      "category": "BD Private",
+      "source": "BRAC Careers Live API",
+      "title": "Divisional Manager, BRAC Education Programme",
+      "organization": "BRAC Bangladesh",
+      "location": "Field Office",
+      "salary": "Negotiable",
+      "salary_bdt_est": 40000,
+      "deadline": "2026-12-27",
+      "deadline_iso": "2026-12-27",
+      "days_left": 10,
+      "posted_at": "2026-12-17",
+      "employment_type": "CONTRACT",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "The Divisional Manager will lead and oversee the field-level implementation of the BRAC Education Programme, ensuring the enrolment of the most underprivileged children into the BRAC education system and supporting their transition into the national education stream. The role will focus on reducing the number of out-of-school children (OoSC) across the intervention areas through effective programme delivery, quality assurance, and coordination with local stakeholders. Additionally, the position will ensure smooth implementation of field activities and drive sustainable education outcomes aligned with programme objectives.",
+      "requirements": [
+        "Strong skills in programme planning",
+        "monitoring",
+        "performance analysis",
+        "and implementation of corrective actions.",
+        "Excellent leadership and team management skills to guide and supervise field-level staff.",
+        "Strong analytical skills to review programme data",
+        "assess progress"
+      ],
+      "url": "https://careers.brac.net/jobs/divisional-manager-brac-education-programme-3237",
+      "apply_url": "https://careers.brac.net/jobs/divisional-manager-brac-education-programme-3237",
+      "scan_id": "brac-3237",
       "http_verified": true,
       "live": true
     },
@@ -2470,12 +2536,40 @@
       "live": true
     },
     {
-      "id": "arbeitnow-partner-manager-cloud-and-ai-par",
+      "id": "arbeitnow-senior-typescript-engineer-custo",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Partner Manager – Cloud and AI Partners, EMEA",
-      "organization": "Litmus",
-      "location": "Germany",
+      "title": "Senior TypeScript Engineer: Customer Data Integrations",
+      "organization": "Constructor",
+      "location": "Remote",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-17",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Senior TypeScript Engineer: Customer Data Integrations\nLaunched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue and conversion gains. About The Role\nThe Customer Data Integrations team owns how customer behavioral data reaches Constructor: the tracking scripts that run on customer sites, the services behind them, and the tools that show whether that data is complete and correct. That data powers our AI algorithms, so its quality shapes the results every shopper sees.\nAs a Senior TypeScript Engineer on the team, you will lead the design and delivery of our event tracking, from the browser to the backend, and help make customer integrations self-serve. This is a product engineering role with no customer support duties. Together w",
+      "requirements": [
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-typescript-engineer-customer-data-integrations-munich-109038",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-typescript-engineer-customer-data-integrations-munich-109038",
+      "scan_id": "arbeitnow-senior-typescript-engineer-custo",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-head-of-vehicle-engineering-safe",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Head of Vehicle Engineering & Safety - Europe (m/w/d)",
+      "organization": "Navflex",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2486,23 +2580,132 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "Who is Litmus\nLitmus is building the data foundation that powers industrial AI.\nAI doesn’t work without real-world, contextualized data - Litmus makes that data usable. As AI adoption accelerates, most industrial environments still can’t access or use their operational data. We solve that gap.\nWe’re a growth-stage software company helping manufacturers access, structure, and use real-time data from machines, systems, and sensors at the edge. Our platform sits at the intersection of edge computing, AI, and industrial operations, enabling some of the world’s largest companies to run operations in real time, reduce downtime, and optimize production.\nBacked by leading investors and trusted by global manufacturers and partners like Google, Microsoft, Dell, Oracle, and Mitsubishi, Litmus is powering the shift toward software-defined manufacturing.\nWhy join Litmus Build the infrastructure that ",
+      "description": "About Navflex\nAt Navflex, we're pioneering the future of logistics automation through cutting-edge AI and\nrobotics. Our autonomous mobile robots (AMRs) are transforming the way goods are loaded and unloaded, enabling plug-and-play solutions that streamline operations and enhance efficiency across the global supply chain for some of the world’s most demanding warehouse Environments. Our international, cross‑disciplinary team in the EU and USA pairs robust mechatronics with cutting‑edge navigation and perception to deliver safe, reliable autonomy in real‑world warehouses and yards. Join us in shaping the future of intelligent logistics.\nThe Role\nYou will lead our Munich-based vehicle engineering team, manage hardware development and OEM partnerships, and oversee European customer projects and machine safety in close collaboration with our US engineering organization.\nWhat You’ll Do\nLead an",
       "requirements": [
-        "Partnerships"
+        "Engineering"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/litmus/partner-manager-cloud-and-ai-partners-emea-munchen-162944",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/litmus/partner-manager-cloud-and-ai-partners-emea-munchen-162944",
-      "scan_id": "arbeitnow-partner-manager-cloud-and-ai-par",
+      "url": "https://www.arbeitnow.com/jobs/companies/navflex/head-of-vehicle-engineering-safety-europe-munich-142065",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/navflex/head-of-vehicle-engineering-safety-europe-munich-142065",
+      "scan_id": "arbeitnow-head-of-vehicle-engineering-safe",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-remote-senior-data-engineer-berl",
+      "id": "arbeitnow-senior-data-scientist-rankings-r",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Data Engineer (w/m/d) - Berlin",
-      "organization": "Arsipa GmbH",
-      "location": "Homeoffice",
+      "title": "Senior Data Scientist - Rankings & Recommendations (all genders)",
+      "organization": "Holidu",
+      "location": "Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-17",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Your future team\nYou'll join Search Intelligence , the team behind Holidu's ranking and recommendation systems. With over 8 million vacation rental properties on the platform, your models will determine which of them our 70+ million annual users discover first — directly shaping search conversion and business results. It's one of the highest-leverage problems in the company — and we're not just maintaining a finished system: we're pushing the boundaries of what search at Holidu can do. You'll work with a large and rich dataset, fast paths from concept to production, and the autonomy to act on your own judgment.\nHolidu is an AI-first company, and it shows in how we work: your modelling stays grounded in machine learning and statistics, but you'll have large-scale access to the best AI tools and the freedom to weave them into everything you do — from discovery to implementation to maintena",
+      "requirements": [
+        "Data Science / Analytics / Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-scientist-rankings-recommendations-all-genders-munich-224471",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-scientist-rankings-recommendations-all-genders-munich-224471",
+      "scan_id": "arbeitnow-senior-data-scientist-rankings-r",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-data-scientist-mid-level-senior-",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Data Scientist – Mid-level/Senior",
+      "organization": "Holidu",
+      "location": "Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-17",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Your future team\nYou'll join our Data Science team within the Business Intelligence department — a group of skilled, passionate data scientists who own Holidu's machine learning and advanced analytics use cases . We'll match you to one of the most impactful ML problem areas in the company — rankings and recommendations, price optimization, demand forecasting — where you'll embed in a cross-functional team and own the data science side end-to-end. You'll work with a large and rich dataset, fast paths from concept to production, and the autonomy to act on your own judgment.\nHolidu is an AI-first company , and it shows in how we work: your modelling stays grounded in machine learning and statistics, but you'll have large-scale access to the best AI tools and the freedom to weave them into everything you do — from discovery to implementation to maintenance. Everyone here experiments and shar",
+      "requirements": [
+        "Data Science / Analytics / Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/holidu/data-scientist-mid-level-senior-munich-254380",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/holidu/data-scientist-mid-level-senior-munich-254380",
+      "scan_id": "arbeitnow-data-scientist-mid-level-senior-",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-data-science-dynamic-pric",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Data Science - Dynamic Pricing & Revenue Management",
+      "organization": "Holidu",
+      "location": "Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-17",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "We're building Holidu's Dynamic Pricing & Revenue Management team from the ground up, and we're looking for a skilled and driven founding Senior Data Scientist. You'll define the machine learning models and data science strategy behind how we price tens of thousands of holiday homes — working within a dedicated, cross-functional Revenue Management team.\nThe shared goal: help hosts improve occupancy and earnings through smart, dynamic, data-driven pricing, with machine learning at its core. You'll work with a large and rich dataset, fast paths from concept to production, and the autonomy to act on your own judgment.\nHolidu is an AI-first company , and it shows in how we work: your modelling stays grounded in machine learning and statistics, but you'll have large-scale access to the best AI tools and the freedom to weave them into everything you do — from discovery to implementation to mai",
+      "requirements": [
+        "Data Science / Analytics / Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-science-dynamic-pricing-revenue-management-munich-322358",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-data-science-dynamic-pricing-revenue-management-munich-322358",
+      "scan_id": "arbeitnow-senior-data-science-dynamic-pric",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-project-manager-applied-ai-garch",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Project Manager - Applied AI",
+      "organization": "Vesoma",
+      "location": "Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-17",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Research & M&E"
+      ],
+      "description": "About us\nWe are building a global leader in physical AI, anchored in Europe’s strongest robotics heritage. Founded by entrepreneurs with backgrounds in scaling digital products and advanced robotics, the team is bolstered by senior leadership from top-tier AI research labs and industrial tech companies.\nDriven by a mission to create versatile and trustworthy embodied AI for physical labor, we fuse deep engineering mastery in AI and mechatronics with a rapid-execution culture. We are addressing the labor shortage by closing the gap to production-grade deployment. This means building the trusted alternative: robots that are safe, secure, and engineered to automotive standards of scale and durability.\nWe are well-capitalized and now assembling our team.\nOur Locations: Vesoma has two main locations: Munich, Germany and Limassol, Cyprus. This pan-European setup represents our core ambition of",
+      "requirements": [
+        "R&D"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/vesoma/project-manager-applied-ai-garching-bei-munchen-194392",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/vesoma/project-manager-applied-ai-garching-bei-munchen-194392",
+      "scan_id": "arbeitnow-project-manager-applied-ai-garch",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-remote-technical-account-manager",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Technical Account Manager- DACH",
+      "organization": "Camunda",
+      "location": "Remote",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2511,53 +2714,26 @@
       "posted_at": "2026-12-17",
       "employment_type": "Remote",
       "tracks": [
+        "Banking & Finance",
         "Data & Statistics"
       ],
-      "description": "Du möchtest moderne Datenplattformen weiterentwickeln, zuverlässige Datenpipelines gestalten und KI gezielt für hochwertiges Engineering einsetzen? Dann suchen wir Dich zum nächstmöglichen Zeitpunkt als:\nData Engineer (w/m/d) – Berlin\nAls Data Engineer (w/m/d) übernimmst Du eine zentrale Rolle bei der Weiterentwicklung unserer gruppenweiten Datenplattform. Du entwickelst bestehende Dateninfrastrukturen, Datenanbindungen und Datenmodelle weiter, automatisierst technische Prozesse und schaffst eine zuverlässige Grundlage für datenbasierte Entscheidungen. Unser aktueller Tech-Stack basiert überwiegend auf STACKIT und Dremio.\nAls Teil unseres zentralen Data Teams direkt beim CFO arbeitest Du eng mit IT, Analytics und weiteren Fachbereichen zusammen. Dabei verfolgen wir einen KI-first-Ansatz und setzen KI systematisch für Architektur, Implementierung, Tests und Dokumentation ein, ergänzt durc",
+      "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences.\nFully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team.\nNamed GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in ",
       "requirements": [
-        "Arsipa GmbH",
-        "Remote"
+        "Customer Success"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540",
-      "scan_id": "arbeitnow-remote-senior-data-engineer-berl",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-technical-account-manager-dach-270537",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-technical-account-manager-dach-270537",
+      "scan_id": "arbeitnow-remote-technical-account-manager",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-data-product-owner-hybrid-in-ber",
+      "id": "arbeitnow-senior-performance-marketing-elt",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Data Product Owner (w/m/d) - hybrid in Berlin",
-      "organization": "Arsipa GmbH",
-      "location": "Berlin, Berlin, Deutschland",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-17",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Du möchtest datenbasierte Entscheidungen vorantreiben, innovative Datenprodukte gestalten und die Weiterentwicklung unserer gruppenweiten Datenplattform aktiv mitgestalten? Dann suchen wir genau Dich zum nächstmöglichen Zeitpunkt als:\nData Product Owner (w/m/d) – hybrid in Berlin\nAls Data Product Owner (w/m/d) übernimmst Du eine zentrale Rolle bei der fachlichen und strategischen Weiterentwicklung unserer gruppenweiten Datenplattform und unserer Datenprodukte. Du entwickelst aussagekräftige Datenmodelle, Kennzahlen und Dashboards, koordinierst fachliche Anforderungen und schaffst eine zuverlässige Grundlage für datenbasierte Managemententscheidungen.\nAls Teil unseres zentralen Data Teams direkt beim CFO arbeitest Du eng mit Data Engineering, IT, den Fachbereichen und unseren Tochtergesellschaften zusammen. Dabei verantwortest Du die Priorisierung unserer Datenprodukte, begleitest deren U",
-      "requirements": [
-        "Arsipa GmbH"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/data-product-owner-hybrid-in-berlin-460632",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/data-product-owner-hybrid-in-berlin-460632",
-      "scan_id": "arbeitnow-data-product-owner-hybrid-in-ber",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-mechanical-engineer-munic",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior Mechanical Engineer",
-      "organization": "CesiumAstro",
-      "location": "Munich, Germany",
+      "title": "Senior Performance Marketing (m/w/d) – Elternzeitvertretung",
+      "organization": "volders GmbH",
+      "location": "Berlin, Berlin, Germany",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2568,50 +2744,23 @@
       "tracks": [
         "Marketing (Non-Sales)"
       ],
-      "description": "At  CesiumAstro , we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn, develop, and engage across our organization. If you are looking for hands-on, interactive, and autonomous work, CesiumAstro is the place for you. We are actively seeking passionate, collaborative, energetic, and forward-thinking individuals to join our team.\nWe are looking to add a  Senior Mechanical Engineer  to our Mechanical Engineering team. If you enjoy working in a startup environment and are passionate about developing space hardware for leading-edge communications satellites, we would like to hear from you.\nIn this position, you will be responsible for mechanical design aspects of Cesium phased array antennas, subsystems, ",
+      "description": "Wir suchen eine:n erfahrene:n Performance Marketing Manager:in auf Freelance-Basis oder befristeter Festanstellung. Du vertrittst unsere Senior Performance Marketing Managerin während ihrer Elternzeit. Für unsere Marken steuerst du eigenständig die bezahlten Kanäle Google, Meta und Microsoft Advertising (Bing). Außerdem testest du neue Werbeformate wie ChatGPT Ads. Wir suchen jemanden, der pragmatisch und datengetrieben arbeitet, große Budgets verantwortungsvoll einsetzt und messbares Wachstum erzielen will.\nUnsere Marken:\nVolders & Aboalarm sind die führenden Kündigungsservices Deutschlands. Zusammen haben sie bereits über 24 Millionen Verträge erfolgreich gekündigt.\nRechtspilot ist die KI für deine Rechtsfragen. Damit soll jede:r das eigene Recht verstehen und selbstbewusst danach handeln können.\nDeine Rolle:\nKanalsteuerung: Du verantwortest unsere Kampagnen auf Google Ads, Meta (Faceb",
       "requirements": [
-        "Mechanical"
+        "Marketing"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-mechanical-engineer-munich-germany-130505",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-mechanical-engineer-munich-germany-130505",
-      "scan_id": "arbeitnow-senior-mechanical-engineer-munic",
+      "url": "https://www.arbeitnow.com/jobs/companies/volders-gmbh/senior-performance-marketing-elternzeitvertretung-berlin-337713",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/volders-gmbh/senior-performance-marketing-elternzeitvertretung-berlin-337713",
+      "scan_id": "arbeitnow-senior-performance-marketing-elt",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-data-engineer-stuttgart-stuttgar",
+      "id": "arbeitnow-senior-associate-equity-indexing",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Data Engineer - Stuttgart",
-      "organization": "Agile Defense",
-      "location": "Stuttgart, Germany",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-17",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "About Us - Agile Defense is now Maximus.\nAs of November 2026, Agile Defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to Maximus, expanding what we can deliver for defense and national security customers.\nOur teams support critical missions around the globe, developing specialized technology solutions, turning data into operational advantage, and strengthening cybersecurity to protect sensitive assets. Now, as part of Maximus, we’re combining specialized technology expertise with greater scale and broader capabilities to move innovation faster into mission-ready solutions.\nJob Title: Data Engineer\nLocation: Stuttgart, Germany: Patch Barracks, Kelley Barracks\nClearance Level: This position requires candidates to be U.S. citizens and to possess, at minimum, an active Secret security clearance. Roles under this requisition may require higher-",
-      "requirements": [
-        "Data Management and Governance"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/agile-defense/data-engineer-stuttgart-stuttgart-germany-39430",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/agile-defense/data-engineer-stuttgart-stuttgart-germany-39430",
-      "scan_id": "arbeitnow-data-engineer-stuttgart-stuttgar",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-management-consultant-senior-con",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Management Consultant - Senior Consultant - Germany",
-      "organization": "Efficioconsulting",
-      "location": "Dusseldorf",
+      "title": "(Senior) Associate – Equity Indexing",
+      "organization": "Solactive AG",
+      "location": "Frankfurt am Main",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2622,23 +2771,23 @@
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "At Efficio, we're not just a consulting firm; we're a team of dedicated experts committed to transforming procurement and supply chain functions. Our mission is to drive sustainable, measurable value for our clients through innovative solutions and deep industry insights. Join us and be part of a dynamic environment where your skills and ideas make a real impact.\nEfficio is the world’s largest specialist procurement and supply chain consultancy, with offices across Europe, North America, and the Middle East. We’re a diverse team of over 1,300 individuals, representing more than 60 different nationalities and speaking 40+ languages – and we’re continuing to grow rapidly!\nWe are recruiting for our Dusseldorf Office where you'll be joining a growing team of over 50 people.\nConsultants based in Dusseldorf will support clients in Germany and across Europe with opportunity to travel globally. ",
+      "description": "Company Description\nSince its creation in 2007 in the financial city of Frankfurt am Main, Solactive AG has grown to one of the key players in the indexing space. The German multi-asset index provider focuses on tailor-made indices, offering to its clients a faster service, with greater flexibility and at a reasonable cost. Solactive AG and its subsidiaries have become one of the fastest growing index providers over the past few years and support the leading investment banks and asset managers across the globe. We have gained global recognition for our role in the Exchange Traded Fund (ETF) industry, where we rank among the top providers worldwide for underlying indices. We also excel in diverse areas such as Structured Products and investment mandates, showcasing the wide range of our capabilities. The impact and value we bring to the market is palpable, but also in the reputation we ha",
       "requirements": [
-        "Consulting Team"
+        "Finance"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/efficioconsulting/management-consultant-senior-consultant-germany-dusseldorf-429809",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/efficioconsulting/management-consultant-senior-consultant-germany-dusseldorf-429809",
-      "scan_id": "arbeitnow-management-consultant-senior-con",
+      "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-associate-equity-indexing-frankfurt-am-main-8622",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-associate-equity-indexing-frankfurt-am-main-8622",
+      "scan_id": "arbeitnow-senior-associate-equity-indexing",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-management-consultant-manager-se",
+      "id": "arbeitnow-marketing-allrounder-fur-print-d",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Management Consultant - Manager/Senior Manager - Germany",
-      "organization": "Efficioconsulting",
-      "location": "Dusseldorf",
+      "title": "Marketing Allrounder für Print, Digital & Organisation (m/w/d)",
+      "organization": "Lebenslust Touristik GmbH",
+      "location": "Oberursel",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2647,97 +2796,15 @@
       "posted_at": "2026-12-17",
       "employment_type": "On-site",
       "tracks": [
-        "General Graduate Fit"
+        "Marketing (Non-Sales)"
       ],
-      "description": "At Efficio, we're not just a consulting firm; we're a team of dedicated experts committed to transforming procurement and supply chain functions. Our mission is to drive sustainable, measurable value for our clients through innovative solutions and deep industry insights. Join us and be part of a dynamic environment where your skills and ideas make a real impact.\nEfficio is the world’s largest specialist procurement and supply chain consultancy, with offices across Europe, North America, and the Middle East. We’re a diverse team of over 1,000 individuals, representing more than 60 different nationalities and speaking 40+ languages – and we’re continuing to grow rapidly!\nWe are recruiting for our German office where you'll be joining a growing team of consultants supporting projects across the country and internationally. Our consultants provide flexible support to clients whether it is a",
+      "description": "Bei Lebenslust gestalten wir unvergessliche Reiseerlebnisse für Best Ager – mit Leidenschaft, Qualität und einem echten Sinn für das, was Menschen verbindet: gemeinsame Erlebnisse.\nSeit unserer Gründung 2014 verbinden wir die Agilität eines Start-ups mit der Stabilität eines etablierten Reiseveranstalters. Was uns besonders macht? Ein Team, das zusammenhält, Verantwortung übernimmt und Spielraum für Ideen schafft.\nAm Standort Oberursel suchen wir eine*n Marketing Allrounder*in (m/w/d) in Print,\nDigital & Organisation in Vollzeit (40 Std./Woche).\nDas erwartet dich bei uns:\nSinn & Erfüllung\nDu arbeitest in einer Branche, die begeistert. Deine Arbeit trägt dazu bei, Menschen auf ihren Reisen besondere Momente und echte Lebensfreude zu ermöglichen.\nTeamkultur auf Augenhöhe\nWir leben eine ehrliche Feedback-Kultur und nehmen uns Zeit füreinander. Offenheit, Vertrauen und gegenseitige Unterstüt",
       "requirements": [
-        "Consulting Team"
+        "Graphic Arts and Communication Design"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/efficioconsulting/management-consultant-manager-senior-manager-germany-dusseldorf-311746",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/efficioconsulting/management-consultant-manager-senior-manager-germany-dusseldorf-311746",
-      "scan_id": "arbeitnow-management-consultant-manager-se",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-commercial-customer-succe",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "(Senior) Commercial Customer Success Manager (d/f/m)",
-      "organization": "Vivenu",
-      "location": "Düsseldorf",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-17",
-      "employment_type": "On-site",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Gestalte die Zukunft von Live-Entertainment-Tech\nWillkommen bei vivenu – dem globalen Vorreiter für Event-Ticketing-Technologie und einem der weltweit schnellst wachsenden Tech-Unternehmen im Live-Entertainment. Wir revolutionieren Ticketing für internationale Größen wie die Grammys, die Golden Globes, die Stanford University und den Hockenheimring – und machen aus einer einfachen Ticketing-Transaktion einen echten strategischen Wettbewerbsvorteil. Mit über 65 Millionen US-Dollar an Finanzierung im Rücken ermöglicht unsere Plattform Veranstaltern, ihre Markenpräsenz selbst zu steuern, tiefgreifende Datenanalysen zu nutzen und Ticketing nahtlos in ihre digitale Infrastruktur zu integrieren.\nMit sechs Standorten weltweit bieten wir eine intuitive, individuell anpassbare Lösung und branchenführenden Support, der selbst die komplexesten Herausforderungen im Ticketing vereinfacht. So helfen w",
-      "requirements": [
-        "Customer Experience"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/vivenu/senior-commercial-customer-success-manager-dusseldorf-393183",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/vivenu/senior-commercial-customer-success-manager-dusseldorf-393183",
-      "scan_id": "arbeitnow-senior-commercial-customer-succe",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-lead-technical-product-manager-r",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Lead Technical Product Manager, Rail Integrations (all genders)",
-      "organization": "Distribusion Technologies",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-17",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail, and ferry operators in 70+ countries with the biggest online retailers, including Google Maps and Booking.com .\nWe are shaping the future of travel and building the largest global network of transport providers and retailers. We are one of the fastest-growing startups in travel, backed by leading venture capital investors including TQ Ventures, Lightrock, Creandum, and Northzone, and are headquartered in Berlin, Germany. Following our recent $80m Series C funding, we are ready to push beyond.\nWe are looking for a Lead Technical Product Manager to join our Supply domain , more specifically in the Rail Integrations team, which is responsible fo",
-      "requirements": [
-        "Information technology",
-        "bachelor's degree"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/lead-technical-product-manager-rail-integrations-all-genders-berlin-479753",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/lead-technical-product-manager-rail-integrations-all-genders-berlin-479753",
-      "scan_id": "arbeitnow-lead-technical-product-manager-r",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-ki-trainerin-ai-adoption-",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior KI-Trainer:in & AI-Adoption-Consultant (m/w/d)",
-      "organization": "Artefactlinkedin",
-      "location": "Berlin, Berlin; Hamburg, Hamburg; München, Bavaria",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-17",
-      "employment_type": "On-site",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "<p><strong>Senior KI-Trainer:in &amp; AI-Adoption-Consultant (m/w/d)</strong></p>\n<p>Du brennst für Künstliche Intelligenz und möchtest dein Wissen teilen, Teams befähigen, selbst KI-Lösungen bauen und Unternehmen dabei begleiten, KI im Arbeitsalltag wirksam zu verankern? Dann bist du bei uns genau richtig!</p>\n<p>Artefact, ein globales KI- und Datenberatungsunternehmen mit schnellem Wachstum, sucht eine(n) engagierte(n) Senior KI-Trainer &amp; AI-Adoption-Consultant (m/w/d) zur Verstärkung unseres AI-Adoption-Teams bei Artefact Germany. Wirst du das sein?</p>\n<p>Intern nennen wir diese Rolle „AI Builder“: Du bleibst “Macher:in” und hörst nicht bei der Folie auf. Gemeinsam mit den Fachbereichen entwickelst du funktionierende KI-Lösungen (No-Code, Low-Code, Vibe Coding) und sorgst dafür, dass sie vom Prototyp in die nachhaltige Nutzung kommen.</p>\n<p><strong>Deine Aufgaben</strong></p>\n<u",
-      "requirements": [
-        "AI Adoption"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-ki-trainerin-ai-adoption-consultant-berlin-berlin-hamburg-hamburg-munchen-bavaria-484838",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-ki-trainerin-ai-adoption-consultant-berlin-berlin-hamburg-hamburg-munchen-bavaria-484838",
-      "scan_id": "arbeitnow-senior-ki-trainerin-ai-adoption-",
+      "url": "https://www.arbeitnow.com/jobs/companies/lebenslust-touristik-gmbh/marketing-allrounder-fur-print-digital-organisation-oberursel-47843",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/lebenslust-touristik-gmbh/marketing-allrounder-fur-print-digital-organisation-oberursel-47843",
+      "scan_id": "arbeitnow-marketing-allrounder-fur-print-d",
       "http_verified": true,
       "live": true
     }
