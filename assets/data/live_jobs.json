@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T17:44:25.690301+00:00",
+  "updated_at": "2026-12-17T23:23:48.802169+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
-  "visual_scans": 32,
+  "visual_scans": 30,
   "counts": {
     "bd_govt": 16,
     "bd_private": 48,
-    "international": 27,
-    "total": 91
+    "international": 28,
+    "total": 92
   },
   "jobs": [
     {
@@ -135,8 +135,7 @@
       "apply_url": "https://mora.teletalk.com.bd/",
       "scan_id": "teletalk-15829",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15829.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15819",
@@ -199,8 +198,7 @@
       "apply_url": "http://csjashore.teletalk.com.bd/",
       "scan_id": "teletalk-15821",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15821.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15800",
@@ -896,7 +894,7 @@
       "tracks": [
         "MTO & Trainee"
       ],
-      "description": "Bachelor of Science (BSc) in Civil Engineering\nB.Sc. in Civil Engineering from a recognized Public university Only.",
+      "description": "Assist in supervising daily civil construction, renovation, and maintenance activities.\nMonitor construction works, including reinforcement, shuttering, concrete casting, brickwork, plastering, and finishing.\nAssist in reviewing architectural and structural drawings and construction specifications.\nParticipate in factory building inspections and identify visible defects such as cracks, dampness, and water leakage.\nAssist in preparing BOQs, cost estimates, material requisitions, and contractor measurements.\nSupport quality control through material inspection and construction testing.\nLearn and assist in implementing BNBC 2020, RSC requirements, and structural safety-related CAPs.\nPrepare site inspection reports, daily progress reports, and technical documentation.\nCoordinate with contractors and relevant departments to ensure smooth execution of assigned works.\nFollow construction safety ",
       "requirements": [
         "Bachelor of Science (BSc) in Civil Engineering",
         "B.Sc. in Civil Engineering from a recognized Public university On"
@@ -934,37 +932,6 @@
       "url": "https://bdjobs.com/h/details/1561218?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1561218?ln=1",
       "scan_id": "bdjobs-1561218",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "bdjobs-1557299",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Management Trainee Officer - SCM",
-      "organization": "RFL Group",
-      "location": "Anywhere in Bangladesh",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-17",
-      "deadline_iso": "2026-12-17",
-      "days_left": 0,
-      "posted_at": "2026-11-17",
-      "vacancies": "20",
-      "employment_type": "FullTime",
-      "tracks": [
-        "MTO & Trainee"
-      ],
-      "description": "Overview:\nRFL Group , a leading local conglomerate with a rich legacy in the industry, is renowned for its commitment to quality and innovation. We are currently seeking dynamic and driven Management Trainee Officer - SCM to support and oversee end-to-end supply chain operations. This position offers a unique opportunity for young professionals to gain hands-on experience in procurement, logistics, production planning, and inventory management within a dynamic manufacturing environment.\nKey Responsibilities of SCM Department:\nIdentifying, evaluating, and establishing relationships with suppliers. Negotiating contracts and terms to secure the best prices and quality.\nCreating purchase orders, tracking deliveries, and ensuring timely procurement of raw materials and products.\nMonitoring procurement costs, seeking cost-saving opportunities, and managing budgets effectively.\nGenerate an impl",
-      "requirements": [
-        "Master of Business Administration (MBA) in Supply Chain Managemen",
-        "Master of Business Administration (MBA) in Accounting",
-        "Master of Business Administration (MBA) in Accounting & Informati",
-        "Master of Business Administration (MBA) in International Business"
-      ],
-      "url": "https://bdjobs.com/h/details/1557299?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1557299?ln=1",
-      "scan_id": "bdjobs-1557299",
       "http_verified": true,
       "live": true
     },
@@ -1323,6 +1290,34 @@
       "url": "https://bdjobs.com/h/details/1562502?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1562502?ln=1",
       "scan_id": "bdjobs-1562502",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "bdjobs-282998",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "পরিসংখ্যান সহকারী",
+      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "location": "Dhaka",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 14,
+      "posted_at": "2026-12-15",
+      "vacancies": "1",
+      "employment_type": "FullTime",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "",
+      "requirements": [
+        "NA"
+      ],
+      "url": "https://bdjobs.com/h/details/282998?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/282998?ln=1",
+      "scan_id": "bdjobs-282998",
       "http_verified": true,
       "live": true
     },
@@ -2570,66 +2565,12 @@
       "live": true
     },
     {
-      "id": "arbeitnow-praktikum-newsletter-schreiben-m",
+      "id": "arbeitnow-spezialist-in-der-qualifizierung",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Praktikum Newsletter schreiben Medical Writing & Content Marketing – Ästhetische Medizin (m/w/d)",
-      "organization": "GETHR",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-17",
-      "employment_type": "On-site",
-      "tracks": [
-        "Marketing (Non-Sales)"
-      ],
-      "description": "The future of health needs better storytelling.\nDu möchtest nicht einfach nur Texte schreiben, sondern medizinisches Wissen vermitteln, komplexe wissenschaftliche Themen verständlich machen und mit deinen Inhalten etwas bewegen?\nDu interessierst dich für ästhetische Medizin, Medical Aesthetics, Hautgesundheit, Anti-Aging, regenerative Medizin und Longevity?\nDu möchtest erfahren, wie wissenschaftliche Recherche, Medical Writing, Healthcare Marketing und moderner Markenaufbau zusammenkommen?\nDann könnte dieses Pflichtpraktikum in Berlin dein persönliches Sprungbrett sein – mit der Perspektive auf eine anschließende bezahlte Zusammenarbeit. Who we are.\nORVĒA ist eine moderne Boutique-Praxis für ästhetische Medizin, Medical Aesthetics und Longevity im Herzen von Berlin-Mitte.\nWir verbinden medizinische Expertise, natürliche Ästhetik, Hautgesundheit und persönliche Begegnung mit einem moderne",
-      "requirements": [
-        "Social Media Manager"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/gethr/praktikum-newsletter-schreiben-medical-writing-content-marketing-asthetische-medizin-berlin-150258",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/gethr/praktikum-newsletter-schreiben-medical-writing-content-marketing-asthetische-medizin-berlin-150258",
-      "scan_id": "arbeitnow-praktikum-newsletter-schreiben-m",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-associate-vice-president-",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior Associate / Vice President Fixed Income Index Management",
-      "organization": "Solactive AG",
-      "location": "Frankfurt am Main",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-17",
-      "employment_type": "On-site",
-      "tracks": [
-        "Banking & Finance"
-      ],
-      "description": "Company Description\nSolactive AG is a FinTech company operating globally and growing at a fast pace, headquartered in Frankfurt. Since 2007, we develop tailor-made and multi-asset class index solutions for ETFs and other index-linked investment products for the leading global investment banks and asset managers as our clients. Flexibility, efficiency and providing the highest quality are at the heart and soul of our business philosophy. We are now hiring!\nJob Overview\nAre you excited about capital markets and fixed income investments? Would you like to turn that interest into running the indices that our clients around the world use as benchmarks to build products on?\nAs a Senior Associate / Vice President in our Fixed Income Index Management team, you will take a senior role ensuring our daily index operations run in a stable manner and help us bringing our current activities at the nex",
-      "requirements": [
-        "Finance"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-associate-vice-president-fixed-income-index-management-frankfurt-am-main-276919",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/senior-associate-vice-president-fixed-income-index-management-frankfurt-am-main-276919",
-      "scan_id": "arbeitnow-senior-associate-vice-president-",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-junior-campaign-manager-preventi",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Junior Campaign Manager Prevention (x/f/m)",
-      "organization": "Doctolib",
-      "location": "Berlin",
+      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
+      "organization": "Lamm HR GmbH",
+      "location": "Landkreis Bergstraße, Hessen, Deutschland",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2640,23 +2581,23 @@
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "Werde Teil unserer Mission, werde Teil von Doctolib!\nWir suchen dich als Junior Campaign Manager als Unterstützung für das Prevention Team in Berlin.\nDu hast ein Auge fürs Detail, arbeitest gerne datenbasiert und behältst auch bei mehreren parallel laufenden Kampagnen den Überblick? Gleichzeitig hast Du Freude am Austausch mit Kund:innen und ein gutes Gespür für Texte und Visuals?\nDann werde Teil unseres Prevention Teams bei Doctolib.\nUnser Team entwickelt und betreut gesponserte Präventionskampagnen auf der Doctolib-Plattform. Die Kampagnen beschäftigen sich mit Themen wie Impfungen, Krebsvorsorge und allgemeiner Gesundheitsprävention. Über unsere Plattform erreichen sie mehr als 30 Millionen Nutzer:innen in Deutschland. Unser Ziel ist es, vertrauenswürdige Informationen genau dann zugänglich zu machen, wenn Menschen sich mit ihrer Gesundheit beschäftigen.\nDeine Aufgaben\nDu bist zentral",
+      "description": "💡 Du denkst in Prozessen, hast ein Auge fürs Detail und liebst es, wenn alles nach Plan läuft? Dann bist du hier genau richtig! Unser Kunde, ein pharmazeutisches Unternehmen mit höchsten Qualitätsansprüchen, sucht einen Spezialisten in der Qualifizierung / Softwarevalidierung (Mensch) , der mit technischem Know-how und GMP-Expertise Anlagen und Prozesse auf ein neues Level hebt.\n⚙️ Deine Mission\nDu stellst sicher, dass Bestandsanlagen in der pharmazeutischen Produktion (z. B. Abfüllanlagen, Reinmedienanlagen, Autoklaven) den GMP-Vorgaben entsprechen.\nDu erstellst und pflegst wiederkehrende Bewertungen, jährliche Requalifizierungen und Audit-Trail-Reviews .\nDu übernimmst die Planung, Durchführung und Dokumentation von Qualifizierungen und Requalifizierungen.\nDu entwickelst URS (User Requirement Specifications) und führst Risikoanalysen gemäß GMP-Richtlinien durch.\nDu schreibst und aktuali",
       "requirements": [
-        "Business Functions"
+        "Quality"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/junior-campaign-manager-prevention-berlin-499701",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/doctolib/junior-campaign-manager-prevention-berlin-499701",
-      "scan_id": "arbeitnow-junior-campaign-manager-preventi",
+      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-123453",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-123453",
+      "scan_id": "arbeitnow-spezialist-in-der-qualifizierung",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-remote-head-of-revenue-operation",
+      "id": "arbeitnow-praktikantin-ai-automation-opera",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Head of Revenue Operations",
-      "organization": "Haut Ai",
-      "location": "Remote",
+      "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
+      "organization": "1KOMMA5˚",
+      "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2664,54 +2605,55 @@
       "days_left": null,
       "posted_at": "2026-12-17",
       "employment_type": "Remote",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "1KOMMA5°\nBei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei?\nWir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, Wärmepumpe und E-Mobilität denken wir nicht einzeln, sondern steuern sie als intelligentes, integriertes Gesamtsystem in unserem virtuellen Kraftwerk. Direkt verbunden mit dem Strommarkt – in Echtzeit, vollautomatisiert. So wird Energie dann genutzt, wenn sie erneuerbar verfügbar und besonders günstig ist. Bis 2030 wollen wir 1,5 Millionen Haushalte auf erneuerbare Energien umstellen. Über 3.000 Menschen arbeiten jeden Tag daran, an mehr als 80 Standorten weltweit, von Finnland bis Australien.\nDu willst Verantwortung übernehmen und Lösungen bauen, die wirklich zählen? Bewirb dich jetzt und gestalte mit uns die Energiewelt von morgen.",
+      "requirements": [
+        "Remote",
+        "Software Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
+      "scan_id": "arbeitnow-praktikantin-ai-automation-opera",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-ai-product-engineer-31623",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior AI Product Engineer",
+      "organization": "nice",
+      "location": "",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-17",
+      "employment_type": "On-site",
       "tracks": [
         "Data & Statistics",
         "Marketing (Non-Sales)"
       ],
-      "description": "At Haut.AI , we make skin measurable.\nWe give beauty and wellness brands skin intelligence: AI that analyzes skin from a selfie, simulates how it may change over time, and guides every consumer to the right products. Our technology, including AI Skin Analysis, SkinGPT and Skin.Chat, powers personalized, science-backed experiences online and in store.\nToday, more than 100 global beauty brands use our technology, including enterprise companies like Neutrogena, Beiersdorf, Ulta Beauty, Grupo Boticário and OLAY.\nWe are looking for a Head of Revenue to own Haut.AI ’s full commercial engine: new business and customer success in one function and lead a team of six exceptional teammates. This is a player-coach role reporting directly to our CEO.\nWhat you will do:\nOwn the revenue number. You own new business, renewals and expansion, plus the forecast and the commercial KPIs. You give leadership a",
+      "description": "<div class=\"content-intro\"><p>At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you.</p></div><p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 2\">The Team</span></span></strong><span data-ccp-props=\"{&quot;335559738&quot;:280,&quot;335559739&quot;:140}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">NiCE Labs (nice.com/nice-labs) is where NiCE explores what's next in AI for customer experience. This role is on AI Innovation, the Labs pillar that builds and validates new AI capabilities through prototypes, so the company can make better product decisions, faster.</span><span data-ccp-props=\"{&quot;335559739&quot;:160}\">&nbsp;</span>",
       "requirements": [
-        "Sales"
+        "CX - Agentic Experience Automation"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/haut-ai/remote-head-of-revenue-operations-71869",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/haut-ai/remote-head-of-revenue-operations-71869",
-      "scan_id": "arbeitnow-remote-head-of-revenue-operation",
+      "url": "https://www.arbeitnow.com/jobs/companies/nice/senior-ai-product-engineer-316230",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/nice/senior-ai-product-engineer-316230",
+      "scan_id": "arbeitnow-senior-ai-product-engineer-31623",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-teamleiter-forecasting-hannover-",
+      "id": "arbeitnow-senior-product-designer-growth-g",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Teamleiter Forecasting (m/w/d)",
-      "organization": "Hamelin",
-      "location": "Hannover, Niedersachsen, Germany",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-17",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Über uns\nWir sind die Groupe Hamelin – ein international erfolgreiches Familienunternehmen und einer der führenden Hersteller von Schul- und Bürobedarf in Europa. Unsere Produkte begleiten Millionen Menschen weltweit beim Lernen, Studieren und Arbeiten.\nOb Schulheft, Füller oder Büroausstattung: Hinter vielen Alltagsprodukten stecken wir – mit starken Marken wie Oxford, Pelikan, Herlitz, Unilux und Elba .\nWas uns wichtig ist? Verlässliche Produkte, klare Werte und ein Arbeitsumfeld, in dem man sich aufeinander verlassen kann. Denn gute Organisation beginnt nicht nur im Heft,  sondern auch im Team.\nFür unseren Standort in Hannover suchen wir zum nächstmöglichen Zeitpunkt eine engagierte Persönlichkeit als Teamleiter Forecasting (m/w/d).\nDeine Aufgaben:\nErstellung, Steuerung und kontinuierliche Verbesserung unserer Absatz- und Bedarfsprognosen\nFachliche Führung und Entwicklung des Teams so",
-      "requirements": [
-        "Supply Chain Management (SCM)"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/hamelin/teamleiter-forecasting-hannover-409041",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/hamelin/teamleiter-forecasting-hannover-409041",
-      "scan_id": "arbeitnow-teamleiter-forecasting-hannover-",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-praktikantin-brand-product-marke",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Praktikant*in Brand & Product Marketing (m/w/d)",
-      "organization": "Amperecloud GmbH",
-      "location": "Berlin , Berlin, Germany",
+      "title": "Senior Product Designer, Growth (Germany)",
+      "organization": "Voy",
+      "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2722,23 +2664,23 @@
       "tracks": [
         "Marketing (Non-Sales)"
       ],
-      "description": "Das Betriebssystem für die erneuerbaren Energien zu entwickeln, um nahtlose und effiziente Workflows zu gewährleisten, das ist unsere Mission. Unsere Mission ist systemrelevant. Sie maximiert die Performance der Erneuerbaren und somit deren Wirtschaftlichkeit. Unser großes Ziel dabei: eine Welt, in der grüne Energie das Wachstum sichert – der Erfolg der globalen Energiewende.\nAls Praktikant*in im Brand & Product Marketing arbeitest du an der Schnittstelle von Produkt, Marketing und Sales. Du übersetzt komplexe Technologie in klare Botschaften, baust Content, der wirkt, und hilfst dabei, Amperecloud als führende Marke im Software-Markt für erneuerbare Energien zu etablieren.\nHiring Manager: Christian Schmelzer\nRecruiter: Elias Berger\nVertragsart: Praktikum, Vollzeit (mindestens 4 Monate)\nArbeitsort: Berlin\n#Deine Aufgaben\nContent, der wirkt: Du recherchierst Themen, schreibst Texte und en",
+      "description": "<div class=\"content-intro\"><p>Voy is a healthcare platform led by clinicians. We support people managing long-term health conditions with treatment plans backed by real evidence.<br><br>Founded in 2018, we started as MANUAL, focusing on hair loss, weight loss and men’s health. As we grew, we realised we could help more people. In 2025, we became Voy and expanded into more areas of health, including female hair loss, testosterone, menopause, dermatology and diagnostics with Do Health.<br><br>Today, Voy has around 750,000 active customers and has treated more than 2 million people since we began. We work across the UK, Germany, Brazil and India to make a new future of healthcare a reality. We’re approaching $1bn in ARR and have grown more than 100% year on year, every year since inception.&nbsp;At Voy, we let the evidence do the talking. In a published study of over 100,000 people, those w",
       "requirements": [
-        "Marketing"
+        "Voy"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-192523",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-192523",
-      "scan_id": "arbeitnow-praktikantin-brand-product-marke",
+      "url": "https://www.arbeitnow.com/jobs/companies/voy/senior-product-designer-growth-germany-414565",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/voy/senior-product-designer-growth-germany-414565",
+      "scan_id": "arbeitnow-senior-product-designer-growth-g",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-devops-engineer-cloud-kubernetes",
+      "id": "arbeitnow-remote-product-engineer-web-germ",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "DevOps Engineer (m/f/d) – Cloud & Kubernetes",
-      "organization": "Pentadoc Gruppe",
-      "location": "Würzburg",
+      "title": "Product Engineer (Web)",
+      "organization": "Searoutes",
+      "location": "Germany",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2747,26 +2689,57 @@
       "posted_at": "2026-12-17",
       "employment_type": "Remote",
       "tracks": [
-        "Data & Statistics"
+        "General Graduate Fit"
       ],
-      "description": "At 5Plus (part of Pentadoc Group), we build production-grade AI systems that solve real operational problems for our customers, from intelligent document processing and RAG systems to agentic AI applications.\nAs a DevOps Engineer (m/f/d), you make sure these solutions run reliably, securely and at scale. You take technical responsibility for the cloud infrastructure behind our customer projects. That covers early architecture decisions, automated deployments, and day-to-day operation, monitoring and cost optimization across AWS, Azure and GCP.\nYou'll work closely with our AI engineers and with our customers' IT teams to turn unclear requirements into robust, compliant platforms. This role is hybrid: mostly remote (>90%), with occasional on-site presence at customer locations across Germany and at our office in Würzburg, Bavaria.\nMandatory : German language skills at C1 level or above.\nYo",
+      "description": "We are looking for a Product Engineer (Web) to join our Product Engineering team and contribute to the development and continuous improvement of our web platform.\nThis role combines strong frontend engineering skills with a product-oriented mindset. You will be responsible for building and maintaining user-facing web applications using React and TypeScript, while actively contributing to product strategy, UX decisions and technical discussions.\nBeyond implementation, you will work closely with Product, Design, Backend and DevOps teams to identify user needs, define solutions and deliver features that create measurable business value.\nYou will contribute to the entire user journey, from the first interaction with our marketing website to product onboarding, API integration and customer conversion. Key Responsibilities 1. Web Development & Frontend Engineering\nDesign, develop and maintain ",
       "requirements": [
-        "Remote",
-        "System and Network Administration"
+        "Engineering",
+        "Logistics and Supply Chain",
+        "Tech",
+        "Remote"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/pentadoc-gruppe/devops-engineer-cloud-kubernetes-wurzburg-377839",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/pentadoc-gruppe/devops-engineer-cloud-kubernetes-wurzburg-377839",
-      "scan_id": "arbeitnow-devops-engineer-cloud-kubernetes",
+      "url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
+      "scan_id": "arbeitnow-remote-product-engineer-web-germ",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-projektmanager-wegerecht-und-fla",
+      "id": "arbeitnow-associate-scientist-data-integri",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Projektmanager (m/w/d) Wegerecht und Flächensicherung - Erneuerbare Energien",
-      "organization": "Deutscher Bauservice GmbH",
-      "location": "Molbergen",
+      "title": "Associate Scientist Data Integrity (w/m/d)",
+      "organization": "Ascendis Pharma",
+      "location": "Heidelberg, Germany",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-17",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Description\nSie sind Chemiker, Biologe oder Techniker mit einer ausgeprägten Vorliebe für die Korrektheit von Daten im analytischen Kontext? Sie können sich mit einer Rolle als Datenhüter, Prozessgestalter oder Lösungsarchitekt gut identifizieren? Ihr Faible für Datenintegrität, statistische Auswertungen und die Fähigkeit, dies im wissenschaftlichen, interdisziplinären Kontext darzulegen sind noch nie so richtig gefordert worden? Sie wünschen sich, in einem kleinen, hochspezialisierten Team zu arbeiten und unmittelbar in anwendungsbezogene Forschungsprojekte eingebunden zu werden? Hier finden Sie die Aufgaben und Anforderungen für Ihren Traumjob!\nIhre Aufgaben:\nDurchführung, Planung und Entwicklung von Instrumentenfunktionstests\nEntwicklung und Implementierung von Datenintegritätsprinzipien im analytischen Labor\nEvaluation analytischer Methoden und Datenüberprüfung von Forschungsergebnis",
+      "requirements": [
+        "Science",
+        "Pharmaceuticals",
+        "Research & Product Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/ascendis-pharma/associate-scientist-data-integrity-heidelberg-399408",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/ascendis-pharma/associate-scientist-data-integrity-heidelberg-399408",
+      "scan_id": "arbeitnow-associate-scientist-data-integri",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-entrepreneur-in-residence-custom",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Entrepreneur in Residence – Customer Success Internship (m/w/d)",
+      "organization": "Arctory",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2777,22 +2750,49 @@
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "Du willst die Energiewende nicht nur begleiten – Du willst sie aktiv gestalten? Dann bist Du bei uns genau richtig.\nWir entwickeln und realisieren Projekte im Bereich Windenergie, Photovoltaik, Batteriespeicher (BESS) und Stromtrassen – und treiben damit die Energiewende aktiv voran. Für unser wachsendes Team suchen wir eine erfahrene Koordinationspersönlichkeit, die unsere Flächensicherungsprozesse strukturiert und zuverlässig steuert.\nBewirb Dich noch heute und komm in unser Team! Aufgaben\nGesamtverantwortung für die Steuerung und das Monitoring aller Flächensicherungs- und Wegerechtsverfahren\nEnge Abstimmung mit dem Außendienstteam (Flächenakquisiteure) sowie internen Fachabteilungen (Legal, Projektentwicklung, Genehmigung)\nBegleitung und Qualitätssicherung von Vertragsverhandlungen zu Pacht-, Gestattungs- und Dienstbarkeitsverträgen\nErstellung von Projektplänen, Statusberichten und K",
+      "description": "Munich · Internship · 6 months · Full-time · On-site 4 days a week · German and English About Arctory\nArctory is building the Enterprise OS for manufacturing.\nIn the coming years, factory workers will use one platform to do their jobs, instead of switching between ERP systems, spreadsheets, emails, and disconnected software. We're building the operating system they'll use.\nArctory lets factory teams build, deploy, and govern their own enterprise applications in minutes, simply by describing what they need. No developers required. From production planning and maintenance to quality checks, customer complaints, and supplier coordination, every process runs in one place, connected to the factory's existing systems.\nOur ambition is to become the software every factory employee uses, every day, on every shift.\nIn the last 8 months, Arctory has become the digitalization standard in 16 factorie",
       "requirements": [
-        "Power Engineering and Environmental Engineering"
+        "Customer Service"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/deutscher-bauservice-gmbh/projektmanager-wegerecht-und-flachensicherung-erneuerbare-energien-molbergen-341630",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/deutscher-bauservice-gmbh/projektmanager-wegerecht-und-flachensicherung-erneuerbare-energien-molbergen-341630",
-      "scan_id": "arbeitnow-projektmanager-wegerecht-und-fla",
+      "url": "https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-customer-success-internship-munich-202666",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-customer-success-internship-munich-202666",
+      "scan_id": "arbeitnow-entrepreneur-in-residence-custom",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-e-commerce-performance-marketing",
+      "id": "arbeitnow-entrepreneur-in-residence-market",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "E-Commerce & Performance Marketing Manager (m/w/d): D2C Lead, Remote",
-      "organization": "Glückstoff GmbH",
+      "title": "Entrepreneur in Residence – Marketing & Events Internship (m/w/d)",
+      "organization": "Arctory",
+      "location": "Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-17",
+      "employment_type": "On-site",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Munich · Internship · 6 months · Full-time · On-site 4 days a week · German and English About Arctory\nArctory is building the Enterprise OS for manufacturing.\nIn the coming years, factory workers will use one platform to do their jobs, instead of switching between ERP systems, spreadsheets, emails, and disconnected software. We're building the operating system they'll use.\nArctory lets factory teams build, deploy, and govern their own enterprise applications in minutes, simply by describing what they need. No developers required. From production planning and maintenance to quality checks, customer complaints, and supplier coordination, every process runs in one place, connected to the factory's existing systems.\nOur ambition is to become the software every factory employee uses, every day, on every shift.\nIn the last 8 months, Arctory has become the digitalization standard in 16 factorie",
+      "requirements": [
+        "Marketing Assistant"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-marketing-events-internship-munich-336470",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-marketing-events-internship-munich-336470",
+      "scan_id": "arbeitnow-entrepreneur-in-residence-market",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-klaviyo-account-manager-e-mail-s",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Klaviyo Account Manager (d/w/m) | E-Mail & SMS Retention",
+      "organization": "Email Scales Agency",
       "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2802,16 +2802,47 @@
       "posted_at": "2026-12-17",
       "employment_type": "Remote",
       "tracks": [
-        "Marketing (Non-Sales)"
+        "Banking & Finance",
+        "Data & Statistics"
       ],
-      "description": "Ein Shop. Eine Person. Volle Ownership.\nAuf Amazon sind wir groß geworden. Jetzt skalieren wir unseren eigenen Shopify-Shop, und dafür suchen wir dich als D2C Lead: remote, in Vollzeit, ab Januar 2027 oder passend zu deiner Kündigungsfrist, mit voller Ownership für E-Commerce, Media Buying und Performance Marketing.\nDu arbeitest heute als Media Buyer, Performance Marketing Manager, Paid Social Manager, Creative Strategist, Growth Manager oder E-Commerce Manager, in einer Agentur oder bei einer D2C-Marke? Und du willst nicht mehr zehn Kunden gleichzeitig betreuen, sondern eine Marke richtig groß machen? Dann lies weiter.\nGlückstoff steht seit 2021 für besseren Schlaf: ergonomische Kissen, Decken und Bezüge. Über 200.000 Kundinnen und Kunden in ganz Europa schlafen bereits mit unseren Produkten. Produkte, Nachfrage und Ware sind da. Du machst daraus einen D2C-Kanal, der profitabel wächst. ",
+      "description": "Du gibst morgens die Kampagne frei, die du mit deinem Kunden geplant hast. Mittags geht sie an Hunderttausende Abonnenten raus, und abends siehst du in Klaviyo, wie die Bestellungen reinlaufen.\nZiemlich guter Arbeitstag, oder?\nBei uns startest du nicht mit Probeaufgaben und Einlese-Marathon. Du bekommst von Anfang an eigene Kunden und echte Verantwortung.\nWir sind eine E-Mail- und SMS-Marketing-Agentur, Klaviyo Partner und Gewinner des Deutschen Agenturpreises. Unsere Kunden sind E-Commerce-Brands, die du wahrscheinlich aus deinem Instagram-Feed kennst, von jungen Shops bis zu Brands mit bis zu 25 Millionen Dollar Umsatz im Monat. Unser Spezialgebiet ist Retention: Kunden halten, Abos verlängern, Umsatz planbar machen.\nKlingt spannend? Dann lies weiter, wir suchen nämlich Verstärkung für unser Team:\nAufgaben\nKunden: Du betreust Online-Shops aus Bereichen wie Nahrungsergänzung, Beauty, Fa",
       "requirements": [
         "Remote",
-        "Online Marketing"
+        "CRM",
+        "Direct Marketing"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/gluckstoff-gmbh/e-commerce-performance-marketing-manager-d2c-lead-remote-berlin-214967",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/gluckstoff-gmbh/e-commerce-performance-marketing-manager-d2c-lead-remote-berlin-214967",
-      "scan_id": "arbeitnow-e-commerce-performance-marketing",
+      "url": "https://www.arbeitnow.com/jobs/companies/email-scales-agency/klaviyo-account-manager-e-mail-sms-retention-berlin-53150",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/email-scales-agency/klaviyo-account-manager-e-mail-sms-retention-berlin-53150",
+      "scan_id": "arbeitnow-klaviyo-account-manager-e-mail-s",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-ui-ux-communication-designer-ai-",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "UI/UX & Communication Designer (AI-Native, Design & Code) (m/f/d)",
+      "organization": "ZAUBAR",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-17",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "You were an excellent designer before generative AI existed. Today, you can bring almost anything you imagine to life yourself.\nWe're looking for an exceptional multidisciplinary designer with outstanding visual taste, strong UI/UX expertise, a passion for communication design and the technical ability to build digital products independently.\nSomeone who can design a beautiful mobile application, develop a compelling visual identity and turn an interactive concept into a working product using code and AI.\nAt ZAUBAR , we're transforming how people experience the physical world. Our platform enables museums, cultural institutions, tourism destinations and global brands to create immersive experiences using augmented reality, generative AI and spatial computing.\nWith MiniLocals , we're building a new way to explore the world. Imagine discovering cities through interactive 3D maps, stepping ",
+      "requirements": [
+        "Media",
+        "Screen and Web Design"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/zaubar/ui-ux-communication-designer-ai-native-design-code-berlin-257938",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/zaubar/ui-ux-communication-designer-ai-native-design-code-berlin-257938",
+      "scan_id": "arbeitnow-ui-ux-communication-designer-ai-",
       "http_verified": true,
       "live": true
     }
