@@ -1,8 +1,34 @@
 {
-  "updated_at": "2026-12-17T10:49:07.508440+00:00",
+  "updated_at": "2026-12-17T17:44:25.690301+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "items": [
+    {
+      "id": "oc-28031",
+      "program": "University of Rochester Summer Program 2027 USA (Fully Funded)",
+      "country": "USA",
+      "degree": "Fellowship / Summer Research",
+      "moi_accepted": "IELTS / MOI (Check Dept)",
+      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
+      "deadline": "8th January 2027",
+      "deadline_iso": "2027-01-08",
+      "days_left": 22,
+      "published_date": "2026-12-17",
+      "timing_advice": "Applications are now open for the University of Rochester International Student Summer Research Program 2027. This fully funded summer research program offers undergraduate and master’s students from around the world the opportunity to cond",
+      "funding": "See Live Call (Official Portal Terms)",
+      "required_docs": [
+        "IELTS / Language Proof",
+        "Academic Transcript & Provisional Cert",
+        "Recommendation Letters (2)",
+        "Academic CV"
+      ],
+      "url": "https://www.sas.rochester.edu/chm/undergraduate/i-scholar.html",
+      "source_article_url": "https://opportunitiescorners.com/university-of-rochester-summer-program-2027/",
+      "scan_id": "oc-28031",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/oc-28031.jpg"
+    },
     {
       "id": "oc-28025",
       "program": "World Press Institute Fellowship 2027 in USA (Fully Funded)",
@@ -198,8 +224,7 @@
       "source_article_url": "https://opportunitiescorners.com/norway-international-summer-school-2027/",
       "scan_id": "oc-27978",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/oc-27978.jpg"
+      "live": true
     },
     {
       "id": "oc-27974",
