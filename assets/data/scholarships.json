@@ -1,8 +1,31 @@
 {
-  "updated_at": "2026-12-18T04:18:09.960852+00:00",
+  "updated_at": "2026-12-18T14:44:58.160007+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "items": [
+    {
+      "id": "oc-28034",
+      "program": "Summer Peacebuilding Institute 2027 in USA (Fully Funded)",
+      "country": "USA",
+      "degree": "Fellowship / Summer Research",
+      "moi_accepted": "Check Portal",
+      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
+      "deadline": "30th January 2027",
+      "deadline_iso": "2027-01-30",
+      "days_left": 43,
+      "published_date": "2026-12-18",
+      "timing_advice": "Applications are now open for the Fully Funded Summer Peacebuilding Institute (SPI) 2027 at Eastern Mennonite University (EMU) in the United States. This international programme welcomes participants from different countries and professiona",
+      "funding": "See Live Call (Official Portal Terms)",
+      "required_docs": [
+        "Recommendation Letters (2)"
+      ],
+      "url": "https://emu.edu/spi/",
+      "source_article_url": "https://opportunitiescorners.com/summer-peacebuilding-institute-2027/",
+      "scan_id": "oc-28034",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/oc-28034.jpg"
+    },
     {
       "id": "oc-28031",
       "program": "University of Rochester Summer Program 2027 USA (Fully Funded)",
@@ -199,8 +222,7 @@
       "source_article_url": "https://opportunitiescorners.com/yef-turkiye-2027/",
       "scan_id": "oc-27981",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/oc-27981.jpg"
+      "live": true
     },
     {
       "id": "oc-27978",
@@ -269,30 +291,6 @@
       "url": "https://jobs.greenclimate.fund/en/sites/CX_1001/jobs?_gl=1*rsgwbq*_ga*NDg3MTk4MDExLjE3ODg2OTE5NTM.*_ga_1G93H3NSBL*czE3OTY4MTgzMzUkbzIkZzAkdDE3OTY4MTgzMzUkajYwJGwwJGgw*_ga_R4E8SRK8JR*czE3OTY4MTgzMzUkbzMkZzAkdDE3OTY4MTgzMzUkajYwJGwwJGgw&amp;keyword=internship&amp;mode=location",
       "source_article_url": "https://opportunitiescorners.com/gcf-internship-2027-south-korea/",
       "scan_id": "oc-27969",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "oc-27958",
-      "program": "Islamic Development Bank IsDB Scholarship 2027 (Fully Funded)",
-      "country": "International",
-      "degree": "Master's / PhD / Research",
-      "moi_accepted": "Check Portal",
-      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
-      "deadline": "8th January 2027",
-      "deadline_iso": "2027-01-08",
-      "days_left": 21,
-      "published_date": "2026-12-08",
-      "timing_advice": "The applications are now open for the Islamic Development Bank (IsDB) Scholarship 2027. It is fully funded and one of the largest scholarship programs to pursue a Bachelor’s, Master’s, PhD, or Postdoc at IsDB Partner Universities. The IsDB ",
-      "funding": "See Live Call (Official Portal Terms)",
-      "required_docs": [
-        "Transcript & Provisional Cert",
-        "Official English MOI / Test",
-        "CV & Motivation Letter"
-      ],
-      "url": "https://www.isdb.org/scholarships",
-      "source_article_url": "https://opportunitiescorners.com/islamic-development-bank-isdb-scholarship-2027/",
-      "scan_id": "oc-27958",
       "http_verified": true,
       "live": true
     },
