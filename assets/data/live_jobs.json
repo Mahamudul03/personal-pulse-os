@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T14:44:58.160007+00:00",
+  "updated_at": "2026-12-18T20:21:57.283297+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
-  "visual_scans": 32,
+  "visual_scans": 31,
   "counts": {
     "bd_govt": 16,
     "bd_private": 48,
@@ -10,38 +10,6 @@
     "total": 92
   },
   "jobs": [
-    {
-      "id": "teletalk-15653",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Cashier (ক্যাশিয়ার)",
-      "organization": "Anti-Corruption Commission(ACC)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 13,
-      "posted_at": "2026-12-09",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15653).\nOrganization: Anti-Corruption Commission(ACC) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:  04.01.0000.104.99.009.26.50117. Apply via: https://acc.teletalk.com.bd/acc_2026/.\nCommission comprises of one Chairman and two Commissioners. Presently, Ex Sr. Secretary of the Government Mr. Mohammad Moinuddin Abdullah holds the post of the Chairman while the two Commissioners are Ex Distrct Judge Mr Md Jahurul Haque and Ex Senior Secretary to the Government Dr Md Mozammel Haque Khan. The chairman presides over all the meetings",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15653",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1796696735966.pdf",
-      "apply_url": "https://acc.teletalk.com.bd/acc_2026/",
-      "scan_id": "teletalk-15653",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15653.jpg"
-    },
     {
       "id": "teletalk-15652",
       "category": "BD Government",
@@ -75,36 +43,36 @@
       "scan_img": "assets/data/scans/teletalk-15652.jpg"
     },
     {
-      "id": "teletalk-15828",
+      "id": "teletalk-15831",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Assistant-cum-Computer Typist (অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক)",
-      "organization": "Ministry of Religious Affairs (MORA)",
+      "title": "Office Support Staff (অফিস সহায়ক)",
+      "organization": "Anti-Corruption Commission(ACC)",
       "location": "Bangladesh (Official Govt Posting)",
       "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
       "salary_bdt_est": 25000,
-      "deadline": "2027-01-10",
-      "deadline_iso": "2027-01-10",
-      "days_left": 23,
-      "posted_at": "2026-12-20",
-      "vacancies": "04",
+      "deadline": "2027-01-14",
+      "deadline_iso": "2027-01-14",
+      "days_left": 27,
+      "posted_at": "2026-12-21",
+      "vacancies": "10",
       "employment_type": "Government / Statutory Circular",
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15828).\nOrganization: Ministry of Religious Affairs (MORA) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No: 16.00.0000.001.18.018.26.1471. Apply via: https://mora.teletalk.com.bd/.\nWelcome to the official website of Ministry of Religious Affairs.After the independence of Bangladesh, Religious Affairs activities started under Ministry of Education. Then, the Ministry was under the Ministry of Sports, Culture and Religion. In January 25, 1980 Ministry of Religious Affairs started as a separate Ministry of the Government of the ",
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15831).\nOrganization: Anti-Corruption Commission(ACC) | Vacancies: 10 | Age: 18-32.\nMemo / Circular No:  04.01.0000.104.99.009.26.50859. Apply via: https://acc.teletalk.com.bd/acc_2026/.\nCommission comprises of one Chairman and two Commissioners. Presently, Ex Sr. Secretary of the Government Mr. Mohammad Moinuddin Abdullah holds the post of the Chairman while the two Commissioners are Ex Distrct Judge Mr Md Jahurul Haque and Ex Senior Secretary to the Government Dr Md Mozammel Haque Khan. The chairman presides over all the meetings",
       "requirements": [
         "Age 18-32 yrs",
-        "Vacancies: 04",
+        "Vacancies: 10",
         "See Official Circular PDF"
       ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/480?jobId=15828",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797492416728.pdf",
-      "apply_url": "https://mora.teletalk.com.bd/",
-      "scan_id": "teletalk-15828",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15831",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797495239696.pdf",
+      "apply_url": "https://acc.teletalk.com.bd/acc_2026/",
+      "scan_id": "teletalk-15831",
       "http_verified": true,
       "live": true,
-      "scan_img": "assets/data/scans/teletalk-15828.jpg"
+      "scan_img": "assets/data/scans/teletalk-15831.jpg"
     },
     {
       "id": "teletalk-15829",
@@ -137,6 +105,37 @@
       "http_verified": true,
       "live": true,
       "scan_img": "assets/data/scans/teletalk-15829.jpg"
+    },
+    {
+      "id": "teletalk-15828",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Office Assistant-cum-Computer Typist (অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক)",
+      "organization": "Ministry of Religious Affairs (MORA)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-10",
+      "deadline_iso": "2027-01-10",
+      "days_left": 23,
+      "posted_at": "2026-12-20",
+      "vacancies": "04",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15828).\nOrganization: Ministry of Religious Affairs (MORA) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No: 16.00.0000.001.18.018.26.1471. Apply via: https://mora.teletalk.com.bd/.\nWelcome to the official website of Ministry of Religious Affairs.After the independence of Bangladesh, Religious Affairs activities started under Ministry of Education. Then, the Ministry was under the Ministry of Sports, Culture and Religion. In January 25, 1980 Ministry of Religious Affairs started as a separate Ministry of the Government of the ",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 04",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/480?jobId=15828",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797492416728.pdf",
+      "apply_url": "https://mora.teletalk.com.bd/",
+      "scan_id": "teletalk-15828",
+      "http_verified": true,
+      "live": true
     },
     {
       "id": "teletalk-15819",
@@ -203,38 +202,6 @@
       "scan_img": "assets/data/scans/teletalk-15821.jpg"
     },
     {
-      "id": "teletalk-15800",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Steno-Typist-cum-Computer Operator (সাঁট-মুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর)",
-      "organization": "Geological Survey of Bangladesh (GSB)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-06",
-      "deadline_iso": "2027-01-06",
-      "days_left": 19,
-      "posted_at": "2026-12-17",
-      "vacancies": "02",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15800).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 02 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 02",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15800",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797480468996.pdf",
-      "apply_url": "https://gsb.teletalk.com.bd/",
-      "scan_id": "teletalk-15800",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15800.jpg"
-    },
-    {
       "id": "teletalk-15801",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
@@ -267,35 +234,36 @@
       "scan_img": "assets/data/scans/teletalk-15801.jpg"
     },
     {
-      "id": "teletalk-15794",
+      "id": "teletalk-15807",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
-      "title": "Driver (গাড়িচালক)",
-      "organization": "Bangladesh Bureau of Statistics(BBS)",
+      "title": "Drilling Assistant Grade-2 (ড্রিলিং এসিসটেন্ট গ্রেড-২)",
+      "organization": "Geological Survey of Bangladesh (GSB)",
       "location": "Bangladesh (Official Govt Posting)",
       "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
       "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 13,
+      "deadline": "2027-01-06",
+      "deadline_iso": "2027-01-06",
+      "days_left": 19,
       "posted_at": "2026-12-17",
       "vacancies": "01",
       "employment_type": "Government / Statutory Circular",
       "tracks": [
-        "Data & Statistics"
+        "Research & M&E"
       ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15794).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15807).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
       "requirements": [
         "Age 18-32 yrs",
         "Vacancies: 01",
         "See Official Circular PDF"
       ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15794",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797328859623.pdf",
-      "apply_url": "https://bbs.teletalk.com.bd/",
-      "scan_id": "teletalk-15794",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15807",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797481490349.pdf",
+      "apply_url": "https://gsb.teletalk.com.bd/",
+      "scan_id": "teletalk-15807",
       "http_verified": true,
-      "live": true
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15807.jpg"
     },
     {
       "id": "teletalk-15795",
@@ -325,6 +293,37 @@
       "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797328916803.pdf",
       "apply_url": "https://bbs.teletalk.com.bd/",
       "scan_id": "teletalk-15795",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "teletalk-15794",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Driver (গাড়িচালক)",
+      "organization": "Bangladesh Bureau of Statistics(BBS)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 13,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15794).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15794",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797328859623.pdf",
+      "apply_url": "https://bbs.teletalk.com.bd/",
+      "scan_id": "teletalk-15794",
       "http_verified": true,
       "live": true
     },
@@ -1087,36 +1086,6 @@
       "live": true
     },
     {
-      "id": "bdjobs-1558082",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Research Trainee",
-      "organization": "The Royal Scientific Publications",
-      "location": "Purana Paltan",
-      "salary": "Tk. 30000 - 50000 (Monthly)",
-      "salary_bdt_est": 50000,
-      "deadline": "2026-12-18",
-      "deadline_iso": "2026-12-18",
-      "days_left": 0,
-      "posted_at": "2026-11-18",
-      "vacancies": "10",
-      "employment_type": "FullTime",
-      "tracks": [
-        "Research & M&E",
-        "Teaching & Academia",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "Research Trainee (Physics, Mathematics, Biology, ICT)\nWhat You’ll Do:\nCreate, edit, or manage high-quality educational content. Ensure each project aligns with academic standards, deadlines, and student needs.\nDesign books that are as visually intelligent as they are academically rich.\nBlend bangla warmth with international quality.\nRethink how students engage with content — illustrations, mind maps, infographics, QR codes, problem walkthroughs.\nConduct fact-checking and quality control of written and visual content. Stay updated with academic standards and curriculum changes.\nThink like a student, write like a teacher, design like a genius. Be a part of a dynamic team that’s redefining how Bangladesh learns.\n\nBachelor/Honors\nBachelor/Honors\nMasters",
-      "requirements": [
-        "Bachelor/Honors"
-      ],
-      "url": "https://bdjobs.com/h/details/1558082?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1558082?ln=1",
-      "scan_id": "bdjobs-1558082",
-      "http_verified": true,
-      "live": true
-    },
-    {
       "id": "bdjobs-1563763",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -1142,64 +1111,6 @@
       "url": "https://bdjobs.com/h/details/1563763?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1563763?ln=1",
       "scan_id": "bdjobs-1563763",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "bdjobs-1558344",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "AI Research Scientist",
-      "organization": "Advanced AI Lab Ltd.",
-      "location": "Dhaka",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-18",
-      "deadline_iso": "2026-12-18",
-      "days_left": 0,
-      "posted_at": "2026-11-19",
-      "vacancies": "1",
-      "employment_type": "FullTime",
-      "tracks": [
-        "Data & Statistics",
-        "Research & M&E"
-      ],
-      "description": "About Advanced AI Lab\nAdvanced AI Lab Limited is an AI research and product company based in Dhaka, Bangladesh. We have two goals: to carry out fundamental research in artificial intelligence, and to turn that research into products built for the world.\nWe work on real problems, with real data and real users, across pharmaceuticals, healthcare, agriculture, consumer goods, retail and manufacturing. That means our work is tested in the field, not just on benchmarks.\nWe are building a team of researchers, engineers, designers and domain experts who want to do ambitious work from Bangladesh, for the world. Join early, and you will help shape what we build, how we work and the culture of the lab.\nThe Role\nWe exist to do fundamental AI research, not only to apply what others publish. As an AI Research Scientist, you will choose important open problems, form hypotheses, run rigorous experiment",
-      "requirements": [
-        "PhD in Computer Science, Machine Learning, Statistics, Mathematic"
-      ],
-      "url": "https://bdjobs.com/h/details/1558344?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1558344?ln=1",
-      "scan_id": "bdjobs-1558344",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "bdjobs-1558337",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "AI Research Engineer",
-      "organization": "Advanced AI Lab Ltd.",
-      "location": "Dhaka",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-18",
-      "deadline_iso": "2026-12-18",
-      "days_left": 0,
-      "posted_at": "2026-11-19",
-      "vacancies": "1",
-      "employment_type": "FullTime",
-      "tracks": [
-        "Data & Statistics",
-        "Research & M&E"
-      ],
-      "description": "About Advanced AI Lab\nAdvanced AI Lab Limited is an AI research and product company based in Dhaka, Bangladesh. We have two goals: to carry out fundamental research in artificial intelligence, and to turn that research into products built for the world.\nWe work on real problems, with real data and real users, across pharmaceuticals, healthcare, agriculture, consumer goods, retail and manufacturing. That means our work is tested in the field, not just on benchmarks.\nWe are building a team of researchers, engineers, designers and domain experts who want to do ambitious work from Bangladesh, for the world. Join early, and you will help shape what we build, how we work and the culture of the lab.\nThe Role\nResearch ideas live or die on implementation. As an AI Research Engineer, you will turn new ideas into working experiments: training and fine-tuning models, building evaluation pipelines an",
-      "requirements": [
-        "Bachelor's or Master's degree in Computer Science, Electrical Eng"
-      ],
-      "url": "https://bdjobs.com/h/details/1558337?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1558337?ln=1",
-      "scan_id": "bdjobs-1558337",
       "http_verified": true,
       "live": true
     },
@@ -1292,6 +1203,92 @@
       "url": "https://bdjobs.com/h/details/1562502?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1562502?ln=1",
       "scan_id": "bdjobs-1562502",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "bdjobs-1559241",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Senior Manager (Research & Development)",
+      "organization": "A Group of Company",
+      "location": "Anywhere in Bangladesh",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2026-12-22",
+      "deadline_iso": "2026-12-22",
+      "days_left": 4,
+      "posted_at": "2026-11-22",
+      "vacancies": "1",
+      "employment_type": "FullTime",
+      "tracks": [
+        "Research & M&E",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Lead research, design, development, and innovation of LED lighting, switches, sockets, ceiling fans, electrical wires & cables, and other electrical products.\nDevelop new products and improve existing product designs, functionality, durability, safety, and cost efficiency.\nOversee product prototyping, technical testing, validation, and commercial production readiness.\nConduct competitor product benchmarking and market analysis, focusing on leading electrical and electronics brands in Bangladesh.\nDrive value engineering, product localization, raw material optimization, and manufacturing cost reduction without compromising quality.\nSupervise technical testing of LED performance, electrical safety, fan efficiency, switch/socket durability, and cable conductor resistance, insulation, and electrical properties.\nEnsure compliance with applicable BSTI, BDS, IEC, and other relevant national and ",
+      "requirements": [
+        "Bachelor of Science (BSc) in Electrical & Electronic Engineering"
+      ],
+      "url": "https://bdjobs.com/h/details/1559241?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1559241?ln=1",
+      "scan_id": "bdjobs-1559241",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "bdjobs-1564296",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Manager - Research and Communication",
+      "organization": "Practical Action - Bangladesh.",
+      "location": "Dhaka",
+      "salary": "Tk. 139608 (Monthly)",
+      "salary_bdt_est": 139608,
+      "deadline": "2026-12-19",
+      "deadline_iso": "2026-12-19",
+      "days_left": 1,
+      "posted_at": "2026-12-06",
+      "vacancies": "1",
+      "employment_type": "FullTime",
+      "tracks": [
+        "Research & M&E",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "The purpose of this role is to provide strategic leadership and management in developing and implementing Practical Action`s research, training, communication, marketing and advocacy strategies. The role will strengthen the organisation`s profile, visibility and influence through effective internal and external communications, brand positioning, advocacy initiatives and stakeholder engagement. S/he will lead and manage the communication team, build strategic relationships and ensure effective delivery of communication priorities to achieve organisational objectives and lasting impact.\nKey Accountabilities\nStrategic Communication and Planning\nDevelop and implement communication and marketing strategies aligned with organisational objectives, programme priorities and donor requirements.\nDevelop and implement social media strategies to strengthen organisational visibility, increase audience",
+      "requirements": [
+        "5 to 7 years"
+      ],
+      "url": "https://bdjobs.com/h/details/1564296?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1564296?ln=1",
+      "scan_id": "bdjobs-1564296",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "bdjobs-1559234",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Intern - Research & Development (R&D)",
+      "organization": "A Group of Company",
+      "location": "Anywhere in Bangladesh",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2026-12-22",
+      "deadline_iso": "2026-12-22",
+      "days_left": 4,
+      "posted_at": "2026-11-22",
+      "vacancies": "1",
+      "employment_type": "FullTime",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "Assist in research, design, development, and improvement of electrical and electronic products.\nSupport product testing, troubleshooting, and performance evaluation.\nAssist in developing and improving LED lighting, switches, sockets, fans, and other electrical products.\nConduct technical analysis, product benchmarking, and market research on new technologies.\nSupport prototype development, quality testing, and product validation.\nPrepare technical documentation, test reports, and product specifications.\nCoordinate with Production, Quality Control, and other departments for product development initiatives.\nPerform other R&D-related tasks assigned by the supervisor.\n\nBachelor of Science (BSc) in Electrical & Electronic Engineering",
+      "requirements": [
+        "Bachelor of Science (BSc) in Electrical & Electronic Engineering"
+      ],
+      "url": "https://bdjobs.com/h/details/1559234?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1559234?ln=1",
+      "scan_id": "bdjobs-1559234",
       "http_verified": true,
       "live": true
     },
@@ -2631,12 +2628,12 @@
       "live": true
     },
     {
-      "id": "arbeitnow-projektmanager-mwd-fur-polizei-i",
+      "id": "arbeitnow-enterprise-account-executive-332",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Projektmanager (m,w,d) für Polizei / innere Sicherheit",
-      "organization": "Codefy GmbH",
-      "location": "Heidelberg",
+      "title": "Enterprise Account Executive",
+      "organization": "Elastic",
+      "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2645,53 +2642,26 @@
       "posted_at": "2026-12-18",
       "employment_type": "On-site",
       "tracks": [
-        "General Graduate Fit"
+        "Banking & Finance",
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
       ],
-      "description": "Wir sind\nWir sind Codefy – ein dynamisches und erfolgreiches Technologie-Startup aus Heidelberg, das 2024 mit dem 1. Platz beim Landespreis für junge Unternehmen Baden-Württemberg ausgezeichnet wurde. In den letzten Jahren haben wir mit der Codefy Hybrid AI®-Plattform eine Technologie geschaffen, die in Justiz, Verwaltung und führenden Unternehmen hilft, umfangreiche und komplexe Verfahren zu erledigen. Wir suchen\nDich! Ein engagiertes und verantwortungsbewusstes Teammitglied, das unser Client-Solutions-Team verstärkt.\nDeine Kernaufgaben:\nOperative Projektdurchführung und Arbeitspakete bei der Einführung der Codefy-Software bei Kunden aus Polizei / Innere Sicherheit eigenständig planen und steuern\nTermine, Abhängigkeiten und offene Punkte im eigenen Aufgabenbereich nachhalten. Risiken frühzeitig erkennen und Entscheidungen vorbereiten.\nAnforderungen und nächste Schritte mit den zuständig",
+      "description": "<div class=\"content-intro\"><p>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.</p></div><p data-start=\"0\" data-end=\"543\"><strong data-start=\"0\" data-end=\"20\">What Is The Role</strong></p>\n<p>Elastic, the Data Analytics, AI, Search, Observability &amp; Security company; is seeking a dynamic Enterprise Account Executi",
       "requirements": [
-        "Project Management"
+        "Sales - EMEA - Central"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/codefy-gmbh/projektmanager-mwd-fur-polizei-innere-sicherheit-heidelberg-301775",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/codefy-gmbh/projektmanager-mwd-fur-polizei-innere-sicherheit-heidelberg-301775",
-      "scan_id": "arbeitnow-projektmanager-mwd-fur-polizei-i",
+      "url": "https://www.arbeitnow.com/jobs/companies/elastic/enterprise-account-executive-332607",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/elastic/enterprise-account-executive-332607",
+      "scan_id": "arbeitnow-enterprise-account-executive-332",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-junior-professional-consultant-i",
+      "id": "arbeitnow-mechanical-qc-inspector-germany-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Junior / Professional Consultant Ivalua – Test & Training (m/w/d)",
-      "organization": "parasus GmbH",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-18",
-      "employment_type": "Remote",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Über parasus\nDer Einkauf verändert sich rasant: Digitalisierung, Transparenz, Automatisierung durch künstliche Intelligenz und strategische Steuerung werden immer wichtiger. parasus ist eine Beratung für digitalen Einkauf mit Sitz in Walldorf. Seit 2018 begleiten wir Unternehmen branchenübergreifend von der Prozessanalyse bis zum Go-live – auf der Source-to-Pay-Plattform Ivalua, im SAP-Umfeld mit S/4HANA und der SAP BTP sowie mit eProcurement-Lösungen wie BeNeering und Procure Ai.\nDabei verstehen wir uns als Sparringspartner unserer Kunden: Wir denken Einkaufsprozesse neu, statt nur Systeme zu konfigurieren. Künstliche Intelligenz spielt dabei eine zentrale Rolle – in unseren Projekten wie in unserem Arbeitsalltag. Wer bei uns startet, bringt deshalb Neugier und echte Affinität zu KI mit. Mit einem Remote-First-Ansatz, einer offenen Kultur und viel Raum für Weiterbildung schaffen wir ein",
-      "requirements": [
-        "Remote",
-        "SAP/ERP Consulting",
-        "Development"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/junior-professional-consultant-ivalua-test-training-berlin-95617",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/junior-professional-consultant-ivalua-test-training-berlin-95617",
-      "scan_id": "arbeitnow-junior-professional-consultant-i",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-working-student-hardware-enginee",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Working Student – Hardware Engineering (UAS Propulsion & Power) (All Genders)",
-      "organization": "Skdse",
+      "title": "Mechanical QC Inspector | Germany",
+      "organization": "Kirbygroupengineering",
       "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2703,23 +2673,23 @@
       "tracks": [
         "Marketing (Non-Sales)"
       ],
-      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
+      "description": "<div class=\"content-intro\"><p></p>\n<ul>\n<li><strong>Permanent position available with a considerable portfolio of works for the next 5+ years</strong></li>\n<li><strong>To build your career by assisting in the delivery of ‘leading edge’ engineering projects.</strong></li>\n<li><strong>To work with a vibrant, agile and multi-functional team in delivering projects on time, safely, to budget and to the required quality standards.</strong></li>\n<li><strong>To benefit from Kirby’s Career Development Programmes that will enhance your leadership capability.</strong></li>\n<li><strong>To work with the best.</strong></li>\n<li><strong>Excellent package on offer with room for negotiations</strong></li>\n</ul>\n<p>&nbsp;&nbsp;<br><strong>About Kirby Group Engineering</strong><br>Kirby Group Engineering is an international multi-disciplinary engineering services contractor and leading provider of high-val",
       "requirements": [
-        "Engineering"
+        "Quality Control K220"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/working-student-hardware-engineering-uas-propulsion-power-all-genders-310357",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/working-student-hardware-engineering-uas-propulsion-power-all-genders-310357",
-      "scan_id": "arbeitnow-working-student-hardware-enginee",
+      "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/mechanical-qc-inspector-germany-20745",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/mechanical-qc-inspector-germany-20745",
+      "scan_id": "arbeitnow-mechanical-qc-inspector-germany-",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-frontend-engineer-all-gen",
+      "id": "arbeitnow-business-automation-ai-manager-a",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Frontend Engineer (All Genders)",
-      "organization": "Skdse",
-      "location": "Berlin",
+      "title": "Business Automation & AI Manager (all genders)",
+      "organization": "Foodji GmbH",
+      "location": "München, Bayern, Deutschland",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2728,25 +2698,25 @@
       "posted_at": "2026-12-18",
       "employment_type": "On-site",
       "tracks": [
-        "Marketing (Non-Sales)"
+        "Data & Statistics"
       ],
-      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
+      "description": "Automating the future and building the systems that make Foodji scale\nAutomation & AI sind dein Spielfeld und du weißt genau, wie man sie in echten Mehrwert verwandelt. Du bringst Struktur in komplexe Prozesse, denkst in Lösungen statt in Problemen und sorgst dafür, dass unsere Systeme nicht nur laufen, sondern mit uns wachsen. Der Bau unseres eigenen Foodji OS, das Operations & GTM steuert, ist genau die richtige Herausforderung für dich. Bei Foodji bekommst du die Bühne, um Automatisierung und AI dort einzusetzen, wo es wirklich zählt – mit spürbarer Wirkung auf unser gesamtes Business.\nDeine Mission bei Foodji\nEntwicklung und Implementierung komplexer, AI-gestützter Prozesse und Systeme von der Idee bis zum Go-Live. Dabei kannst du auf den Toolstack von Make.com , n8n, Claude (Code), Airtable & Snowflake zurückgreifen\nAktive Mitgestaltung unserer Datenarchitektur und unseres Context L",
       "requirements": [
-        "Minerva Frontline"
+        "Strategy & Innovation"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-frontend-engineer-all-genders-berlin-102794",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-frontend-engineer-all-genders-berlin-102794",
-      "scan_id": "arbeitnow-senior-frontend-engineer-all-gen",
+      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-382346",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-382346",
+      "scan_id": "arbeitnow-business-automation-ai-manager-a",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-ew-direction-finding-esti",
+      "id": "arbeitnow-senior-business-performance-anal",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior EW Direction Finding & Estimation Engineer (All Genders)",
-      "organization": "Skdse",
-      "location": "Berlin",
+      "title": "(Senior) Business Performance Analyst (all genders)",
+      "organization": "Foodji GmbH",
+      "location": "München, Bayern, Deutschland",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2755,80 +2725,25 @@
       "posted_at": "2026-12-18",
       "employment_type": "On-site",
       "tracks": [
-        "Marketing (Non-Sales)"
+        "Data & Statistics"
       ],
-      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
+      "description": "Foodji macht frisches, gutes Essen im Büro jederzeit verfügbar. Unsere autonomen Foodjis stehen in bald tausend Unternehmen in Deutschland, jede Transaktion, jede Lieferung und jedes Gericht erzeugt Daten. Diesen Datenschatz wollen wir noch konsequenter nutzen und die ganze Organisation befähigen, mit starkem AI-Enablement selbst mit Daten zu arbeiten. Dafür suchen wir dich.\nDu wirst Teil unseres Finance & BI Teams und arbeitest eng mit Controlling und BI. Wir bauen zusammen die Zahlenbasis, auf der Foodji gesteuert wird und gehen Fragen aus dem Business gemeinsam an: schnell, präzise und mit dem Anspruch, jede Frage bis zur Entscheidung durchzudenken.\nDeine Mission bei Foodji\nIst-Zahlen & Treiber: Du analysierst gemeinsam mit dem Controlling die operativen Treiber hinter den Ist-Zahlen und leitest konkrete Maßnahmen ab für alle Teams.\nPlanung: Du baust treiberbasierte Modelle für Budget",
       "requirements": [
-        "Electronic Warfare"
+        "Business Intelligence"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-ew-direction-finding-estimation-engineer-all-genders-berlin-168743",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-ew-direction-finding-estimation-engineer-all-genders-berlin-168743",
-      "scan_id": "arbeitnow-senior-ew-direction-finding-esti",
+      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/senior-business-performance-analyst-all-genders-munchen-39560",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/senior-business-performance-analyst-all-genders-munchen-39560",
+      "scan_id": "arbeitnow-senior-business-performance-anal",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-accountant-all-genders-be",
+      "id": "arbeitnow-founders-associate-shift-munich-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Accountant (All genders)",
-      "organization": "Skdse",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-18",
-      "employment_type": "On-site",
-      "tracks": [
-        "Banking & Finance",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
-      "requirements": [
-        "Finance"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-accountant-all-genders-berlin-47791",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-accountant-all-genders-berlin-47791",
-      "scan_id": "arbeitnow-senior-accountant-all-genders-be",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-ew-network-embedded-software-eng",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "EW Network & Embedded Software Engineer (All Genders)",
-      "organization": "Skdse",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-18",
-      "employment_type": "On-site",
-      "tracks": [
-        "Marketing (Non-Sales)"
-      ],
-      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
-      "requirements": [
-        "Electronic Warfare"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/ew-network-embedded-software-engineer-all-genders-berlin-94741",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/ew-network-embedded-software-engineer-all-genders-berlin-94741",
-      "scan_id": "arbeitnow-ew-network-embedded-software-eng",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-data-operations-labeling-special",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Data Operations & Labeling Specialist (All Genders)",
-      "organization": "Skdse",
-      "location": "Munich, Bavaria",
+      "title": "Founders Associate (Shift)",
+      "organization": "Microagi",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2838,15 +2753,96 @@
       "employment_type": "On-site",
       "tracks": [
         "Data & Statistics",
-        "Marketing (Non-Sales)"
+        "Research & M&E"
       ],
-      "description": "<div class=\"content-intro\"><p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.</span></p>\n<p><span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\">We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.</span><br><br></p>\n<p><span style=\"font-size: 12pt;\"><strong><span s",
+      "description": "Accelerating embodied AGI.\nThe next ten years of AI will not be won in software. They will be won in the physical world: in factories, hospitals, kitchens, fields, and homes. The companies that own that data will own the century.\nmicroagi is building it. We are a data research and deployment lab. Atlas captures the manual work inside Europe’s industrial champions, trains foundation models on it, and deploys the right robot onto the floor, with no teleoperation and no interruption to the line. Shift records how physical work actually happens and turns it into training-ready data.\nWe were founded by former Formula 1 engineers from Red Bull Racing and Mercedes, together with a researcher from the Alan Turing Institute. Our $55M seed round, the largest in German history, was led by Hummingbird with Northzone, LocalGlobe, Village Global, and redalpine. We are based in Munich, with our researc",
       "requirements": [
-        "Perception Data Operations"
+        "Shift"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/data-operations-labeling-specialist-all-genders-munich-bavaria-174898",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/data-operations-labeling-specialist-all-genders-munich-bavaria-174898",
-      "scan_id": "arbeitnow-data-operations-labeling-special",
+      "url": "https://www.arbeitnow.com/jobs/companies/microagi/founders-associate-shift-munich-364927",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/microagi/founders-associate-shift-munich-364927",
+      "scan_id": "arbeitnow-founders-associate-shift-munich-",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-forward-deployed-engineer-applie",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Forward Deployed Engineer, Applied AI",
+      "organization": "Se3",
+      "location": "Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-18",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Join SE3 Labs as Forward Deployed Engineer, Applied AI\nHelp bring applied AI into the real world by building Python and LLM-powered solutions for defence customers, owning client relationships and turning real operational needs into software that works. About SE3\nSE3 Labs builds spatial intelligence and autonomy software for unmanned systems. We combine 3D computer vision, state estimation and AI to help autonomous platforms perceive their surroundings, know where they are and operate when GPS and other sensors become unreliable. Defence is a core application of our work today.\nWe are growing to a team of 100+ people. Join at a stage where you can shape our Forward Deployed team, help build the team and grow your responsibilities as the company expands.\nOur founding team’s research has received more than 90,000 citations. You will work closely with technical founders and engineers with d",
+      "requirements": [
+        "Software"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/se3/forward-deployed-engineer-applied-ai-munich-47196",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/se3/forward-deployed-engineer-applied-ai-munich-47196",
+      "scan_id": "arbeitnow-forward-deployed-engineer-applie",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-facilities-manager-munich-84122",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Facilities Manager",
+      "organization": "Se3",
+      "location": "Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-18",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "About SE3 - Facilities Manager\nSE3 Labs is building Spatial AI by combining 3D computer vision with large language models (LLMs). We believe the ability to reason about and act within physical space is foundational to unlocking the next generation of automation, from construction to smart infrastructure, and ultimately, defense.\nNow, we’re building the physical platform to bring Spatial AI to life. That means high-performance, real-world robotic systems (starting with UAVs) and we’re looking for a hands-on workplace manager who’s ready to own hands-on operations at SE3.\nAbout the Role\nAs Facilities Manager at SE3 Labs, you will be the operational backbone that keeps our fast-moving company running smoothly. You will own core administrative processes across multiple offices and functions (e.g. finance, people operations, workplace operations, procurement), support leadership in day-to-day",
+      "requirements": [
+        "CEO Office"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/se3/facilities-manager-munich-84122",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/se3/facilities-manager-munich-84122",
+      "scan_id": "arbeitnow-facilities-manager-munich-84122",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-implementation-consultant-berlin",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Implementation Consultant (m/w/d)",
+      "organization": "Cosuno",
+      "location": "Berlin/Remote",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-18",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Über Cosuno\nDie Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunternehmer aus, und unsere agentische KI findet die passenden Firmen, erkennt Auffälligkeiten in Angeboten und vergleicht jeden Preis mit 6,5 Millionen Datenpunkten aus über 136 Milliarden Euro verarbeitetem Angebotsvolumen. Jede Ausschreibung macht die KI klüger. Die Ergebnisse sind messbar: Generalunternehmer senken ihre Kosten um rund 6 %, Nachunternehmer gewinnen 22 % mehr Volumen, und jeder neue Generalunternehmer-Kunde hat sich in diesem Jahr für unser KI-Produkt entschieden. 2019 in Berlin gegründet und von Cherry Ventures und Spark Capital mit über 40 Millionen Euro finanziert, skalieren wir mit diesem Kapital jetzt Sales, Cust",
+      "requirements": [
+        "Customer Success I Subcontractor"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/implementation-consultant-berlin-173686",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/cosuno/implementation-consultant-berlin-173686",
+      "scan_id": "arbeitnow-implementation-consultant-berlin",
       "http_verified": true,
       "live": true
     }
