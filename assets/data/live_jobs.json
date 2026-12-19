@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:34:42.308297+00:00",
+  "updated_at": "2026-12-19T22:49:57.002347+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 24,
@@ -2068,11 +2068,11 @@
       "live": true
     },
     {
-      "id": "arbeitnow-senior-software-engineer-ai-ml-7",
+      "id": "arbeitnow-principal-engineer-254521",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Software Engineer - AI/ML",
-      "organization": "mitratech",
+      "title": "Principal Engineer (m/f/d)",
+      "organization": "autoscout24",
       "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2082,26 +2082,25 @@
       "posted_at": "2026-12-19",
       "employment_type": "On-site",
       "tracks": [
-        "Banking & Finance",
         "Data & Statistics"
       ],
-      "description": "<p>At Mitratech, we are a team of technocrats focused on building world-class products that simplify operations in the Legal, Risk, Compliance, and HR functions. We are a close-knit, globally dispersed team that thrives in an ecosystem that supports individual excellence and takes pride in its diverse and inclusive work culture centered around great people practices, learning opportunities, and having fun! Our culture is the ideal blend of entrepreneurial spirit and enterprise investment, enabling the chance to move at a rapid pace with some of the most complex, leading-edge technologies available.</p>\n<p>For over 35 years, the experts at Mitratech have been focused on solving complex needs. Today, we serve 20,000 client companies of all sizes globally, representing 30% of the Fortune 500 and over 500,000 users in over 160 countries.</p>\n<p>As we continue to grow, we’re always looking fo",
+      "description": "<p><strong><span data-contrast=\"auto\">A career driven by you. </span></strong><span data-contrast=\"auto\">Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving and transforming things for our customers. We’re driven, ambitious and determined to do our best work, together. For a career that doesn’t stand still, where you can put your ideas in the driving seat and change the way the world moves, join our international community.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559685&quot;:0,&quot;335559737&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:257}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\">About the role</span></strong></",
       "requirements": [
-        "Development"
+        "Engineering"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227",
-      "scan_id": "arbeitnow-senior-software-engineer-ai-ml-7",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-254521",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-254521",
+      "scan_id": "arbeitnow-principal-engineer-254521",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-account-executive-dach-berlin-26",
+      "id": "arbeitnow-principal-engineer-183263",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Account Executive - DACH",
-      "organization": "Andercore",
-      "location": "Berlin",
+      "title": "Principal Engineer (m/f/d)",
+      "organization": "autoscout24",
+      "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2110,25 +2109,25 @@
       "posted_at": "2026-12-19",
       "employment_type": "On-site",
       "tracks": [
-        "Banking & Finance"
+        "Data & Statistics"
       ],
-      "description": "About Andercore\nAndercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry.\nIndustrial procurement is a €900B market in Europe alone and the largest manual market on earth. 95% of customers have no direct access to global supply chains. Materials pass through four or five intermediaries before they reach a site, and 40% of the margin evaporates on the way. For decades, the operating system of this industry was people: people to source, negotiate, finance, ship, and sell.\nWe built the alternative from scratch. We are the supplier. We buy from global sources and sell to European customers on our own account. Our AI runs the full trade: sourcing, quality, pricing, sales, logistics, credit, and",
+      "description": "<p><strong><span data-contrast=\"auto\">A career driven by you. </span></strong><span data-contrast=\"auto\">Join AutoScout24 Group and experience life in the fast lane. We’re not just leading the market; we’re creating it. We’re constantly innovating, evolving and transforming things for our customers. We’re driven, ambitious and determined to do our best work, together. For a career that doesn’t stand still, where you can put your ideas in the driving seat and change the way the world moves, join our international community.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;201341983&quot;:0,&quot;335551550&quot;:1,&quot;335551620&quot;:1,&quot;335559685&quot;:0,&quot;335559737&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:257}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\">About the role</span></strong></",
       "requirements": [
-        "Business Development"
+        "Engineering"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/andercore/account-executive-dach-berlin-266139",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/andercore/account-executive-dach-berlin-266139",
-      "scan_id": "arbeitnow-account-executive-dach-berlin-26",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-183263",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/autoscout24/principal-engineer-183263",
+      "scan_id": "arbeitnow-principal-engineer-183263",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-forward-deployed-engineer-audio-",
+      "id": "arbeitnow-product-manager-artificial-intel",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Forward Deployed Engineer (Audio & Voice AI)",
-      "organization": "ai-coustics",
-      "location": "Berlin",
+      "title": "Product Manager* – Artificial Intelligence",
+      "organization": "capco",
+      "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2139,23 +2138,23 @@
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "At ai-coustics, we are building one of the best audio labs in the world, and we are now recruiting exceptional talent to join it.\nVoice is becoming the primary interface for technology, but machines still can't hear the way people do. They struggle to follow a speaker through noise, tell several voices apart, or make sense of the room they are in. We are solving that. We build the audio intelligence layer for voice agents and Physical AI: models and developer tooling that let machines understand real-world sound.\nOur models already run in production. Voice AI companies like Perplexity, Telnyx, PolyAI, LiveKit, AssemblyAI and Telli use our SDK, and our models power thousands of agents and process millions of hours of audio every month.\nWe are backed by Connect Ventures, Partech and Inovia Capital, and by angel investors from Hugging Face, DeepMind and Amazon. We are a small team with a ve",
+      "description": "<p><strong>Product Manager* – Artificial Intelligence</strong></p>\n<p><strong>Location:</strong> Frankfurt am Main, Düsseldorf, Berlin, München (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p>\n<p><strong>Gestalte die Zukunft von Artificial Intelligence – von innovativen Produktideen bis zu skalierbaren Lösungen mit echtem Business Impact.</strong></p>\n<p><strong>Die Rolle</strong></p>\n<p>Als<em> </em>Product Manager* – Artificial Intelligence&nbsp;bei Capco gestaltest du die Entwicklung und erfolgreiche Vermarktung innovativer AI-Produkte, Lösungen und Acceleratoren.</p>\n<p>Du arbeitest an der Schnittstelle von Business, Technologie und Innovation. Dabei vernetzt du unterschiedliche Stakeholder, entwickelst unser AI-Produktportfolio strategisch weiter und übersetzt technologische Möglichkeiten in messbaren Mehrwert für unsere ",
       "requirements": [
-        "Data Scientist"
+        "Tech & Engineering"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/forward-deployed-engineer-audio-voice-ai-berlin-86437",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/forward-deployed-engineer-audio-voice-ai-berlin-86437",
-      "scan_id": "arbeitnow-forward-deployed-engineer-audio-",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-329758",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-329758",
+      "scan_id": "arbeitnow-product-manager-artificial-intel",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-marketing-manager-materni",
+      "id": "arbeitnow-product-manager-artificial-intel",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Marketing Manager - Maternity Cover",
-      "organization": "Sharkninjaoperatingllc",
-      "location": "Frankfurt am Main",
+      "title": "Product Manager* – Artificial Intelligence",
+      "organization": "capco",
+      "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2164,26 +2163,25 @@
       "posted_at": "2026-12-19",
       "employment_type": "On-site",
       "tracks": [
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
+        "General Graduate Fit"
       ],
-      "description": "<div class=\"content-intro\"><p><strong><span data-contrast=\"auto\">About Us</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:0,&quot;335559739&quot;:280}\">&nbsp;</span></p>\n<p>SharkNinja&nbsp;is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively&nbsp;impact&nbsp;people’s lives in homes around the world. <strong>Powered by two trusted, global brands, Shark and Ninja</strong>, the company has a proven&nbsp;track record&nbsp;of bringing disruptive innovation to market and developing one consumer product after another has allowed&nbsp;SharkNinja&nbsp;to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than&nbsp;4,100&nbsp;associates, the company’s products are sold ",
+      "description": "<p><strong>Product Manager* – Artificial Intelligence</strong></p>\n<p><strong>Location:</strong> Frankfurt am Main, Düsseldorf, Berlin, München (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p>\n<p><strong>Gestalte die Zukunft von Artificial Intelligence – von innovativen Produktideen bis zu skalierbaren Lösungen mit echtem Business Impact.</strong></p>\n<p><strong>Die Rolle</strong></p>\n<p>Als<em> </em>Product Manager* – Artificial Intelligence&nbsp;bei Capco gestaltest du die Entwicklung und erfolgreiche Vermarktung innovativer AI-Produkte, Lösungen und Acceleratoren.</p>\n<p>Du arbeitest an der Schnittstelle von Business, Technologie und Innovation. Dabei vernetzt du unterschiedliche Stakeholder, entwickelst unser AI-Produktportfolio strategisch weiter und übersetzt technologische Möglichkeiten in messbaren Mehrwert für unsere ",
       "requirements": [
-        "20000 - Brand Marketing"
+        "Tech & Engineering"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/sharkninjaoperatingllc/senior-marketing-manager-maternity-cover-frankfurt-am-main-391298",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/sharkninjaoperatingllc/senior-marketing-manager-maternity-cover-frankfurt-am-main-391298",
-      "scan_id": "arbeitnow-senior-marketing-manager-materni",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-172304",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-172304",
+      "scan_id": "arbeitnow-product-manager-artificial-intel",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-data-scientist-supply-ber",
+      "id": "arbeitnow-product-manager-artificial-intel",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Data Scientist, Supply",
-      "organization": "Vinteden",
-      "location": "Berlin",
+      "title": "Product Manager* – Artificial Intelligence",
+      "organization": "capco",
+      "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2192,25 +2190,78 @@
       "posted_at": "2026-12-19",
       "employment_type": "On-site",
       "tracks": [
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
+        "General Graduate Fit"
       ],
-      "description": "<div class=\"content-intro\"><h2><strong>Brief info about Vinted&nbsp;</strong></h2>\n<p data-renderer-start-pos=\"1796\">Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life – or even a third.<br>The Vinted Group is made up of three business units that support this mission:</p>\n<p data-renderer-start-pos=\"2141\"><a class=\"_2hGPVj98eZ _2i3C1kYbGa _2kH23qT6kp _1ubuxoD6gn _34b3D2vc3e _1NDpvb6wH8 _2wtOC9vc3e _3e11vU6wH8 _0hSAgbHZdu _00uqCYyL8i _3xtjKN0Rl6 _0H9qDF6wH8 _24h04i2Njc _1mT5xdRAKS _0bjKvDcjp5 _0WKd3G4z3T _23rrnHo10F _1UtDYzM7Tp _32C2rkyL8i _0i9AWA0Rl6 _0mm6KQ6wH8 _10n1R5M7Tp _0DCa9Ds4Fm _3932vv0Rl6 _02cRtH6wH8 _1B4rbIo10F _0clgaMM7Tp _3WzCGis4Fm _0NqVRt0Rl6 _3BKYwu6wH8 _3sFUREDdj4 _0CMRbkAwSC _2nT",
+      "description": "<p><strong>Product Manager* – Artificial Intelligence</strong></p>\n<p><strong>Location:</strong> Frankfurt am Main, Düsseldorf, Berlin, München (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p>\n<p><strong>Gestalte die Zukunft von Artificial Intelligence – von innovativen Produktideen bis zu skalierbaren Lösungen mit echtem Business Impact.</strong></p>\n<p><strong>Die Rolle</strong></p>\n<p>Als<em> </em>Product Manager* – Artificial Intelligence&nbsp;bei Capco gestaltest du die Entwicklung und erfolgreiche Vermarktung innovativer AI-Produkte, Lösungen und Acceleratoren.</p>\n<p>Du arbeitest an der Schnittstelle von Business, Technologie und Innovation. Dabei vernetzt du unterschiedliche Stakeholder, entwickelst unser AI-Produktportfolio strategisch weiter und übersetzt technologische Möglichkeiten in messbaren Mehrwert für unsere ",
       "requirements": [
-        "Data Science & Analytics"
+        "Tech & Engineering"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/vinteden/senior-data-scientist-supply-berlin-222659",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/vinteden/senior-data-scientist-supply-berlin-222659",
-      "scan_id": "arbeitnow-senior-data-scientist-supply-ber",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-227461",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-227461",
+      "scan_id": "arbeitnow-product-manager-artificial-intel",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-product-manager-back-offi",
+      "id": "arbeitnow-product-manager-artificial-intel",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Product Manager – Back Office (f/m/d)",
-      "organization": "Zeal Network",
+      "title": "Product Manager* – Artificial Intelligence",
+      "organization": "capco",
+      "location": "",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-19",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "<p><strong>Product Manager* – Artificial Intelligence</strong></p>\n<p><strong>Location:</strong> Frankfurt am Main, Düsseldorf, Berlin, München (Hybrid) | <strong>Practice Area:</strong> Technology &amp; Engineering | <strong>Type:</strong> Permanent</p>\n<p><strong>Gestalte die Zukunft von Artificial Intelligence – von innovativen Produktideen bis zu skalierbaren Lösungen mit echtem Business Impact.</strong></p>\n<p><strong>Die Rolle</strong></p>\n<p>Als<em> </em>Product Manager* – Artificial Intelligence&nbsp;bei Capco gestaltest du die Entwicklung und erfolgreiche Vermarktung innovativer AI-Produkte, Lösungen und Acceleratoren.</p>\n<p>Du arbeitest an der Schnittstelle von Business, Technologie und Innovation. Dabei vernetzt du unterschiedliche Stakeholder, entwickelst unser AI-Produktportfolio strategisch weiter und übersetzt technologische Möglichkeiten in messbaren Mehrwert für unsere ",
+      "requirements": [
+        "Tech & Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-362096",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/capco/product-manager-artificial-intelligence-362096",
+      "scan_id": "arbeitnow-product-manager-artificial-intel",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-talent-people-strategy-internshi",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Talent & People Strategy Internship (all genders)",
+      "organization": "Lio",
+      "location": "Munich Office",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-19",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "As Talent & People Strategy Intern at Lio, you will help build the team and people infrastructure behind one of Europe’s fastest-growing AI companies.\nBacked by a16z and Y Combinator, we are building a category-defining product and an exceptional team to match. Working closely with the People & Culture team and our hiring managers, you will identify and engage outstanding talent while helping establish the systems and processes that will support Lio as we scale.\nThis isn’t a role where you simply support existing people operations. You will help build them from the ground up.\nWhat You'll Do\nIn this role, you will:\nActively identify and approach exceptional candidates, building a strong pipeline of A-players who can shape Lio’s next stage of growth\nTake ownership of sourcing projects using LinkedIn Recruiter: from defining target profiles and building searches to crafting outreach that ge",
+      "requirements": [
+        "Business Operations"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/talent-people-strategy-internship-all-genders-munich-49549",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/talent-people-strategy-internship-all-genders-munich-49549",
+      "scan_id": "arbeitnow-talent-people-strategy-internshi",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-clinical-implementation-manager-",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Clinical Implementation Manager  (m/f/d)",
+      "organization": "Mindpeak",
       "location": "Hamburg",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2220,71 +2271,15 @@
       "posted_at": "2026-12-19",
       "employment_type": "On-site",
       "tracks": [
-        "General Graduate Fit"
+        "Data & Statistics"
       ],
-      "description": "ZEAL Network SE is an international group shaping the future of digital lotteries and dream-driven experiences. As Germany’s leading online lottery provider through LOTTO24 and Tipp24, and a partner of Spain’s ONCE, ZEAL combines innovation, technology, and entertainment to inspire millions of customers. With ventures such as Freiheit+, Traumhausverlosung, Traumautoverlosung and ZEAL Ventures, the company also invests in new business models and emerging e-commerce brands. Driven by a diverse team of 350+ professionals, ZEAL fosters a collaborative, ambitious culture focused on turning dreams into reality.\nZEAL’s Core Platform powers our business operations, from player accounts and payments to compliance, draws, and marketing. We are transforming its fragmented Back Office into a unified, self-service product designed around the needs of our internal users. As our new Senior Product Mana",
+      "description": "Company overview\nMindpeak is building cutting-edge AI technology to transform cancer diagnostics for the better. Our AI-powered software is already in clinical use across more than 25 countries, helping pathologists assess tumour tissue faster, more accurately, and more consistently. Every year, tens of thousands of cancer patients already benefit from quicker and more accurate diagnoses enabled by our technology.\nOur mission is to scale this impact worldwide and help make personalised, effective cancer treatment accessible to every patient no matter where they are. By combining state-of-the-art AI with real-world clinical impact, we're working toward a future where every cancer patient gets the best possible diagnosis and, ultimately, the best possible care.\nThe role\nLaboratories are digitising fast, and demand for our diagnostic AI has outgrown the way we deliver it. Every new lab is a",
       "requirements": [
-        "Product & UX"
+        "Medical"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-product-manager-back-office-hamburg-265040",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-product-manager-back-office-hamburg-265040",
-      "scan_id": "arbeitnow-senior-product-manager-back-offi",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-performance-marketing-man",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior Performance Marketing Manager (f/m/d)",
-      "organization": "Zeal Network",
-      "location": "Hamburg",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-19",
-      "employment_type": "On-site",
-      "tracks": [
-        "Marketing (Non-Sales)"
-      ],
-      "description": "ZEAL Network SE is a dynamic, international group of companies that has been creating exciting and innovative lottery experiences for over 20 years. As Germany’s largest provider of online lotteries through our brands LOTTO24 and Tipp24, and a trusted partner of Spain’s ONCE, the second-largest national lottery, we’re shaping the future of the lottery industry. We are passionate about driving innovation, as demonstrated by our newest brands, Freiheit+ and Traumhausverlosung, which bring fresh and exciting dreams to life. Additionally, through ZEAL Ventures, we invest in inspiring e-commerce start-ups like Omaze and DAYMADE, fueling fresh ideas and opportunities.\nOur team of 350+ professionals from diverse backgrounds is united by a visionary mindset, a passion for collaboration, and a commitment to inspire dreams. At ZEAL, we empower our people to think ambitiously and work together towa",
-      "requirements": [
-        "Marketing & Design"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-performance-marketing-manager-hamburg-367764",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-performance-marketing-manager-hamburg-367764",
-      "scan_id": "arbeitnow-senior-performance-marketing-man",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-trainee-planungsingenieurin-fern",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Trainee - Planungsingenieur:in Fernwärme",
-      "organization": "Ingenieurbüro Fokus Versorgung GmbH",
-      "location": "Neustadt am Rübenberge",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-19",
-      "employment_type": "On-site",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Fernwärme gestalten – von der ersten Netzphilosophie bis zur fertigen Trasse.\nWer ganze Städte mit Wärme versorgen will, lernt das bei uns überall - auf der Baustelle, im Büro, vor Ort bei Kunden und beim mobilen Arbeiten am privaten Schreibtisch: Als Trainee bei der Fokus Versorgung GmbH läufst du überall mit, von der Netzplanung über die Netzberechnung bis zur Bauüberwachung, und fährst mit erfahrenen Ingenieuren direkt zu Kunden und auf Baustellen. Dabei darfst du eigene Interessenschwerpunkte proaktiv erkunden und mitgestalten, denn bei uns zählen kurze Wege und selbstständiges Denken.\nWir bieten Dir:\n• Einblicke in alle Bereiche des Unternehmens\n• eigene Projekte von Anfang an\n• umfangreiche Entwicklungsmöglichkeiten in einem aufstrebenden Unternehmen\n• Du bist ein wertvolles Mitglied eines erfolgreichen Teams\n• Echte Mitsprache bei der Optimierung von Betriebsabläufen\n• Attraktives",
-      "requirements": [
-        "Building",
-        "Supply",
-        "Safety Services Engineering"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/ingenieurburo-fokus-versorgung-gmbh/trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/ingenieurburo-fokus-versorgung-gmbh/trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518",
-      "scan_id": "arbeitnow-trainee-planungsingenieurin-fern",
+      "url": "https://www.arbeitnow.com/jobs/companies/mindpeak/clinical-implementation-manager-hamburg-120609",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/mindpeak/clinical-implementation-manager-hamburg-120609",
+      "scan_id": "arbeitnow-clinical-implementation-manager-",
       "http_verified": true,
       "live": true
     }
