@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:53:49.978038+00:00",
+  "updated_at": "2026-12-19T19:34:42.308297+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 24,
@@ -733,31 +733,32 @@
       "live": true
     },
     {
-      "id": "bdjobs-1564296",
+      "id": "bdjobs-1569039",
       "category": "BD Private",
       "source": "BDJobs Live API",
-      "title": "Manager - Research and Communication",
-      "organization": "Practical Action - Bangladesh.",
-      "location": "Dhaka",
-      "salary": "Tk. 139608 (Monthly)",
-      "salary_bdt_est": 139608,
-      "deadline": "2026-12-19",
-      "deadline_iso": "2026-12-19",
-      "days_left": 0,
-      "posted_at": "2026-12-06",
-      "vacancies": "1",
+      "title": "Research & Development (R&D) Executive",
+      "organization": "Safollo Publication",
+      "location": "Mirpur 6",
+      "salary": "Tk. 16000 - 24000 (Monthly)",
+      "salary_bdt_est": 24000,
+      "deadline": "2027-01-18",
+      "deadline_iso": "2027-01-18",
+      "days_left": 30,
+      "posted_at": "2026-12-19",
+      "vacancies": "10",
       "employment_type": "FullTime",
       "tracks": [
         "Research & M&E",
+        "Teaching & Academia",
         "Marketing (Non-Sales)"
       ],
-      "description": "The purpose of this role is to provide strategic leadership and management in developing and implementing Practical Action`s research, training, communication, marketing and advocacy strategies. The role will strengthen the organisation`s profile, visibility and influence through effective internal and external communications, brand positioning, advocacy initiatives and stakeholder engagement. S/he will lead and manage the communication team, build strategic relationships and ensure effective delivery of communication priorities to achieve organisational objectives and lasting impact.\nKey Accountabilities\nStrategic Communication and Planning\nDevelop and implement communication and marketing strategies aligned with organisational objectives, programme priorities and donor requirements.\nDevelop and implement social media strategies to strengthen organisational visibility, increase audience",
+      "description": "About Safollo Academy\nSafollo Academy is an online education platform dedicated to BCS, Government Job and Academic preparation. We provide quality educational courses and learning resources to help students achieve their career goals. Job Responsibilities\nConduct research and collect relevant information for educational book publication.\nResearch, organize and develop content for BCS and other government job preparation books.\nCollect information from reliable books, newspapers, journals and online sources.\nVerify the accuracy, relevance and authenticity of collected information.\nAssist in preparing, editing and organizing book manuscripts.\nResearch new topics and identify important content for upcoming publications.\nWork closely with the academic and content development teams.\nSupport the development and improvement of Safollo Academy's courses and educational materials.\nMaintain prope",
       "requirements": [
-        "5 to 7 years"
+        "0 to 2 years"
       ],
-      "url": "https://bdjobs.com/h/details/1564296?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1564296?ln=1",
-      "scan_id": "bdjobs-1564296",
+      "url": "https://bdjobs.com/h/details/1569039?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1569039?ln=1",
+      "scan_id": "bdjobs-1569039",
       "http_verified": true,
       "live": true
     },
@@ -2067,6 +2068,88 @@
       "live": true
     },
     {
+      "id": "arbeitnow-senior-software-engineer-ai-ml-7",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Software Engineer - AI/ML",
+      "organization": "mitratech",
+      "location": "",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-19",
+      "employment_type": "On-site",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics"
+      ],
+      "description": "<p>At Mitratech, we are a team of technocrats focused on building world-class products that simplify operations in the Legal, Risk, Compliance, and HR functions. We are a close-knit, globally dispersed team that thrives in an ecosystem that supports individual excellence and takes pride in its diverse and inclusive work culture centered around great people practices, learning opportunities, and having fun! Our culture is the ideal blend of entrepreneurial spirit and enterprise investment, enabling the chance to move at a rapid pace with some of the most complex, leading-edge technologies available.</p>\n<p>For over 35 years, the experts at Mitratech have been focused on solving complex needs. Today, we serve 20,000 client companies of all sizes globally, representing 30% of the Fortune 500 and over 500,000 users in over 160 countries.</p>\n<p>As we continue to grow, we’re always looking fo",
+      "requirements": [
+        "Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/mitratech/senior-software-engineer-ai-ml-7227",
+      "scan_id": "arbeitnow-senior-software-engineer-ai-ml-7",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-account-executive-dach-berlin-26",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Account Executive - DACH",
+      "organization": "Andercore",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-19",
+      "employment_type": "On-site",
+      "tracks": [
+        "Banking & Finance"
+      ],
+      "description": "About Andercore\nAndercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the entire industry.\nIndustrial procurement is a €900B market in Europe alone and the largest manual market on earth. 95% of customers have no direct access to global supply chains. Materials pass through four or five intermediaries before they reach a site, and 40% of the margin evaporates on the way. For decades, the operating system of this industry was people: people to source, negotiate, finance, ship, and sell.\nWe built the alternative from scratch. We are the supplier. We buy from global sources and sell to European customers on our own account. Our AI runs the full trade: sourcing, quality, pricing, sales, logistics, credit, and",
+      "requirements": [
+        "Business Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/andercore/account-executive-dach-berlin-266139",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/andercore/account-executive-dach-berlin-266139",
+      "scan_id": "arbeitnow-account-executive-dach-berlin-26",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-forward-deployed-engineer-audio-",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Forward Deployed Engineer (Audio & Voice AI)",
+      "organization": "ai-coustics",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-19",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "At ai-coustics, we are building one of the best audio labs in the world, and we are now recruiting exceptional talent to join it.\nVoice is becoming the primary interface for technology, but machines still can't hear the way people do. They struggle to follow a speaker through noise, tell several voices apart, or make sense of the room they are in. We are solving that. We build the audio intelligence layer for voice agents and Physical AI: models and developer tooling that let machines understand real-world sound.\nOur models already run in production. Voice AI companies like Perplexity, Telnyx, PolyAI, LiveKit, AssemblyAI and Telli use our SDK, and our models power thousands of agents and process millions of hours of audio every month.\nWe are backed by Connect Ventures, Partech and Inovia Capital, and by angel investors from Hugging Face, DeepMind and Amazon. We are a small team with a ve",
+      "requirements": [
+        "Data Scientist"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/forward-deployed-engineer-audio-voice-ai-berlin-86437",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/forward-deployed-engineer-audio-voice-ai-berlin-86437",
+      "scan_id": "arbeitnow-forward-deployed-engineer-audio-",
+      "http_verified": true,
+      "live": true
+    },
+    {
       "id": "arbeitnow-senior-marketing-manager-materni",
       "category": "International",
       "source": "Arbeitnow Live API",
@@ -2202,87 +2285,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/ingenieurburo-fokus-versorgung-gmbh/trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518",
       "apply_url": "https://www.arbeitnow.com/jobs/companies/ingenieurburo-fokus-versorgung-gmbh/trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518",
       "scan_id": "arbeitnow-trainee-planungsingenieurin-fern",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-junior-technical-onboarding-engi",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Junior Technical Onboarding Engineer – AI Phone Assistant (x/f/m)",
-      "organization": "Doctolib",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-19",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Werde Teil unserer Mission, werde Teil von Doctolib!\nWir suchen dich als Junior Technical Onboarding Engineer als Unterstützung für das Technical Onboarding Team in Berlin . Du übernimmst die technische Verantwortung für unsere komplexesten Implementierungen des KI-basierten Telefonassistenten und stellst sicher, dass Praxen und Krankenhäuser ein effizientes, zuverlässiges und nachhaltiges Onboarding-Erlebnis haben. Als technischer Sparring Partner im Team entwickelst du Standards, Prozesse und Lösungen, die unser Onboarding skalierbarer machen – und wirkst mit deinen Verbesserungen weit über den eigenen Bereich hinaus.\nDeine Aufgaben\nInstallation und Konfiguration: Du richtest den KI-gestützten Telefonassistenten bei Praxen und kleineren Kliniken ein, anfangs mit Unterstützung, später eigenständig.\nKundenbegleitung: Du begleitest Praxisteams durch das technische Onboarding, erklärst die",
-      "requirements": [
-        "Customer Services & Solutions"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/junior-technical-onboarding-engineer-ai-phone-assistant-berlin-300284",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/doctolib/junior-technical-onboarding-engineer-ai-phone-assistant-berlin-300284",
-      "scan_id": "arbeitnow-junior-technical-onboarding-engi",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-director-of-performance-marketin",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Director of Performance Marketing – Social, Display and Video",
-      "organization": "Getyourguide",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-19",
-      "employment_type": "On-site",
-      "tracks": [
-        "Marketing (Non-Sales)"
-      ],
-      "description": "Change the way the world travels\nJoin the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours.\nReady to unlock your potential with a community of fellow explorers? Find your next role at our Berlin HQ or one of our local offices around the globe, from New York to Bangkok. Head to getyourguide.careers to take the first step.\nThe Role\nOur Director, Performance Marketing for Social, Display and Video drives incremental growth across Meta, YouTube, TikTok, programmatic and emerging content platforms. Accountable for nine figures of spend and growing, the leader in this role builds a team and system that continually experiments on creative, audiences and channel architecture. They also measure a",
-      "requirements": [
-        "Marketing"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/director-of-performance-marketing-social-display-and-video-berlin-26222",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/getyourguide/director-of-performance-marketing-social-display-and-video-berlin-26222",
-      "scan_id": "arbeitnow-director-of-performance-marketin",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-technical-success-manager",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior Technical Success Manager",
-      "organization": "Snyk",
-      "location": "Germany - Remote",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-19",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Unleash AI Innovators, Securely\nSoftware is being rewritten in real time. AI agents are starting to write more code than humans do, at a speed no security team has ever had to match, and that single shift is opening up the biggest opportunity our industry has seen in a decade. We're not bracing for it, we're building the company that owns it.\nSnyk is building the next generation security platform where security isn't a set of tools people operate. It's a team of security agents working alongside your engineers, finding, fixing, and governing risk at the speed software is now built. These agents work alongside both the company build and the agents they adopt. Security stops being a queue of work waiting for people, and becomes a coordinated workforce companies direct and trust.\nWhy this role?\nAs a Senior Technical Success Manager, you will be the strategic heartbeat for our top-tier enter",
-      "requirements": [
-        "GTM"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/snyk/senior-technical-success-manager-berlin-94236",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/snyk/senior-technical-success-manager-berlin-94236",
-      "scan_id": "arbeitnow-senior-technical-success-manager",
       "http_verified": true,
       "live": true
     }
