@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-19T04:12:59.840728+00:00",
+  "updated_at": "2026-12-19T13:53:49.978038+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "items": [
+    {
+      "id": "oc-28043",
+      "program": "NIG Summer Internship 2027 in Japan (Funded)",
+      "country": "Japan",
+      "degree": "Fellowship / Summer Research",
+      "moi_accepted": "Check Portal",
+      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
+      "deadline": "4th January 2027",
+      "deadline_iso": "2027-01-04",
+      "days_left": 16,
+      "published_date": "2026-12-19",
+      "timing_advice": "Another Summer Internship in Japan has been announced. Applications are now open for the NIG Summer Internship 2027 in Japan. This Summer Internship is open to international students worldwide. The internship lasts approximately 40 days, fr",
+      "funding": "See Live Call (Official Portal Terms)",
+      "required_docs": [
+        "Academic Transcript & Provisional Cert",
+        "Recommendation Letters (2)",
+        "SOP / Study Plan"
+      ],
+      "url": "https://www.nig.ac.jp/en/students/nig-intern/",
+      "source_article_url": "https://opportunitiescorners.com/nig-summer-internship-2027/",
+      "scan_id": "oc-28043",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/oc-28043.jpg"
+    },
+    {
+      "id": "oc-27981",
+      "program": "Youth Empowerment Fellowship Türkiye 2027 (Fully Funded)",
+      "country": "Türkiye",
+      "degree": "Master's / PhD / Research",
+      "moi_accepted": "IELTS / MOI (Check Dept)",
+      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
+      "deadline": "7 February 2027",
+      "deadline_iso": "2027-02-07",
+      "days_left": 50,
+      "published_date": "2026-12-19",
+      "timing_advice": "Applications are now open for the fully funded Youth Empowerment Fellowship Türkiye 2027, an international youth gathering hosted by Global Youth Network (GYN) and UNU Global Health. The four-day fellowship will take place in Istanbul, Türk",
+      "funding": "See Live Call (Official Portal Terms)",
+      "required_docs": [
+        "IELTS / Language Proof"
+      ],
+      "url": "https://unu.edu/global-health/symposium/youth-empowerment-fellowship-turkiye-2027-yef-turkiye",
+      "source_article_url": "https://opportunitiescorners.com/yef-turkiye-2027/",
+      "scan_id": "oc-27981",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/oc-27981.jpg"
+    },
     {
       "id": "oc-28038",
       "program": "NUS IRIS Internship 2027 in Singapore (Fully Funded)",
@@ -174,8 +222,7 @@
       "source_article_url": "https://opportunitiescorners.com/stipendium-hungaricum-scholarship-2027/",
       "scan_id": "oc-28009",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/oc-28009.jpg"
+      "live": true
     },
     {
       "id": "oc-28003",
@@ -200,8 +247,7 @@
       "source_article_url": "https://opportunitiescorners.com/desy-summer-student-program-2027/",
       "scan_id": "oc-28003",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/oc-28003.jpg"
+      "live": true
     },
     {
       "id": "oc-27991",
@@ -224,28 +270,6 @@
       "url": "https://www.whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/ssf-faqs/",
       "source_article_url": "https://opportunitiescorners.com/woods-hole-summer-student-fellowship-2027/",
       "scan_id": "oc-27991",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "oc-27981",
-      "program": "Youth Empowerment Fellowship Türkiye 2027 (Fully Funded)",
-      "country": "Türkiye",
-      "degree": "Master's / PhD / Research",
-      "moi_accepted": "IELTS / MOI (Check Dept)",
-      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
-      "deadline": "7 February 2027",
-      "deadline_iso": "2027-02-07",
-      "days_left": 50,
-      "published_date": "2026-12-10",
-      "timing_advice": "Applications are now open for the Youth Empowerment Fellowship Türkiye 2027, an international youth gathering hosted by Global Youth Network (GYN) and UNU Global Health. The four-day fellowship will take place in Istanbul, Türkiye, from 15 ",
-      "funding": "See Live Call (Official Portal Terms)",
-      "required_docs": [
-        "IELTS / Language Proof"
-      ],
-      "url": "https://unu.edu/global-health/symposium/youth-empowerment-fellowship-turkiye-2027-yef-turkiye",
-      "source_article_url": "https://opportunitiescorners.com/yef-turkiye-2027/",
-      "scan_id": "oc-27981",
       "http_verified": true,
       "live": true
     },
@@ -292,30 +316,6 @@
       "url": "https://headwayinstitute.org/global-youth-convention-2027-berlin/ref/90/",
       "source_article_url": "https://opportunitiescorners.com/global-youth-convention-2027-in-germany/",
       "scan_id": "oc-27974",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "oc-27969",
-      "program": "GCF Internship 2027 South Korea (Fully Funded) 31 Positions",
-      "country": "International",
-      "degree": "Fellowship / Summer Research",
-      "moi_accepted": "Check Portal",
-      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
-      "deadline": "7th January 2027",
-      "deadline_iso": "2027-01-07",
-      "days_left": 19,
-      "published_date": "2026-12-09",
-      "timing_advice": "Applications are now open for the GCF Internship 2027 South Korea. This fully funded opportunity is for international Master’s and PhD students, as well as recent graduates. The internship runs for six months and is based at the GCF Headqua",
-      "funding": "See Live Call (Official Portal Terms)",
-      "required_docs": [
-        "Transcript & Provisional Cert",
-        "Official English MOI / Test",
-        "CV & Motivation Letter"
-      ],
-      "url": "https://jobs.greenclimate.fund/en/sites/CX_1001/jobs?_gl=1*rsgwbq*_ga*NDg3MTk4MDExLjE3ODg2OTE5NTM.*_ga_1G93H3NSBL*czE3OTY4MTgzMzUkbzIkZzAkdDE3OTY4MTgzMzUkajYwJGwwJGgw*_ga_R4E8SRK8JR*czE3OTY4MTgzMzUkbzMkZzAkdDE3OTY4MTgzMzUkajYwJGwwJGgw&amp;keyword=internship&amp;mode=location",
-      "source_article_url": "https://opportunitiescorners.com/gcf-internship-2027-south-korea/",
-      "scan_id": "oc-27969",
       "http_verified": true,
       "live": true
     },

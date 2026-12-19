@@ -1,519 +1,15 @@
 {
-  "updated_at": "2026-12-19T04:12:59.840728+00:00",
+  "updated_at": "2026-12-19T13:53:49.978038+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
-  "visual_scans": 32,
+  "visual_scans": 24,
   "counts": {
-    "bd_govt": 16,
-    "bd_private": 47,
+    "bd_govt": 0,
+    "bd_private": 46,
     "international": 28,
-    "total": 91
+    "total": 74
   },
   "jobs": [
-    {
-      "id": "teletalk-15652",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Data Entry/Control Operator (ডাটা এন্ট্রি/কন্ট্রোল অপারেটর)",
-      "organization": "Anti-Corruption Commission(ACC)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 12,
-      "posted_at": "2026-12-09",
-      "vacancies": "120",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15652).\nOrganization: Anti-Corruption Commission(ACC) | Vacancies: 120 | Age: 18-32.\nMemo / Circular No:  04.01.0000.104.99.009.26.50117. Apply via: https://acc.teletalk.com.bd/acc_2026/.\nCommission comprises of one Chairman and two Commissioners. Presently, Ex Sr. Secretary of the Government Mr. Mohammad Moinuddin Abdullah holds the post of the Chairman while the two Commissioners are Ex Distrct Judge Mr Md Jahurul Haque and Ex Senior Secretary to the Government Dr Md Mozammel Haque Khan. The chairman presides over all the meetings",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 120",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15652",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1796696671735.pdf",
-      "apply_url": "https://acc.teletalk.com.bd/acc_2026/",
-      "scan_id": "teletalk-15652",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15652.jpg"
-    },
-    {
-      "id": "teletalk-15831",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Support Staff (অফিস সহায়ক)",
-      "organization": "Anti-Corruption Commission(ACC)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-14",
-      "deadline_iso": "2027-01-14",
-      "days_left": 26,
-      "posted_at": "2026-12-21",
-      "vacancies": "10",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15831).\nOrganization: Anti-Corruption Commission(ACC) | Vacancies: 10 | Age: 18-32.\nMemo / Circular No:  04.01.0000.104.99.009.26.50859. Apply via: https://acc.teletalk.com.bd/acc_2026/.\nCommission comprises of one Chairman and two Commissioners. Presently, Ex Sr. Secretary of the Government Mr. Mohammad Moinuddin Abdullah holds the post of the Chairman while the two Commissioners are Ex Distrct Judge Mr Md Jahurul Haque and Ex Senior Secretary to the Government Dr Md Mozammel Haque Khan. The chairman presides over all the meetings",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 10",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15831",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797495239696.pdf",
-      "apply_url": "https://acc.teletalk.com.bd/acc_2026/",
-      "scan_id": "teletalk-15831",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15831.jpg"
-    },
-    {
-      "id": "teletalk-15829",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Assistant (অফিস সহায়ক)",
-      "organization": "Ministry of Religious Affairs (MORA)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-10",
-      "deadline_iso": "2027-01-10",
-      "days_left": 22,
-      "posted_at": "2026-12-20",
-      "vacancies": "06",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15829).\nOrganization: Ministry of Religious Affairs (MORA) | Vacancies: 06 | Age: 18-32.\nMemo / Circular No:  16.00.0000.001.18.018.26.1471. Apply via: https://mora.teletalk.com.bd/.\nWelcome to the official website of Ministry of Religious Affairs.After the independence of Bangladesh, Religious Affairs activities started under Ministry of Education. Then, the Ministry was under the Ministry of Sports, Culture and Religion. In January 25, 1980 Ministry of Religious Affairs started as a separate Ministry of the Government of the ",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 06",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/480?jobId=15829",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797492495623.pdf",
-      "apply_url": "https://mora.teletalk.com.bd/",
-      "scan_id": "teletalk-15829",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15829.jpg"
-    },
-    {
-      "id": "teletalk-15828",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Assistant-cum-Computer Typist (অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক)",
-      "organization": "Ministry of Religious Affairs (MORA)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-10",
-      "deadline_iso": "2027-01-10",
-      "days_left": 22,
-      "posted_at": "2026-12-20",
-      "vacancies": "04",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15828).\nOrganization: Ministry of Religious Affairs (MORA) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No: 16.00.0000.001.18.018.26.1471. Apply via: https://mora.teletalk.com.bd/.\nWelcome to the official website of Ministry of Religious Affairs.After the independence of Bangladesh, Religious Affairs activities started under Ministry of Education. Then, the Ministry was under the Ministry of Sports, Culture and Religion. In January 25, 1980 Ministry of Religious Affairs started as a separate Ministry of the Government of the ",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 04",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/480?jobId=15828",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797492416728.pdf",
-      "apply_url": "https://mora.teletalk.com.bd/",
-      "scan_id": "teletalk-15828",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15828.jpg"
-    },
-    {
-      "id": "teletalk-15819",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Computer Operator ((কম্পিউটার অপারেটর))",
-      "organization": "Civil Surgeon Office, Jashore(CSJASHORE)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 12,
-      "posted_at": "2026-12-17",
-      "vacancies": "03",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15819).\nOrganization: Civil Surgeon Office, Jashore(CSJASHORE) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No: CSJ/PROSHA-1/TRITTIO CHOTURTHA SRENI NIYOUG/2026/3583. Apply via: http://csjashore.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 03",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15819",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797482990420.pdf",
-      "apply_url": "http://csjashore.teletalk.com.bd/",
-      "scan_id": "teletalk-15819",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15819.jpg"
-    },
-    {
-      "id": "teletalk-15821",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Statistician ((পরিসংখ্যানবিদ))",
-      "organization": "Civil Surgeon Office, Jashore(CSJASHORE)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 12,
-      "posted_at": "2026-12-17",
-      "vacancies": "03",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15821).\nOrganization: Civil Surgeon Office, Jashore(CSJASHORE) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No: CSJ/PROSHA-1/TRITTIO CHOTURTHA SRENI NIYOUG/2026/3583. Apply via: http://csjashore.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 03",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15821",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797483127654.pdf",
-      "apply_url": "http://csjashore.teletalk.com.bd/",
-      "scan_id": "teletalk-15821",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15821.jpg"
-    },
-    {
-      "id": "teletalk-15801",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Geophysical Assistant (ভূপদার্থিক সহকারী)",
-      "organization": "Geological Survey of Bangladesh (GSB)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-06",
-      "deadline_iso": "2027-01-06",
-      "days_left": 18,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15801).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15801",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797480604391.pdf",
-      "apply_url": "https://gsb.teletalk.com.bd/",
-      "scan_id": "teletalk-15801",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15801.jpg"
-    },
-    {
-      "id": "teletalk-15807",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Drilling Assistant Grade-2 (ড্রিলিং এসিসটেন্ট গ্রেড-২)",
-      "organization": "Geological Survey of Bangladesh (GSB)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-06",
-      "deadline_iso": "2027-01-06",
-      "days_left": 18,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15807).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15807",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797481490349.pdf",
-      "apply_url": "https://gsb.teletalk.com.bd/",
-      "scan_id": "teletalk-15807",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15807.jpg"
-    },
-    {
-      "id": "teletalk-15795",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Machineman-cum-Cleaner (মেশিনম্যান কাম ক্লিনার)",
-      "organization": "Bangladesh Bureau of Statistics(BBS)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 12,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15795).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15795",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797328916803.pdf",
-      "apply_url": "https://bbs.teletalk.com.bd/",
-      "scan_id": "teletalk-15795",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15794",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Driver (গাড়িচালক)",
-      "organization": "Bangladesh Bureau of Statistics(BBS)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 12,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15794).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15794",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797328859623.pdf",
-      "apply_url": "https://bbs.teletalk.com.bd/",
-      "scan_id": "teletalk-15794",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15780",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Support Staff (অফিস সহায়ক)",
-      "organization": "Office of the Superintendent of Police, Manikganj(SPMANIKGONJ)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-16",
-      "deadline_iso": "2027-01-16",
-      "days_left": 28,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15780).\nOrganization: Office of the Superintendent of Police, Manikganj(SPMANIKGONJ) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 4714/E. Apply via: https://spmanikganj.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1192?jobId=15780",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797324359731.pdf",
-      "apply_url": "https://spmanikganj.teletalk.com.bd/",
-      "scan_id": "teletalk-15780",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15779",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Steno Typist-cum-Computer Operator (সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর)",
-      "organization": "Office of the Superintendent of Police, Manikganj(SPMANIKGONJ)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-16",
-      "deadline_iso": "2027-01-16",
-      "days_left": 28,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15779).\nOrganization: Office of the Superintendent of Police, Manikganj(SPMANIKGONJ) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 4714/E. Apply via: https://spmanikganj.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1192?jobId=15779",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797324275461.pdf",
-      "apply_url": "https://spmanikganj.teletalk.com.bd/",
-      "scan_id": "teletalk-15779",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15776",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Assistant Cum-Computer Typist (অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক)",
-      "organization": "Sadharan Bima Corporation(SBC)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-05",
-      "deadline_iso": "2027-01-05",
-      "days_left": 17,
-      "posted_at": "2026-12-15",
-      "vacancies": "122",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Banking & Finance"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15776).\nOrganization: Sadharan Bima Corporation(SBC) | Vacancies: 122 | Age: 18-32.\nMemo / Circular No:  53.07.0000.000.201.11.001.26.2451. Apply via: https://sbc.teletalk.com.bd/.\nSadharan Bima Corporation is only state-owned General Insurance Corporation operating under the direct control and supervision of the Ministry of Finance, Government of the People’s Republic of Bangladesh. It emerged on 14th May, 1973 under the Insurance Corporation Act (Act No. VI) of 1973 to deal with all classes of general insurance & re-insuran",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 122",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/799?jobId=15776",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797310304009.pdf",
-      "apply_url": "https://sbc.teletalk.com.bd/",
-      "scan_id": "teletalk-15776",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15778",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "M.L.S.S. (Office Support Staff) (এম.এল.এস.এস. (অফিস সহায়ক))",
-      "organization": "Sadharan Bima Corporation(SBC)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-05",
-      "deadline_iso": "2027-01-05",
-      "days_left": 17,
-      "posted_at": "2026-12-15",
-      "vacancies": "65",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Banking & Finance"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15778).\nOrganization: Sadharan Bima Corporation(SBC) | Vacancies: 65 | Age: 18-32.\nMemo / Circular No:  53.07.0000.000.201.11.001.26.2451. Apply via: https://sbc.teletalk.com.bd/.\nSadharan Bima Corporation is only state-owned General Insurance Corporation operating under the direct control and supervision of the Ministry of Finance, Government of the People’s Republic of Bangladesh. It emerged on 14th May, 1973 under the Insurance Corporation Act (Act No. VI) of 1973 to deal with all classes of general insurance & re-insuran",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 65",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/799?jobId=15778",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797310445214.pdf",
-      "apply_url": "https://sbc.teletalk.com.bd/",
-      "scan_id": "teletalk-15778",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15769",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Electrician (Temporary) (ইলেকট্রিশিয়ান (অস্থায়ী))",
-      "organization": "Bangladesh Rice Research Institute (BRRI)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-11",
-      "deadline_iso": "2027-01-11",
-      "days_left": 23,
-      "posted_at": "2026-12-15",
-      "vacancies": "02",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15769).\nOrganization: Bangladesh Rice Research Institute (BRRI) | Vacancies: 02 | Age: 18-32.\nMemo / Circular No: 12.22.0000.000.032.01.0856.26.1988. Apply via: http://brri.teletalk.com.bd/.\nBRRI is a major component of the National Agricultural Research System (NARS) of Bangladesh, dealing with research and development in relation to rice production, the staple food for our people. The institute was established on October 1, 1970 as the East Pakistan Rice Research Institute (EPRRI) at Joydebpur, a small township 36 km north of the cap",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 02",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/564?jobId=15769",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797303537685.pdf",
-      "apply_url": "http://brri.teletalk.com.bd/",
-      "scan_id": "teletalk-15769",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15768",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Tractor Driver (ট্রাক্টর ড্রাইভার)",
-      "organization": "Bangladesh Rice Research Institute (BRRI)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-11",
-      "deadline_iso": "2027-01-11",
-      "days_left": 23,
-      "posted_at": "2026-12-15",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15768).\nOrganization: Bangladesh Rice Research Institute (BRRI) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 12.22.0000.000.032.01.0856.26.1988. Apply via: http://brri.teletalk.com.bd/.\nBRRI is a major component of the National Agricultural Research System (NARS) of Bangladesh, dealing with research and development in relation to rice production, the staple food for our people. The institute was established on October 1, 1970 as the East Pakistan Rice Research Institute (EPRRI) at Joydebpur, a small township 36 km north of the cap",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/564?jobId=15768",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797303416031.pdf",
-      "apply_url": "http://brri.teletalk.com.bd/",
-      "scan_id": "teletalk-15768",
-      "http_verified": true,
-      "live": true
-    },
     {
       "id": "bdjobs-1558734",
       "category": "BD Private",
@@ -1290,34 +786,6 @@
       "url": "https://bdjobs.com/h/details/1559234?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1559234?ln=1",
       "scan_id": "bdjobs-1559234",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "bdjobs-282998",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "পরিসংখ্যান সহকারী",
-      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
-      "location": "Dhaka",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 12,
-      "posted_at": "2026-12-15",
-      "vacancies": "1",
-      "employment_type": "FullTime",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "",
-      "requirements": [
-        "NA"
-      ],
-      "url": "https://bdjobs.com/h/details/282998?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/282998?ln=1",
-      "scan_id": "bdjobs-282998",
       "http_verified": true,
       "live": true
     },
@@ -2599,12 +2067,68 @@
       "live": true
     },
     {
-      "id": "arbeitnow-solution-engineer-vehicle-os-stu",
+      "id": "arbeitnow-senior-marketing-manager-materni",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Solution Engineer - Vehicle OS",
-      "organization": "Applied",
-      "location": "Stuttgart",
+      "title": "Senior Marketing Manager - Maternity Cover",
+      "organization": "Sharkninjaoperatingllc",
+      "location": "Frankfurt am Main",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-19",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "<div class=\"content-intro\"><p><strong><span data-contrast=\"auto\">About Us</span></strong><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335559738&quot;:0,&quot;335559739&quot;:280}\">&nbsp;</span></p>\n<p>SharkNinja&nbsp;is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively&nbsp;impact&nbsp;people’s lives in homes around the world. <strong>Powered by two trusted, global brands, Shark and Ninja</strong>, the company has a proven&nbsp;track record&nbsp;of bringing disruptive innovation to market and developing one consumer product after another has allowed&nbsp;SharkNinja&nbsp;to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than&nbsp;4,100&nbsp;associates, the company’s products are sold ",
+      "requirements": [
+        "20000 - Brand Marketing"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/sharkninjaoperatingllc/senior-marketing-manager-maternity-cover-frankfurt-am-main-391298",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/sharkninjaoperatingllc/senior-marketing-manager-maternity-cover-frankfurt-am-main-391298",
+      "scan_id": "arbeitnow-senior-marketing-manager-materni",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-data-scientist-supply-ber",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Data Scientist, Supply",
+      "organization": "Vinteden",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-19",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "<div class=\"content-intro\"><h2><strong>Brief info about Vinted&nbsp;</strong></h2>\n<p data-renderer-start-pos=\"1796\">Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life – or even a third.<br>The Vinted Group is made up of three business units that support this mission:</p>\n<p data-renderer-start-pos=\"2141\"><a class=\"_2hGPVj98eZ _2i3C1kYbGa _2kH23qT6kp _1ubuxoD6gn _34b3D2vc3e _1NDpvb6wH8 _2wtOC9vc3e _3e11vU6wH8 _0hSAgbHZdu _00uqCYyL8i _3xtjKN0Rl6 _0H9qDF6wH8 _24h04i2Njc _1mT5xdRAKS _0bjKvDcjp5 _0WKd3G4z3T _23rrnHo10F _1UtDYzM7Tp _32C2rkyL8i _0i9AWA0Rl6 _0mm6KQ6wH8 _10n1R5M7Tp _0DCa9Ds4Fm _3932vv0Rl6 _02cRtH6wH8 _1B4rbIo10F _0clgaMM7Tp _3WzCGis4Fm _0NqVRt0Rl6 _3BKYwu6wH8 _3sFUREDdj4 _0CMRbkAwSC _2nT",
+      "requirements": [
+        "Data Science & Analytics"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/vinteden/senior-data-scientist-supply-berlin-222659",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/vinteden/senior-data-scientist-supply-berlin-222659",
+      "scan_id": "arbeitnow-senior-data-scientist-supply-ber",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-product-manager-back-offi",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Product Manager – Back Office (f/m/d)",
+      "organization": "Zeal Network",
+      "location": "Hamburg",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2615,22 +2139,78 @@
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, mining and agriculture industries in three core areas: tools and infrastructure, operating systems, and autonomy. Eighteen of the top 20 global automakers, as well as the United States military and its allies, trust the company’s solutions to deliver physical intelligence. Applied Intuition is headquartered in Sunnyvale, California, with offices in Washington, D.C.; San Diego; Ft. Walton Beach, Florida; Ann Arbor, Michigan; London; Stuttgart; Munich; Stockholm; Bangalore; Seoul; and Tokyo. Learn more at applied.co .\nWe are an in-office company, and our expectation is that f",
+      "description": "ZEAL Network SE is an international group shaping the future of digital lotteries and dream-driven experiences. As Germany’s leading online lottery provider through LOTTO24 and Tipp24, and a partner of Spain’s ONCE, ZEAL combines innovation, technology, and entertainment to inspire millions of customers. With ventures such as Freiheit+, Traumhausverlosung, Traumautoverlosung and ZEAL Ventures, the company also invests in new business models and emerging e-commerce brands. Driven by a diverse team of 350+ professionals, ZEAL fosters a collaborative, ambitious culture focused on turning dreams into reality.\nZEAL’s Core Platform powers our business operations, from player accounts and payments to compliance, draws, and marketing. We are transforming its fragmented Back Office into a unified, self-service product designed around the needs of our internal users. As our new Senior Product Mana",
       "requirements": [
-        "Sales"
+        "Product & UX"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/applied/solution-engineer-vehicle-os-stuttgart-308295",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/applied/solution-engineer-vehicle-os-stuttgart-308295",
-      "scan_id": "arbeitnow-solution-engineer-vehicle-os-stu",
+      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-product-manager-back-office-hamburg-265040",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-product-manager-back-office-hamburg-265040",
+      "scan_id": "arbeitnow-senior-product-manager-back-offi",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-ml-engineer-agents-berlin",
+      "id": "arbeitnow-senior-performance-marketing-man",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior ML Engineer - Agents (m/f/d)",
-      "organization": "Voize",
+      "title": "Senior Performance Marketing Manager (f/m/d)",
+      "organization": "Zeal Network",
+      "location": "Hamburg",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-19",
+      "employment_type": "On-site",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "ZEAL Network SE is a dynamic, international group of companies that has been creating exciting and innovative lottery experiences for over 20 years. As Germany’s largest provider of online lotteries through our brands LOTTO24 and Tipp24, and a trusted partner of Spain’s ONCE, the second-largest national lottery, we’re shaping the future of the lottery industry. We are passionate about driving innovation, as demonstrated by our newest brands, Freiheit+ and Traumhausverlosung, which bring fresh and exciting dreams to life. Additionally, through ZEAL Ventures, we invest in inspiring e-commerce start-ups like Omaze and DAYMADE, fueling fresh ideas and opportunities.\nOur team of 350+ professionals from diverse backgrounds is united by a visionary mindset, a passion for collaboration, and a commitment to inspire dreams. At ZEAL, we empower our people to think ambitiously and work together towa",
+      "requirements": [
+        "Marketing & Design"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-performance-marketing-manager-hamburg-367764",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-performance-marketing-manager-hamburg-367764",
+      "scan_id": "arbeitnow-senior-performance-marketing-man",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-trainee-planungsingenieurin-fern",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Trainee - Planungsingenieur:in Fernwärme",
+      "organization": "Ingenieurbüro Fokus Versorgung GmbH",
+      "location": "Neustadt am Rübenberge",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-19",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Fernwärme gestalten – von der ersten Netzphilosophie bis zur fertigen Trasse.\nWer ganze Städte mit Wärme versorgen will, lernt das bei uns überall - auf der Baustelle, im Büro, vor Ort bei Kunden und beim mobilen Arbeiten am privaten Schreibtisch: Als Trainee bei der Fokus Versorgung GmbH läufst du überall mit, von der Netzplanung über die Netzberechnung bis zur Bauüberwachung, und fährst mit erfahrenen Ingenieuren direkt zu Kunden und auf Baustellen. Dabei darfst du eigene Interessenschwerpunkte proaktiv erkunden und mitgestalten, denn bei uns zählen kurze Wege und selbstständiges Denken.\nWir bieten Dir:\n• Einblicke in alle Bereiche des Unternehmens\n• eigene Projekte von Anfang an\n• umfangreiche Entwicklungsmöglichkeiten in einem aufstrebenden Unternehmen\n• Du bist ein wertvolles Mitglied eines erfolgreichen Teams\n• Echte Mitsprache bei der Optimierung von Betriebsabläufen\n• Attraktives",
+      "requirements": [
+        "Building",
+        "Supply",
+        "Safety Services Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/ingenieurburo-fokus-versorgung-gmbh/trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/ingenieurburo-fokus-versorgung-gmbh/trainee-planungsingenieurin-fernwarme-neustadt-am-rubenberge-232518",
+      "scan_id": "arbeitnow-trainee-planungsingenieurin-fern",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-junior-technical-onboarding-engi",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Junior Technical Onboarding Engineer – AI Phone Assistant (x/f/m)",
+      "organization": "Doctolib",
       "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2642,49 +2222,22 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "🎤 Why voize?\nAt voize, we believe the greatest gift to frontline workers is time: time to care, connect and be present. Our AI helps care professionals turn spoken notes into structured documentation, so they can spend less time on administrative work and more time with people.\nMore than 200,000 care workers use voize. Join us to build technology that makes a difference in their daily work.\n💡 Your mission\nBuild agents that nurses can trust: accurate, fast and safe enough for real-world care. You’ll combine hands-on ML with thoughtful engineering and rigorous evaluation, using production data and feedback to improve the product.\nWe’re hiring four ML engineers through one process. Depending on your strengths and interests, you’ll work on hospital documentation, US senior care, German care agents or the shared agents platform. You’ll work closely with product and engineering colleagues.\n🚀 W",
+      "description": "Werde Teil unserer Mission, werde Teil von Doctolib!\nWir suchen dich als Junior Technical Onboarding Engineer als Unterstützung für das Technical Onboarding Team in Berlin . Du übernimmst die technische Verantwortung für unsere komplexesten Implementierungen des KI-basierten Telefonassistenten und stellst sicher, dass Praxen und Krankenhäuser ein effizientes, zuverlässiges und nachhaltiges Onboarding-Erlebnis haben. Als technischer Sparring Partner im Team entwickelst du Standards, Prozesse und Lösungen, die unser Onboarding skalierbarer machen – und wirkst mit deinen Verbesserungen weit über den eigenen Bereich hinaus.\nDeine Aufgaben\nInstallation und Konfiguration: Du richtest den KI-gestützten Telefonassistenten bei Praxen und kleineren Kliniken ein, anfangs mit Unterstützung, später eigenständig.\nKundenbegleitung: Du begleitest Praxisteams durch das technische Onboarding, erklärst die",
       "requirements": [
-        "Tech"
+        "Customer Services & Solutions"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-ml-engineer-agents-berlin-392501",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/voize/senior-ml-engineer-agents-berlin-392501",
-      "scan_id": "arbeitnow-senior-ml-engineer-agents-berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/junior-technical-onboarding-engineer-ai-phone-assistant-berlin-300284",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/doctolib/junior-technical-onboarding-engineer-ai-phone-assistant-berlin-300284",
+      "scan_id": "arbeitnow-junior-technical-onboarding-engi",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-partner-enablement-manager-remot",
+      "id": "arbeitnow-director-of-performance-marketin",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Partner Enablement Manager (Remote EMEA)",
-      "organization": "N8N",
-      "location": "Germany",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-19",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "The AI orchestration of your wildest imagination.\nn8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact.\nSince our founding in 2019, we’ve grown into a diverse team of over 450 - working across Europe and the US, connected by a shared builder spirit and with our centre of gravity in Berlin. Along the way, we’ve:\nCultivated a community of more than 650,000 active developers and builders\nEarned 210K+ GitHub stars, making us one of the world’s Top 40 most popular projects\nBacked by top investors, from Sequoia’s first German seed to our SAP's recent strategic investment - bringing us ",
-      "requirements": [
-        "Operations"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/n8n/partner-enablement-manager-remote-emea-germany-491561",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/n8n/partner-enablement-manager-remote-emea-germany-491561",
-      "scan_id": "arbeitnow-partner-enablement-manager-remot",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-growth-management-intern-berlin-",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Growth Management Intern (w/m/d)",
-      "organization": "Liqid Lig",
+      "title": "Director of Performance Marketing – Social, Display and Video",
+      "organization": "Getyourguide",
       "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2696,23 +2249,23 @@
       "tracks": [
         "Marketing (Non-Sales)"
       ],
-      "description": "Deine Rolle\nAls Growth Management Intern (w/m/d) bei LIQID wirst du:\neigenständig Teilprojekte in unseren Up- und Cross-Selling-Kampagnen für Bestandskund:innen übernehmen und dabei an der Schnittstelle von Sales, Investment und Marketing arbeiten. Du unterstützt uns dabei, neue Wachstumschancen zu erschließen, unsere Bestandskund:innen mit relevanten Investment-Themen anzusprechen und neue Ideen in die Praxis umzusetzen.\nDarüber hinaus analysierst du neue Geschäftsfelder und Wachstumspotenziale mithilfe von Markt-, Wettbewerbs- und Kundensegmentanalysen und bereitest deine Ergebnisse als fundierte Entscheidungsgrundlagen für das Management auf. Du bereitest komplexe Themen rund um Kapitalmärkte und Private Markets verständlich und zielgruppengerecht auf und erstellst dafür E-Mails, Präsentationen, One-Pager und weitere Vertriebsmaterialien.\nAußerdem arbeitest du eng mit unseren Sales- u",
+      "description": "Change the way the world travels\nJoin the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it’s all powered by our commitment to make every single journey extraordinary - including yours.\nReady to unlock your potential with a community of fellow explorers? Find your next role at our Berlin HQ or one of our local offices around the globe, from New York to Bangkok. Head to getyourguide.careers to take the first step.\nThe Role\nOur Director, Performance Marketing for Social, Display and Video drives incremental growth across Meta, YouTube, TikTok, programmatic and emerging content platforms. Accountable for nine figures of spend and growing, the leader in this role builds a team and system that continually experiments on creative, audiences and channel architecture. They also measure a",
       "requirements": [
-        "Revenue"
+        "Marketing"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/liqid-lig/growth-management-intern-berlin-363237",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/liqid-lig/growth-management-intern-berlin-363237",
-      "scan_id": "arbeitnow-growth-management-intern-berlin-",
+      "url": "https://www.arbeitnow.com/jobs/companies/getyourguide/director-of-performance-marketing-social-display-and-video-berlin-26222",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/getyourguide/director-of-performance-marketing-social-display-and-video-berlin-26222",
+      "scan_id": "arbeitnow-director-of-performance-marketin",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-bms-software-engineer-all",
+      "id": "arbeitnow-senior-technical-success-manager",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior BMS Software Engineer (all genders)",
-      "organization": "væridion",
-      "location": "Munich HQ",
+      "title": "Senior Technical Success Manager",
+      "organization": "Snyk",
+      "location": "Germany - Remote",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2721,96 +2274,15 @@
       "posted_at": "2026-12-19",
       "employment_type": "On-site",
       "tracks": [
-        "General Graduate Fit"
+        "Data & Statistics"
       ],
-      "description": "Your Mission:\nIn this BMS Software Engineer role, you will join the VÆRIDION Airborne Software team within the Technology division. You will be responsible to lead the design of software required for our propulsion battery management and power distribution for VÆRIDION’s CS-23 all-electric aircraft. Your contributions will be instrumental in ensuring the safety, reliability, and performance of the High Voltage Propulsion Battery System at the core of VÆRIDION’s novel propulsion system.\nYour Day-to-Day:\nLead the design, development, and implementation of embedded software for propulsion battery and power distribution from prototypes to future airworthy systems.\nImplement software development processes and toolchains in compliance with aviation standards and regulations.\nDefine and document software requirements, specifications, and interfaces for the high voltage electrical power system.\n",
+      "description": "Unleash AI Innovators, Securely\nSoftware is being rewritten in real time. AI agents are starting to write more code than humans do, at a speed no security team has ever had to match, and that single shift is opening up the biggest opportunity our industry has seen in a decade. We're not bracing for it, we're building the company that owns it.\nSnyk is building the next generation security platform where security isn't a set of tools people operate. It's a team of security agents working alongside your engineers, finding, fixing, and governing risk at the speed software is now built. These agents work alongside both the company build and the agents they adopt. Security stops being a queue of work waiting for people, and becomes a coordinated workforce companies direct and trust.\nWhy this role?\nAs a Senior Technical Success Manager, you will be the strategic heartbeat for our top-tier enter",
       "requirements": [
-        "Engineering"
+        "GTM"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-bms-software-engineer-all-genders-munich-89627",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-bms-software-engineer-all-genders-munich-89627",
-      "scan_id": "arbeitnow-senior-bms-software-engineer-all",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-high-voltage-systems-engi",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior High Voltage Systems Engineer (all genders)",
-      "organization": "væridion",
-      "location": "Munich HQ",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-19",
-      "employment_type": "On-site",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Your Mission:\nVÆRIDION is a pioneering electric aircraft Original Equipment Manufacturer (OEM) dedicated to revolutionizing regional air mobility and sustainable aviation. We are committed to designing and producing cutting-edge electric conventional take-off and landing (eCTOL) aircraft that provide safe, efficient, and environmentally friendly transportation solutions.\nAs a Senior High Voltage Systems Engineer, you will significantly contribute to the design, development, and certification of the aircraft's high voltage systems. You will work as part of a multi-functional team, reporting to the HV Systems Team Lead, and covering HV system development and electrical integration, including battery systems, power electronics, HV EWIS, distribution equipment and associated sub-systems. Your daily tasks will include a variety of technical activities for the HV Electrical Systems team.\nEvery",
-      "requirements": [
-        "Engineering"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-high-voltage-systems-engineer-all-genders-munich-401031",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-high-voltage-systems-engineer-all-genders-munich-401031",
-      "scan_id": "arbeitnow-senior-high-voltage-systems-engi",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-structures-materials-proc",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior Structures Materials & Processes Engineer (all genders)",
-      "organization": "væridion",
-      "location": "Munich HQ",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-19",
-      "employment_type": "On-site",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Your Mission:\nAs a Senior Structures Materials & Processes Engineer (all genders) you will be responsible for developing and optimizing materials and processes to enhance the performance and safety of aerospace systems. You will be involved in the entire lifecycle of a product, from initial research and development to installation and final commissioning.\nYour Day-to-Day:\nConduct research to develop new and improved manufacturing processes.\nDevelop, modify, and test materials used in the design of aerospace systems.\nPerform failure analysis and develop solutions to address them.\nMonitor material performance and evaluate material deterioration.\nInterpret materials and process specifications in aerospace manufacturing.\nResearch and develop innovative material processing techniques.\nEnsure materials and processes comply with health, safety, and environmental regulations (e.g. REACH, RoHS)\nW",
-      "requirements": [
-        "Engineering"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-materials-processes-engineer-all-genders-munich-307699",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-materials-processes-engineer-all-genders-munich-307699",
-      "scan_id": "arbeitnow-senior-structures-materials-proc",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-project-manager-grant-pro",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "(Senior) Project Manager – Grant Projects (all genders)",
-      "organization": "væridion",
-      "location": "Munich HQ",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-19",
-      "employment_type": "On-site",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Your Mission:\nAs (Senior) Project Manager – Grant Projects (all genders), you will lead the delivery of our multi-year, large-scale EU-Innovation Fund project CAROLUS for the industrialisation of VÆRIDION's Microliner, including the set-up of our first Final Assembly Line at Oberpfaffenhofen Airport. Positioned within Programme Management and working closely with Finance, you will translate grant commitments into an integrated delivery plan and ensure that milestones, deliverables, and funding obligations are met on time, within budget, and in line with EU funding rules. You will coordinate activities across engineering, certification, operations, finance, and external partners, and act as the main point of contact for the funding authority. Depending on capacity, you will also support further EU and national grant projects, from proposal preparation through to day-to-day project managem",
-      "requirements": [
-        "Business"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-project-manager-grant-projects-all-genders-munich-378397",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-project-manager-grant-projects-all-genders-munich-378397",
-      "scan_id": "arbeitnow-senior-project-manager-grant-pro",
+      "url": "https://www.arbeitnow.com/jobs/companies/snyk/senior-technical-success-manager-berlin-94236",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/snyk/senior-technical-success-manager-berlin-94236",
+      "scan_id": "arbeitnow-senior-technical-success-manager",
       "http_verified": true,
       "live": true
     }

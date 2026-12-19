@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:12:59.840728+00:00",
+  "updated_at": "2026-12-19T13:53:49.978038+00:00",
   "items": [
     {
       "id": "bukhari-1",
@@ -20,16 +20,6 @@
       "english": "Narrated `Aisha:Allah's Messenger (ﷺ) said, \"Do good deeds properly, sincerely and moderately and know that your deeds will not make you enter Paradise, and that the most beloved deed to Allah is the most regular and constant even if it were little",
       "bangla": "‘আয়িশাহ (রাঃ) হতে বর্ণিত। রাসূলুল্লাহ্ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেনঃ তোমরা ঠিকভাবে নিষ্ঠাসহ কাজ করে নৈকট্য লাভ কর। জেনে রেখ, তোমাদের কাউকে তার ‘আমল জান্নাতে প্রবেশ করাবে না এবং আল্লাহর কাছে সর্বাধিক প্রিয় ‘আমল হলো, যা সদাসর্বদা নিয়মিত করা হয় যদিও তা অল্প হয়। [৬৪৬৭; মুসলিম ৫০/১৭, হাঃ ২৮১৮, আহমাদ ২৪৯৯৫] (আধুনিক প্রকাশনী- ৬০১৪, ইসলামিক ফাউন্ডেশন)",
       "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/6464.json"
-    },
-    {
-      "id": "bukhari-6465",
-      "collection": "Sahih al-Bukhari",
-      "hadith_number": 6465,
-      "chapter_hint": "Book 81 — Moderation and Steady Persistence",
-      "mood_tag": "consistency",
-      "english": "Narrated `Aisha:The Prophet (ﷺ) was asked, \"What deeds are loved most by Allah?\" He said, \"The most regular constant deeds even though they may be few.\" He added, 'Don't take upon yourselves, except the deeds which are within your ability",
-      "bangla": "‘আয়িশাহ (রাঃ) বর্ণনা করেন। নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম-কে জিজ্ঞেস করা হলো, আল্লাহর কাছে সর্বাধিক প্রিয় ‘আমল কী? তিনি বললেনঃ যে ‘আমল সদাসর্বদা নিয়মিত করা হয়। যদিও তা অল্প হয়। তিনি আরও বললেন, তোমরা সাধ্যের অতীত কাজ নিজের উপর চাপিয়ে নিও না।[1] (আধুনিক প্রকাশনী- ৬০১৫, ইসলামিক ফাউন্ডেশন)",
-      "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/6465.json"
     },
     {
       "id": "bukhari-6412",
