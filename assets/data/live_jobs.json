@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T09:58:43.437415+00:00",
+  "updated_at": "2026-12-20T16:57:19.278936+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
   "counts": {
     "bd_govt": 16,
-    "bd_private": 44,
+    "bd_private": 43,
     "international": 28,
-    "total": 88
+    "total": 87
   },
   "jobs": [
     {
@@ -75,38 +75,6 @@
       "scan_img": "assets/data/scans/teletalk-15847.jpg"
     },
     {
-      "id": "teletalk-15835",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Upper Division Assistant (উচ্চমান সহকারী)",
-      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-19",
-      "deadline_iso": "2027-01-19",
-      "days_left": 30,
-      "posted_at": "2026-12-21",
-      "vacancies": "04",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15835).\nOrganization: Customs Intelligence & Investigation Directorate(CIID) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No:  2/CIID-HQ/Public Administration/62/ Recruitment/2026/2495. Apply via: https://ciid.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 04",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15835",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751272168.pdf",
-      "apply_url": "https://ciid.teletalk.com.bd/",
-      "scan_id": "teletalk-15835",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15835.jpg"
-    },
-    {
       "id": "teletalk-15839",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
@@ -137,6 +105,38 @@
       "http_verified": true,
       "live": true,
       "scan_img": "assets/data/scans/teletalk-15839.jpg"
+    },
+    {
+      "id": "teletalk-15837",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Stenotypist-Cum-Computer Operator (সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর)",
+      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-19",
+      "deadline_iso": "2027-01-19",
+      "days_left": 30,
+      "posted_at": "2026-12-21",
+      "vacancies": "02",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15837).\nOrganization: Customs Intelligence & Investigation Directorate(CIID) | Vacancies: 02 | Age: 18-32.\nMemo / Circular No:  2/CIID-HQ/Public Administration/62/ Recruitment/2026/2495. Apply via: https://ciid.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 02",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15837",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751402433.pdf",
+      "apply_url": "https://ciid.teletalk.com.bd/",
+      "scan_id": "teletalk-15837",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15837.jpg"
     },
     {
       "id": "teletalk-15832",
@@ -329,10 +329,10 @@
       "live": true
     },
     {
-      "id": "teletalk-15821",
+      "id": "teletalk-15827",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
-      "title": "Statistician ((পরিসংখ্যানবিদ))",
+      "title": "Driver ((গাড়ী চালক))",
       "organization": "Civil Surgeon Office, Jashore(CSJASHORE)",
       "location": "Bangladesh (Official Govt Posting)",
       "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
@@ -341,21 +341,21 @@
       "deadline_iso": "2026-12-31",
       "days_left": 11,
       "posted_at": "2026-12-17",
-      "vacancies": "03",
+      "vacancies": "04",
       "employment_type": "Government / Statutory Circular",
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15821).\nOrganization: Civil Surgeon Office, Jashore(CSJASHORE) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No: CSJ/PROSHA-1/TRITTIO CHOTURTHA SRENI NIYOUG/2026/3583. Apply via: http://csjashore.teletalk.com.bd/.\nN/A",
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15827).\nOrganization: Civil Surgeon Office, Jashore(CSJASHORE) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No: CSJ/PROSHA-1/TRITTIO CHOTURTHA SRENI NIYOUG/2026/3583. Apply via: http://csjashore.teletalk.com.bd/.\nN/A",
       "requirements": [
         "Age 18-32 yrs",
-        "Vacancies: 03",
+        "Vacancies: 04",
         "See Official Circular PDF"
       ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15821",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797483127654.pdf",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15827",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797483682243.pdf",
       "apply_url": "http://csjashore.teletalk.com.bd/",
-      "scan_id": "teletalk-15821",
+      "scan_id": "teletalk-15827",
       "http_verified": true,
       "live": true
     },
@@ -969,35 +969,6 @@
       "live": true
     },
     {
-      "id": "bdjobs-1559148",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Management Trainee Officer (MTO)",
-      "organization": "Starlight Sweaters Ltd. & Labib Dyeing Mills Ltd.",
-      "location": "GULSHAN 2",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-22",
-      "deadline_iso": "2026-12-22",
-      "days_left": 2,
-      "posted_at": "2026-11-22",
-      "vacancies": "1",
-      "employment_type": "FullTime",
-      "tracks": [
-        "MTO & Trainee"
-      ],
-      "description": "Assist in day-to-day departmental activities and operations.\nCoordinate with internal teams and external stakeholders.\nPrepare and maintain reports, records, and documents.\nSupport departmental planning and execution of assigned tasks.\nFollow up on ongoing activities and ensure timely completion.\nCommunicate effectively and provide necessary support to the team.\nPerform other duties as assigned by the supervisor or management.\n\nMasters of Professional Human Resource Management (MPHRM)\nMaster of Business Administration (MBA)",
-      "requirements": [
-        "Masters of Professional Human Resource Management (MPHRM)",
-        "Master of Business Administration (MBA)"
-      ],
-      "url": "https://bdjobs.com/h/details/1559148?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1559148?ln=1",
-      "scan_id": "bdjobs-1559148",
-      "http_verified": true,
-      "live": true
-    },
-    {
       "id": "bdjobs-1568681",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -1095,9 +1066,9 @@
       "location": "Dhaka",
       "salary": "--",
       "salary_bdt_est": 30000,
-      "deadline": "2026-12-20",
-      "deadline_iso": "2026-12-20",
-      "days_left": 0,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 11,
       "posted_at": "2026-12-05",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -2571,12 +2542,40 @@
       "live": true
     },
     {
-      "id": "arbeitnow-hardware-test-engineer-munich-ba",
+      "id": "arbeitnow-accounting-tax-director-hamburg-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Hardware Test Engineer (m/f/d)",
-      "organization": "Agilerobotsse",
-      "location": "Munich, Bavaria",
+      "title": "Accounting & Tax Director (m/w/d)",
+      "organization": "Kununu",
+      "location": "Hamburg",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-20",
+      "employment_type": "On-site",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics"
+      ],
+      "description": "<section class=\"container-element section-element editable-element section_with_title-element-78b79dd5-bc6e-46de-9472-483fe9e25ad1 section_with_title-element-default-section-with-title\" data-v-51f33a98=\"\" data-v-56293eca=\"\">\n<div class=\"text-element editable-element editable-text-element\" data-v-56293eca=\"\">\n<div>\n<p class=\"text-element-body_text\">&nbsp;</p>\n<p class=\"text-element-body_text\"><span data-contrast=\"auto\">Als Accounting &amp; Tax Director bei kununu gestaltest du maßgeblich das finanzielle Fundament unseres Unternehmens. Du berichtest direkt an unsere VP Finance und verantwortest Rechnungswesen, Finanzberichterstattung und die konzernweiten Steuerthemen. In einem dynamischen, wachsenden Umfeld sorgst du für verlässliche Zahlen, regulatorische Compliance und effiziente, skalierbare Prozesse.</span><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">Dabei",
+      "requirements": [
+        "Finance"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/kununu/accounting-tax-director-hamburg-414293",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/kununu/accounting-tax-director-hamburg-414293",
+      "scan_id": "arbeitnow-accounting-tax-director-hamburg-",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-gtm-partnerships-manager-dach-be",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "GTM Partnerships Manager, DACH",
+      "organization": "Airwallex",
+      "location": "DE - Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2587,51 +2586,23 @@
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "<p></p>\n<h4>About the Role</h4>\n<p>We are looking for a Hardware Test Engineer to support product safety and EMC testing. You will help prepare and maintain the test environment, carry out tests, investigate issues, and document results.</p>\n<h4>Your Responsibilities</h4>\n<ul>\n<li>Conduct product safety and electromagnetic compatibility (EMC) tests.</li>\n<li>Set up test environments and perform tests in accordance with applicable requirements.</li>\n<li>Investigate and analyze test issues, and prepare and review test reports.</li>\n<li>Prepare and maintain test case outlines and guidance on the inspection and safe use of commonly used instruments and equipment.</li>\n<li>Interpret product and industry testing standards.</li>\n<li>Maintain the laboratory and carry out other tasks assigned by the Test Lead.</li>\n</ul>\n<h4>Your Qualifications</h4>\n<ul>\n<li>Bachelor’s degree or above in Electron",
+      "description": "About Airwallex\nAirwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own.\nWe started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific.\nWe're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting ",
       "requirements": [
-        "Robot Group 2"
+        "SME & Growth Business"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523",
-      "scan_id": "arbeitnow-hardware-test-engineer-munich-ba",
+      "url": "https://www.arbeitnow.com/jobs/companies/airwallex/gtm-partnerships-manager-dach-berlin-292903",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/airwallex/gtm-partnerships-manager-dach-berlin-292903",
+      "scan_id": "arbeitnow-gtm-partnerships-manager-dach-be",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-remote-senior-java-test-automati",
+      "id": "arbeitnow-staff-technical-program-manager-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-      "organization": "ecosio",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-20",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "<p>ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).<br><br>Our brand slogan is&nbsp;<em data-stringify-type=\"italic\">Connections That Work</em>&nbsp;as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals from all backgrounds and are committed to creating an inclusive work environment. We are technology lovers, set the highest standards for our solutions, and put innovative ideas first.</p>\n<p><strong>Job Description</strong></p>\n<p>You'll connect with the role if you enjoy...</p>\n<ul>\n<li>being responsible for continuously evolving and improving our test infrastructure</li>",
-      "requirements": [
-        "Messaging Development"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
-      "scan_id": "arbeitnow-remote-senior-java-test-automati",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-qa-engineer-mobile-berlin",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "(Senior) QA Engineer - Mobile (x/f/m)",
-      "organization": "dkbcodefactory",
-      "location": "Berlin",
+      "title": "Staff Technical Program Manager (f/m/d)",
+      "organization": "Orbem",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2642,23 +2613,78 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "<p><strong><span data-contrast=\"auto\">Welcome&nbsp;to&nbsp;DKB&nbsp;AG….&nbsp;</span></strong><span data-ccp-props=\"{&quot;335559738&quot;:240,&quot;335559739&quot;:240}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">We’re&nbsp;excited to share that our hiring process is now led by Code Factory (CoFa), DKB’s sister tech company, bringing a more agile and collaborative approach to building our cross-functional teams. While&nbsp;you’ll&nbsp;go through the hiring journey with&nbsp;CoFa, your employment will be with DKB, combining the stability of a leading bank with the speed and innovation of a tech-driven environment. Join us to be part of a team where collaboration and impact come first.</span><span data-ccp-props=\"{&quot;335559685&quot;:360,&quot;335559739&quot;:0}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 4\">{&nbsp;</span><span data-cc",
+      "description": "We see the potential inside everything and everyone. Starting with you.\nOrbem uses AI to industrialize MRI, delivering non-invasive insight into everything from fruits to eggs to the human body. We are transforming what is becoming the world's largest biological dataset into actionable intelligence to reduce waste, increase quality, and accelerate the shift toward a more sustainable and healthier future.\nHeadquartered and founded in Munich, Germany, with an office now in Houston, Texas, our world-class team is scaling inside-out technology to transform how humanity sees and understands biological matter.\nHelp us see what's possible. Join us. Your Role\nOrbem is at a critical inflection point. As we scale our range of unique products, we need delivery that is predictable, transparent and built to scale.\nAs a Staff Technical Program Manager within our TPM team, you will drive the delivery o",
       "requirements": [
-        "Technology & Infrastructure"
+        "Product & Technology"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
-      "scan_id": "arbeitnow-senior-qa-engineer-mobile-berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/orbem/staff-technical-program-manager-munich-242271",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/orbem/staff-technical-program-manager-munich-242271",
+      "scan_id": "arbeitnow-staff-technical-program-manager-",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-qa-engineer-backend-berli",
+      "id": "arbeitnow-paid-marketing-manager-germany-b",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "(Senior) QA Engineer - Backend (x/f/m)",
-      "organization": "dkbcodefactory",
-      "location": "Berlin",
+      "title": "Paid Marketing Manager (m/w/d) - Germany",
+      "organization": "Pennylane",
+      "location": "Berlin Office",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-20",
+      "employment_type": "On-site",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Pennylane ist ein französisches Fintech, das 2020 gegründet wurde und seinen Hauptsitz in Paris hat. Wir entwickeln ein Finanzbetriebssystem für europäische KMU und ihre Steuerkanzleien, bei dem KI von Anfang an mitgedacht ist. Unsere Plattform vereint Buchhaltung, Rechnungsstellung, Ausgabenmanagement und Business Banking. Unternehmen und Steuerkanzleien arbeiten damit auf einer gemeinsamen Datenbasis – in Echtzeit.\n1.200 Mitarbeiter und ein Team, das schnell wächst.\nÜber 1,5 Millionen Unternehmen und 6.000 Steuerkanzleien auf der Plattform.\n200 Mio. Euro jährlich wiederkehrender Umsatz (ARR) im Jahr 2025 – rund doppelt so viel wie im Vorjahr.\n175 Mio. Euro Finanzierung im Januar 2026 bei einer Bewertung von 3,5 Mrd. Euro. Zu unseren Investoren zählen TCV, Blackstone, Sequoia, DST Global, CapitalG und Meritech.\nExpansion in Europa: Seit Ende 2025 sind wir in Deutschland aktiv. Die Einfü",
+      "requirements": [
+        "Marketing"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/paid-marketing-manager-germany-berlin-395579",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/pennylane/paid-marketing-manager-germany-berlin-395579",
+      "scan_id": "arbeitnow-paid-marketing-manager-germany-b",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-content-marketing-manager-conten",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Content Marketing Manager / Content Creator (m/w/d) – LinkedIn & Video – 100 % Remote",
+      "organization": "neoBIM GmbH",
+      "location": "Karlsruhe",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-20",
+      "employment_type": "Remote",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Über neoBIM\nneoBIM entwickelt KI-Software für die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundstück Gebäudevarianten mit Wirtschaftlichkeitsrechnung. Unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie ausgeschrieben werden. Unsere Kunden sind Systembauer, Generalunternehmer und Bauträger. PLIERA (pliera.com) ist unsere Produktmarke.\nLinkedIn ist unser wichtigster Kanal. Dort sollen Systembauer, Generalunternehmer und Bauträger uns kennenlernen, bevor unser Vertrieb anruft. Dafür suchen wir jemanden, der jede Woche Content macht: Posts, Karussells und kurze Videos, gerne mit dir vor der Kamera. Du arbeitest täglich eng mit Marko zusammen, unserem Principal Architect. Brand Book, Website und klare Regeln für öffentliche Aussagen gibt es schon.\nDie Rolle passt zu dir, wenn\n• du lieber selbst schreibst, drehst und schneidest, als ande",
+      "requirements": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
+      "scan_id": "arbeitnow-content-marketing-manager-conten",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-lead-solutions-architect-munich-",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Lead Solutions Architect",
+      "organization": "databricks",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2669,70 +2695,13 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "<p><strong><span data-contrast=\"auto\">Welcome&nbsp;to&nbsp;DKB&nbsp;AG….&nbsp;</span></strong><span data-ccp-props=\"{&quot;335559738&quot;:240,&quot;335559739&quot;:240}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">We’re&nbsp;excited to share that our hiring process is now led by Code Factory (CoFa), DKB’s sister tech company, bringing a more agile and collaborative approach to building our cross-functional teams. While&nbsp;you’ll&nbsp;go through the hiring journey with&nbsp;CoFa, your employment will be with DKB, combining the stability of a leading bank with the speed and innovation of a tech-driven environment. Join us to be part of a team where collaboration and impact come first.</span><span data-ccp-props=\"{&quot;335559685&quot;:360,&quot;335559739&quot;:0}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 4\">{&nbsp;</span><span data-cc",
+      "description": "<p data-pm-slice=\"1 1 []\">FEQ427R476</p>\n<p><strong>Location:</strong> Remote, Germany</p>\n<p>At Databricks, we build the platform that makes data and AI usable across an entire organization, not just in a specialist team. Our customers come to us with problems that have no template, and the Solutions Architects are the people who work those problems out with them.</p>\n<p>As a Lead Solutions Architect, you own our most complex enterprise relationships in the region, technically and commercially, and you act as a recognized voice in the wider data community. You will be measured by the impact you have on those accounts and on the Solutions Architects around you.</p>\n<h2>The impact you will have</h2>\n<ul>\n<li>Lead and manage complex enterprise accounts with custom requirements, from the first technical conversation through to production.</li>\n<li>Deliver compelling demos and pitches to bud",
       "requirements": [
-        "Technology & Infrastructure"
+        "Field Engineering - Other"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-backend-berlin-236074",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-backend-berlin-236074",
-      "scan_id": "arbeitnow-senior-qa-engineer-backend-berli",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-tax-and-accuonting-team-assistan",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Tax and Accuonting Team Assistant (m/w/d)",
-      "organization": "bunch",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-20",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure, AI-powered workflows and expert fund services. If you value ownership, growth through real responsibility, and working with a thoughtful, ambitious team, this role might be for you.\nTax & Accounting Team Assistant (m/w/d)\nDeine Rolle\nAls Tax & Accounting Team Assistant unterstützt du das Tagesgeschäft unserer Tax- & Accounting-Teams und sorgst dafür, dass unsere Prozesse zuverlässig und effizient laufen.\nDeine Aufgaben:\nDu koordinierst wiederkehrende Steuer- und Buchhaltungsprozesse und behältst Fristen, Aufgaben und offene Punkte im Blick\nDu pflegst Mandanten-, Auftrags- und Prozessdaten in unseren operativen Systemen\nDu bearbeitest eingehende Korrespondenz und Unterlagen, einschließlich der Kommunikation mit Finanzbehörden und ",
-      "requirements": [
-        "Delivery"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/bunch/tax-and-accuonting-team-assistant-berlin-232055",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/bunch/tax-and-accuonting-team-assistant-berlin-232055",
-      "scan_id": "arbeitnow-tax-and-accuonting-team-assistan",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-team-assistant-tax-and-accountin",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Team Assistant - Tax and Accounting (f/m/d)",
-      "organization": "bunch",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-20",
-      "employment_type": "On-site",
-      "tracks": [
-        "Banking & Finance",
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure, AI-powered workflows and expert fund services. If you value ownership, growth through real responsibility, and working with a thoughtful, ambitious team, this role might be for you.\nYour Role\nAs an Team Assistant , you will support the day-to-day operations of our Tax & Accounting teams and help ensure that our processes run reliably and efficiently.\nYou will:\nCoordinate recurring tax and accounting workflows, keeping track of deadlines, tasks and open items\nMaintain client, engagement and process data across our operational systems\nManage incoming correspondence and documentation, including communication with tax authorities and external advisers\nCollect, organise and prepare documents and information required for accounting, fi",
-      "requirements": [
-        "Delivery"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/bunch/team-assistant-tax-and-accounting-berlin-396803",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/bunch/team-assistant-tax-and-accounting-berlin-396803",
-      "scan_id": "arbeitnow-team-assistant-tax-and-accountin",
+      "url": "https://www.arbeitnow.com/jobs/companies/databricks/lead-solutions-architect-munich-334634",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/databricks/lead-solutions-architect-munich-334634",
+      "scan_id": "arbeitnow-lead-solutions-architect-munich-",
       "http_verified": true,
       "live": true
     }
