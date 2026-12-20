@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:57:19.278936+00:00",
+  "updated_at": "2026-12-20T23:08:37.124994+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
@@ -43,10 +43,10 @@
       "scan_img": "assets/data/scans/teletalk-15844.jpg"
     },
     {
-      "id": "teletalk-15847",
+      "id": "teletalk-15846",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Support Staff (অফিস সহায়ক)",
+      "title": "Driver (গাড়িচালক)",
       "organization": "Directorate of July Mass Uprising(DJMU)",
       "location": "Bangladesh (Official Govt Posting)",
       "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
@@ -55,88 +55,88 @@
       "deadline_iso": "2027-01-20",
       "days_left": 31,
       "posted_at": "2026-12-20",
-      "vacancies": "04",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15847).\nOrganization: Directorate of July Mass Uprising(DJMU) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No:  48.04.0000.000.001.20.0039.26-361. Apply via: https://djmu.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 04",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1193?jobId=15847",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797753841677.pdf",
-      "apply_url": "https://djmu.teletalk.com.bd/",
-      "scan_id": "teletalk-15847",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15847.jpg"
-    },
-    {
-      "id": "teletalk-15839",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Driver (গাড়িচালক)",
-      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-19",
-      "deadline_iso": "2027-01-19",
-      "days_left": 30,
-      "posted_at": "2026-12-21",
-      "vacancies": "05",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15839).\nOrganization: Customs Intelligence & Investigation Directorate(CIID) | Vacancies: 05 | Age: 18-32.\nMemo / Circular No:  2/CIID-HQ/Public Administration/62/ Recruitment/2026/2495. Apply via: https://ciid.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 05",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15839",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751539363.pdf",
-      "apply_url": "https://ciid.teletalk.com.bd/",
-      "scan_id": "teletalk-15839",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15839.jpg"
-    },
-    {
-      "id": "teletalk-15837",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Stenotypist-Cum-Computer Operator (সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর)",
-      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-19",
-      "deadline_iso": "2027-01-19",
-      "days_left": 30,
-      "posted_at": "2026-12-21",
       "vacancies": "02",
       "employment_type": "Government / Statutory Circular",
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15837).\nOrganization: Customs Intelligence & Investigation Directorate(CIID) | Vacancies: 02 | Age: 18-32.\nMemo / Circular No:  2/CIID-HQ/Public Administration/62/ Recruitment/2026/2495. Apply via: https://ciid.teletalk.com.bd/.\nN/A",
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15846).\nOrganization: Directorate of July Mass Uprising(DJMU) | Vacancies: 02 | Age: 18-32.\nMemo / Circular No:  48.04.0000.000.001.20.0039.26-361. Apply via: https://djmu.teletalk.com.bd/.\nN/A",
       "requirements": [
         "Age 18-32 yrs",
         "Vacancies: 02",
         "See Official Circular PDF"
       ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15837",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751402433.pdf",
-      "apply_url": "https://ciid.teletalk.com.bd/",
-      "scan_id": "teletalk-15837",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1193?jobId=15846",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797753779175.pdf",
+      "apply_url": "https://djmu.teletalk.com.bd/",
+      "scan_id": "teletalk-15846",
       "http_verified": true,
       "live": true,
-      "scan_img": "assets/data/scans/teletalk-15837.jpg"
+      "scan_img": "assets/data/scans/teletalk-15846.jpg"
+    },
+    {
+      "id": "teletalk-15834",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Stenographer-Cum-Computer Operator (সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর)",
+      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-19",
+      "deadline_iso": "2027-01-19",
+      "days_left": 30,
+      "posted_at": "2026-12-21",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15834).\nOrganization: Customs Intelligence & Investigation Directorate(CIID) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:  2/CIID-HQ/Public Administration/62/ Recruitment/2026/2495. Apply via: https://ciid.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15834",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751189005.pdf",
+      "apply_url": "https://ciid.teletalk.com.bd/",
+      "scan_id": "teletalk-15834",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15834.jpg"
+    },
+    {
+      "id": "teletalk-15833",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Computer Operator (কম্পিউটার অপারেটর)",
+      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-19",
+      "deadline_iso": "2027-01-19",
+      "days_left": 30,
+      "posted_at": "2026-12-21",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15833).\nOrganization: Customs Intelligence & Investigation Directorate(CIID) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:  2/CIID-HQ/Public Administration/62/ Recruitment/2026/2495. Apply via: https://ciid.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15833",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751118895.pdf",
+      "apply_url": "https://ciid.teletalk.com.bd/",
+      "scan_id": "teletalk-15833",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15833.jpg"
     },
     {
       "id": "teletalk-15832",
@@ -360,37 +360,6 @@
       "live": true
     },
     {
-      "id": "teletalk-15807",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Drilling Assistant Grade-2 (ড্রিলিং এসিসটেন্ট গ্রেড-২)",
-      "organization": "Geological Survey of Bangladesh (GSB)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-06",
-      "deadline_iso": "2027-01-06",
-      "days_left": 17,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15807).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15807",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797481490349.pdf",
-      "apply_url": "https://gsb.teletalk.com.bd/",
-      "scan_id": "teletalk-15807",
-      "http_verified": true,
-      "live": true
-    },
-    {
       "id": "teletalk-15801",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
@@ -418,6 +387,37 @@
       "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797480604391.pdf",
       "apply_url": "https://gsb.teletalk.com.bd/",
       "scan_id": "teletalk-15801",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "teletalk-15811",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Ferroprinter (ফেরোপ্রিন্টার)",
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-06",
+      "deadline_iso": "2027-01-06",
+      "days_left": 17,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15811).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15811",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797481820046.pdf",
+      "apply_url": "https://gsb.teletalk.com.bd/",
+      "scan_id": "teletalk-15811",
       "http_verified": true,
       "live": true
     },
@@ -819,37 +819,6 @@
       "scan_img": "assets/data/scans/bdjobs-1568520.jpg"
     },
     {
-      "id": "bdjobs-1563002",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Management Trainee Officer",
-      "organization": "Bd Designs Private Limited",
-      "location": "Chattogram",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-20",
-      "deadline_iso": "2026-12-20",
-      "days_left": 0,
-      "posted_at": "2026-12-03",
-      "vacancies": "6",
-      "employment_type": "FullTime",
-      "tracks": [
-        "MTO & Trainee"
-      ],
-      "description": "We are 100% foreign owned Garments Manufacturing Company (Woven) at Karnaphuli EPZ, North patenga , Chattogram -4204 is looking for fresh Graduate from BUFT for the following position :\nManagement Trainee Officer-06 persons.\nProbation Period: 06 Month\n\nQualification: Masters in any discipline / Masters in Apparel Manufacturing / Masters in Textile",
-      "requirements": [
-        "Masters degree in any discipline",
-        "Master of Science (MSc) in Apparel Manufacturing",
-        "Master of Science (MSc) in Textile Engineering",
-        "Qualification: Masters in any discipline / Masters in Apparel Man"
-      ],
-      "url": "https://bdjobs.com/h/details/1563002?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1563002?ln=1",
-      "scan_id": "bdjobs-1563002",
-      "http_verified": true,
-      "live": true
-    },
-    {
       "id": "bdjobs-1566941",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -965,6 +934,35 @@
       "url": "https://bdjobs.com/h/details/1568310?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1568310?ln=1",
       "scan_id": "bdjobs-1568310",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "bdjobs-1559148",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Management Trainee Officer (MTO)",
+      "organization": "Starlight Sweaters Ltd. & Labib Dyeing Mills Ltd.",
+      "location": "GULSHAN 2",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2026-12-22",
+      "deadline_iso": "2026-12-22",
+      "days_left": 2,
+      "posted_at": "2026-11-22",
+      "vacancies": "1",
+      "employment_type": "FullTime",
+      "tracks": [
+        "MTO & Trainee"
+      ],
+      "description": "Assist in day-to-day departmental activities and operations.\nCoordinate with internal teams and external stakeholders.\nPrepare and maintain reports, records, and documents.\nSupport departmental planning and execution of assigned tasks.\nFollow up on ongoing activities and ensure timely completion.\nCommunicate effectively and provide necessary support to the team.\nPerform other duties as assigned by the supervisor or management.\n\nMasters of Professional Human Resource Management (MPHRM)\nMaster of Business Administration (MBA)",
+      "requirements": [
+        "Masters of Professional Human Resource Management (MPHRM)",
+        "Master of Business Administration (MBA)"
+      ],
+      "url": "https://bdjobs.com/h/details/1559148?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1559148?ln=1",
+      "scan_id": "bdjobs-1559148",
       "http_verified": true,
       "live": true
     },
@@ -2542,40 +2540,67 @@
       "live": true
     },
     {
-      "id": "arbeitnow-accounting-tax-director-hamburg-",
+      "id": "arbeitnow-remote-senior-product-builder-hu",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Accounting & Tax Director (m/w/d)",
-      "organization": "Kununu",
-      "location": "Hamburg",
+      "title": "Senior Product Builder - Hub",
+      "organization": "Camunda",
+      "location": "Remote",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
       "posted_at": "2026-12-20",
-      "employment_type": "On-site",
+      "employment_type": "Remote",
       "tracks": [
-        "Banking & Finance",
         "Data & Statistics"
       ],
-      "description": "<section class=\"container-element section-element editable-element section_with_title-element-78b79dd5-bc6e-46de-9472-483fe9e25ad1 section_with_title-element-default-section-with-title\" data-v-51f33a98=\"\" data-v-56293eca=\"\">\n<div class=\"text-element editable-element editable-text-element\" data-v-56293eca=\"\">\n<div>\n<p class=\"text-element-body_text\">&nbsp;</p>\n<p class=\"text-element-body_text\"><span data-contrast=\"auto\">Als Accounting &amp; Tax Director bei kununu gestaltest du maßgeblich das finanzielle Fundament unseres Unternehmens. Du berichtest direkt an unsere VP Finance und verantwortest Rechnungswesen, Finanzberichterstattung und die konzernweiten Steuerthemen. In einem dynamischen, wachsenden Umfeld sorgst du für verlässliche Zahlen, regulatorische Compliance und effiziente, skalierbare Prozesse.</span><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">Dabei",
+      "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences.\nFully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team.\nNamed GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in ",
       "requirements": [
-        "Finance"
+        "Products"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/kununu/accounting-tax-director-hamburg-414293",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/kununu/accounting-tax-director-hamburg-414293",
-      "scan_id": "arbeitnow-accounting-tax-director-hamburg-",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-product-builder-hub-20717",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-product-builder-hub-20717",
+      "scan_id": "arbeitnow-remote-senior-product-builder-hu",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-gtm-partnerships-manager-dach-be",
+      "id": "arbeitnow-ai-engineer-berlin-87342",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "GTM Partnerships Manager, DACH",
-      "organization": "Airwallex",
-      "location": "DE - Berlin",
+      "title": "AI Engineer (m/w/d)",
+      "organization": "Presales Unleashed GmbH",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-20",
+      "employment_type": "Remote",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglich\nMontagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Plattform und sieht auf einen Blick, wo sie steht, welche Session sie buchen sollte und welches KI-Rollenspiel als Nächstes dran ist. Diese Erfahrung hast du gebaut.\nWenn du so etwas bauen willst, lies weiter.\nWer wir sind\nWir sind Tim Brömme und Jan-Erik Jank, die Gründer von SE Rockstars. Wir waren selbst über zehn Jahre im Enterprise-PreSales, bei SAP, Salesforce, Miro und Seismic. Heute trainieren wir mit unserer Trusted Advisor Academy PreSales-Teams von Softwarefirmen in ganz Europa und haben seit 2024 über 200 Solution Engineers gecoacht.\nHeute läuft die Academy auf einem Standard-LMS und einer Community-Plattform: mehrere Logins, unterschiedliches Aussehen, Nachrichten auf verschiedenen Wegen. Und jedes Mal, wenn wir für un",
+      "requirements": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
+      "scan_id": "arbeitnow-ai-engineer-berlin-87342",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-solution-architect-sap-ewm-heide",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Solution Architect SAP EWM (m/f/d)",
+      "organization": "Westernacher",
+      "location": "Heidelberg, Germany",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2586,23 +2611,23 @@
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "About Airwallex\nAirwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own.\nWe started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific.\nWe're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting ",
+      "description": "Join Westernacher Consulting as a Solution Architect SAP EWM and help customers shape and deliver complex SAP warehouse and supply chain transformations. You will combine deep SAP EWM and warehouse logistics expertise with end-to-end solution architecture, working closely with customers and international SAP teams.\nHow You’ll Make an Impact\nLead the design and hands-on implementation of end-to-end SAP EWM solutions, taking ownership of key functional and architectural decisions from requirements and solution design through configuration, testing, deployment, and go-live.\nLead customer workshops and process analyses, advising stakeholders on SAP EWM solution options, architecture decisions, process improvements, integration requirements, and trade-offs aligned with their business objectives and long-term SAP landscape.\nTake ownership of key solution areas within complex SAP transformation",
       "requirements": [
-        "SME & Growth Business"
+        "Europe"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/airwallex/gtm-partnerships-manager-dach-berlin-292903",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/airwallex/gtm-partnerships-manager-dach-berlin-292903",
-      "scan_id": "arbeitnow-gtm-partnerships-manager-dach-be",
+      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/solution-architect-sap-ewm-heidelberg-germany-65030",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/westernacher/solution-architect-sap-ewm-heidelberg-germany-65030",
+      "scan_id": "arbeitnow-solution-architect-sap-ewm-heide",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-staff-technical-program-manager-",
+      "id": "arbeitnow-senior-sap-master-data-managemen",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Staff Technical Program Manager (f/m/d)",
-      "organization": "Orbem",
-      "location": "Munich",
+      "title": "Senior SAP Master Data Management Consultant (m/w/d)",
+      "organization": "Westernacher",
+      "location": "Heidelberg, Germany",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2613,23 +2638,50 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "We see the potential inside everything and everyone. Starting with you.\nOrbem uses AI to industrialize MRI, delivering non-invasive insight into everything from fruits to eggs to the human body. We are transforming what is becoming the world's largest biological dataset into actionable intelligence to reduce waste, increase quality, and accelerate the shift toward a more sustainable and healthier future.\nHeadquartered and founded in Munich, Germany, with an office now in Houston, Texas, our world-class team is scaling inside-out technology to transform how humanity sees and understands biological matter.\nHelp us see what's possible. Join us. Your Role\nOrbem is at a critical inflection point. As we scale our range of unique products, we need delivery that is predictable, transparent and built to scale.\nAs a Staff Technical Program Manager within our TPM team, you will drive the delivery o",
+      "description": "Join Westernacher Consulting as a Senior SAP Master Data Management Consultant (f/m/d) and help clients build the data foundation for successful SAP S/4HANA transformations. You will shape master data strategies, lead key workstreams and guide clients through data migration, quality and integration challenges in complex SAP environments.\nHow You’ll Make an Impact\nDesign and implement master data management strategies for SAP S/4HANA transformation projects.\nLead master data workstreams and take ownership from requirements analysis and solution design through implementation and go-live.\nAdvise clients on key SAP S/4HANA master data topics, including Customer Vendor Integration and Business Partner conversion, Material Ledger and data quality.\nProfile existing ERP data, define the migration scope and help clients improve data quality and readiness for SAP S/4HANA.\nPlan and execute data mig",
       "requirements": [
-        "Product & Technology"
+        "Europe"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/orbem/staff-technical-program-manager-munich-242271",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/orbem/staff-technical-program-manager-munich-242271",
-      "scan_id": "arbeitnow-staff-technical-program-manager-",
+      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/senior-sap-master-data-management-consultant-heidelberg-germany-92620",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/westernacher/senior-sap-master-data-management-consultant-heidelberg-germany-92620",
+      "scan_id": "arbeitnow-senior-sap-master-data-managemen",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-paid-marketing-manager-germany-b",
+      "id": "arbeitnow-practice-director-sap-supply-cha",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Paid Marketing Manager (m/w/d) - Germany",
-      "organization": "Pennylane",
-      "location": "Berlin Office",
+      "title": "Practice Director (m/f/d) - SAP Supply Chain Planning",
+      "organization": "Westernacher",
+      "location": "Heidelberg, Germany",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-20",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Westernacher Consulting is a global SAP consulting firm specializing in innovative solutions for supply chain management, transportation, and logistics. We help our clients optimize their operations and achieve excellence in their business processes.\nWe are seeking a dynamic and experienced Practice Director (m/f/d) to lead Business Development and Sales in our SAP Supply Chain Planning practice in Germany . If you have a proven track record in sales, business development, and delivery management within the SAP IBP domain we want to hear from you!\nHow You’ll Make an Impact\nGenerate leads and opportunities by establishing strong partnerships and maintaining a visible presence in the market.\nDrive the sales process for SAP IBP solutions, through pre-sales, proposal writing and contract negotiation.\nDefine and execute the go-to-market strategy for the SAP SCP practice, aligning with busines",
+      "requirements": [
+        "Europe"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/practice-director-sap-supply-chain-planning-heidelberg-germany-202647",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/westernacher/practice-director-sap-supply-chain-planning-heidelberg-germany-202647",
+      "scan_id": "arbeitnow-practice-director-sap-supply-cha",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-growth-marketing-manager-denken-",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Growth Marketing Manager (m/w/d) – Denken. Bauen. Wachsen.",
+      "organization": "viatolea",
+      "location": "Nuremberg",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2640,68 +2692,13 @@
       "tracks": [
         "Marketing (Non-Sales)"
       ],
-      "description": "Pennylane ist ein französisches Fintech, das 2020 gegründet wurde und seinen Hauptsitz in Paris hat. Wir entwickeln ein Finanzbetriebssystem für europäische KMU und ihre Steuerkanzleien, bei dem KI von Anfang an mitgedacht ist. Unsere Plattform vereint Buchhaltung, Rechnungsstellung, Ausgabenmanagement und Business Banking. Unternehmen und Steuerkanzleien arbeiten damit auf einer gemeinsamen Datenbasis – in Echtzeit.\n1.200 Mitarbeiter und ein Team, das schnell wächst.\nÜber 1,5 Millionen Unternehmen und 6.000 Steuerkanzleien auf der Plattform.\n200 Mio. Euro jährlich wiederkehrender Umsatz (ARR) im Jahr 2025 – rund doppelt so viel wie im Vorjahr.\n175 Mio. Euro Finanzierung im Januar 2026 bei einer Bewertung von 3,5 Mrd. Euro. Zu unseren Investoren zählen TCV, Blackstone, Sequoia, DST Global, CapitalG und Meritech.\nExpansion in Europa: Seit Ende 2025 sind wir in Deutschland aktiv. Die Einfü",
+      "description": "Metropolregion Nürnberg – Vollzeit ab sofort\nÜber uns\nViele Menschen haben nach dem Essen immer wieder Beschwerden und wissen nicht, woran es liegt. Mit viatolea® finden sie ihre Auslöser heraus: Auf Basis eines Ernährungs- und Symptomtagebuchs, unterstützt durch moderne Technologie und unsere Ernährungsfachkräfte, durchlaufen Nutzer:innen ein strukturiertes Programm und stellen danach ihre Ernährung individuell um. viatolea ist ein CE-gekennzeichnetes Medizinprodukt und eine Ausgründung der FAU Erlangen-Nürnberg. Für Versicherte unserer Partnerkrankenkassen ist das Programm 100 % kostenfrei.\nWir sind ein junges Unternehmen und arbeiten seit rund vier Jahren an der Idee hinter viatolea. Eingefahrene Strukturen gibt es bei uns nicht: Wir probieren aus, lernen schnell und entscheiden auf kurzem Weg.\nUnsere Vision\nWir haben eine klare Vision: Jeder Mensch, der nach dem Essen immer wieder Be",
       "requirements": [
-        "Marketing"
+        "Online Marketing"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/paid-marketing-manager-germany-berlin-395579",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/pennylane/paid-marketing-manager-germany-berlin-395579",
-      "scan_id": "arbeitnow-paid-marketing-manager-germany-b",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-content-marketing-manager-conten",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Content Marketing Manager / Content Creator (m/w/d) – LinkedIn & Video – 100 % Remote",
-      "organization": "neoBIM GmbH",
-      "location": "Karlsruhe",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-20",
-      "employment_type": "Remote",
-      "tracks": [
-        "Marketing (Non-Sales)"
-      ],
-      "description": "Über neoBIM\nneoBIM entwickelt KI-Software für die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundstück Gebäudevarianten mit Wirtschaftlichkeitsrechnung. Unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie ausgeschrieben werden. Unsere Kunden sind Systembauer, Generalunternehmer und Bauträger. PLIERA (pliera.com) ist unsere Produktmarke.\nLinkedIn ist unser wichtigster Kanal. Dort sollen Systembauer, Generalunternehmer und Bauträger uns kennenlernen, bevor unser Vertrieb anruft. Dafür suchen wir jemanden, der jede Woche Content macht: Posts, Karussells und kurze Videos, gerne mit dir vor der Kamera. Du arbeitest täglich eng mit Marko zusammen, unserem Principal Architect. Brand Book, Website und klare Regeln für öffentliche Aussagen gibt es schon.\nDie Rolle passt zu dir, wenn\n• du lieber selbst schreibst, drehst und schneidest, als ande",
-      "requirements": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
-      "scan_id": "arbeitnow-content-marketing-manager-conten",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-lead-solutions-architect-munich-",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Lead Solutions Architect",
-      "organization": "databricks",
-      "location": "Munich",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-20",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "<p data-pm-slice=\"1 1 []\">FEQ427R476</p>\n<p><strong>Location:</strong> Remote, Germany</p>\n<p>At Databricks, we build the platform that makes data and AI usable across an entire organization, not just in a specialist team. Our customers come to us with problems that have no template, and the Solutions Architects are the people who work those problems out with them.</p>\n<p>As a Lead Solutions Architect, you own our most complex enterprise relationships in the region, technically and commercially, and you act as a recognized voice in the wider data community. You will be measured by the impact you have on those accounts and on the Solutions Architects around you.</p>\n<h2>The impact you will have</h2>\n<ul>\n<li>Lead and manage complex enterprise accounts with custom requirements, from the first technical conversation through to production.</li>\n<li>Deliver compelling demos and pitches to bud",
-      "requirements": [
-        "Field Engineering - Other"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/databricks/lead-solutions-architect-munich-334634",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/databricks/lead-solutions-architect-munich-334634",
-      "scan_id": "arbeitnow-lead-solutions-architect-munich-",
+      "url": "https://www.arbeitnow.com/jobs/companies/viatolea/growth-marketing-manager-denken-bauen-wachsen-nuremberg-354619",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/viatolea/growth-marketing-manager-denken-bauen-wachsen-nuremberg-354619",
+      "scan_id": "arbeitnow-growth-marketing-manager-denken-",
       "http_verified": true,
       "live": true
     }
