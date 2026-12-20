@@ -1,15 +1,175 @@
 {
-  "updated_at": "2026-12-20T03:56:18.566098+00:00",
+  "updated_at": "2026-12-20T09:58:43.437415+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
-  "visual_scans": 29,
+  "visual_scans": 32,
   "counts": {
-    "bd_govt": 5,
+    "bd_govt": 16,
     "bd_private": 44,
     "international": 28,
-    "total": 77
+    "total": 88
   },
   "jobs": [
+    {
+      "id": "teletalk-15844",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Upper Division Assistant (উচ্চমান সহকারী)",
+      "organization": "Directorate of July Mass Uprising(DJMU)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-20",
+      "deadline_iso": "2027-01-20",
+      "days_left": 31,
+      "posted_at": "2026-12-20",
+      "vacancies": "02",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15844).\nOrganization: Directorate of July Mass Uprising(DJMU) | Vacancies: 02 | Age: 18-32.\nMemo / Circular No:  48.04.0000.000.001.20.0039.26-361. Apply via: https://djmu.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 02",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1193?jobId=15844",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797753653503.pdf",
+      "apply_url": "https://djmu.teletalk.com.bd/",
+      "scan_id": "teletalk-15844",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15844.jpg"
+    },
+    {
+      "id": "teletalk-15847",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Office Support Staff (অফিস সহায়ক)",
+      "organization": "Directorate of July Mass Uprising(DJMU)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-20",
+      "deadline_iso": "2027-01-20",
+      "days_left": 31,
+      "posted_at": "2026-12-20",
+      "vacancies": "04",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15847).\nOrganization: Directorate of July Mass Uprising(DJMU) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No:  48.04.0000.000.001.20.0039.26-361. Apply via: https://djmu.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 04",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1193?jobId=15847",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797753841677.pdf",
+      "apply_url": "https://djmu.teletalk.com.bd/",
+      "scan_id": "teletalk-15847",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15847.jpg"
+    },
+    {
+      "id": "teletalk-15835",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Upper Division Assistant (উচ্চমান সহকারী)",
+      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-19",
+      "deadline_iso": "2027-01-19",
+      "days_left": 30,
+      "posted_at": "2026-12-21",
+      "vacancies": "04",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15835).\nOrganization: Customs Intelligence & Investigation Directorate(CIID) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No:  2/CIID-HQ/Public Administration/62/ Recruitment/2026/2495. Apply via: https://ciid.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 04",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15835",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751272168.pdf",
+      "apply_url": "https://ciid.teletalk.com.bd/",
+      "scan_id": "teletalk-15835",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15835.jpg"
+    },
+    {
+      "id": "teletalk-15839",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Driver (গাড়িচালক)",
+      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-19",
+      "deadline_iso": "2027-01-19",
+      "days_left": 30,
+      "posted_at": "2026-12-21",
+      "vacancies": "05",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15839).\nOrganization: Customs Intelligence & Investigation Directorate(CIID) | Vacancies: 05 | Age: 18-32.\nMemo / Circular No:  2/CIID-HQ/Public Administration/62/ Recruitment/2026/2495. Apply via: https://ciid.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 05",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15839",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751539363.pdf",
+      "apply_url": "https://ciid.teletalk.com.bd/",
+      "scan_id": "teletalk-15839",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15839.jpg"
+    },
+    {
+      "id": "teletalk-15832",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Office Shohayok (অফিস সহায়ক)",
+      "organization": "Magura District (DCMAGURA)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-19",
+      "deadline_iso": "2027-01-19",
+      "days_left": 30,
+      "posted_at": "2026-12-20",
+      "vacancies": "06",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15832).\nOrganization: Magura District (DCMAGURA) | Vacancies: 06 | Age: 18-32.\nMemo / Circular No: 05.44.5500.008.01.039.26.549(50). Apply via: https://dcmagura.teletalk.com.bd/.\nBackground of Magura district administrationWith the flow of the Ganges, civilization in the Ganges is expanded. Gradually, the colonies of the Aryans were established in the countries of Mithila, Pundravardhana and Vanga. Following the boundaries of today's Magura district, they played a role in breaking the divisions of Bhagirathi and Padma. The ",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 06",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/646?jobId=15832",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797747655600.pdf",
+      "apply_url": "https://dcmagura.teletalk.com.bd/",
+      "scan_id": "teletalk-15832",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15832.jpg"
+    },
     {
       "id": "teletalk-15653",
       "category": "BD Government",
@@ -135,8 +295,7 @@
       "apply_url": "https://mora.teletalk.com.bd/",
       "scan_id": "teletalk-15828",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15828.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15819",
@@ -167,8 +326,193 @@
       "apply_url": "http://csjashore.teletalk.com.bd/",
       "scan_id": "teletalk-15819",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15819.jpg"
+      "live": true
+    },
+    {
+      "id": "teletalk-15821",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Statistician ((পরিসংখ্যানবিদ))",
+      "organization": "Civil Surgeon Office, Jashore(CSJASHORE)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 11,
+      "posted_at": "2026-12-17",
+      "vacancies": "03",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15821).\nOrganization: Civil Surgeon Office, Jashore(CSJASHORE) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No: CSJ/PROSHA-1/TRITTIO CHOTURTHA SRENI NIYOUG/2026/3583. Apply via: http://csjashore.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 03",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15821",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797483127654.pdf",
+      "apply_url": "http://csjashore.teletalk.com.bd/",
+      "scan_id": "teletalk-15821",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "teletalk-15807",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Drilling Assistant Grade-2 (ড্রিলিং এসিসটেন্ট গ্রেড-২)",
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-06",
+      "deadline_iso": "2027-01-06",
+      "days_left": 17,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15807).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15807",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797481490349.pdf",
+      "apply_url": "https://gsb.teletalk.com.bd/",
+      "scan_id": "teletalk-15807",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "teletalk-15801",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Geophysical Assistant (ভূপদার্থিক সহকারী)",
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-06",
+      "deadline_iso": "2027-01-06",
+      "days_left": 17,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15801).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15801",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797480604391.pdf",
+      "apply_url": "https://gsb.teletalk.com.bd/",
+      "scan_id": "teletalk-15801",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "teletalk-15795",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Machineman-cum-Cleaner (মেশিনম্যান কাম ক্লিনার)",
+      "organization": "Bangladesh Bureau of Statistics(BBS)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 11,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15795).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15795",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797328916803.pdf",
+      "apply_url": "https://bbs.teletalk.com.bd/",
+      "scan_id": "teletalk-15795",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "teletalk-15794",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Driver (গাড়িচালক)",
+      "organization": "Bangladesh Bureau of Statistics(BBS)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 11,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15794).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15794",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797328859623.pdf",
+      "apply_url": "https://bbs.teletalk.com.bd/",
+      "scan_id": "teletalk-15794",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "teletalk-15780",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Office Support Staff (অফিস সহায়ক)",
+      "organization": "Office of the Superintendent of Police, Manikganj(SPMANIKGONJ)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-16",
+      "deadline_iso": "2027-01-16",
+      "days_left": 27,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15780).\nOrganization: Office of the Superintendent of Police, Manikganj(SPMANIKGONJ) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 4714/E. Apply via: https://spmanikganj.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1192?jobId=15780",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797324359731.pdf",
+      "apply_url": "https://spmanikganj.teletalk.com.bd/",
+      "scan_id": "teletalk-15780",
+      "http_verified": true,
+      "live": true
     },
     {
       "id": "bdjobs-1558734",
@@ -912,9 +1256,10 @@
         "Teaching & Academia",
         "Marketing (Non-Sales)"
       ],
-      "description": "About Safollo Academy\nSafollo Academy is an online education platform dedicated to BCS, Government Job and Academic preparation. We provide quality educational courses and learning resources to help students achieve their career goals. Job Responsibilities\nConduct research and collect relevant information for educational book publication.\nResearch, organize and develop content for BCS and other government job preparation books.\nCollect information from reliable books, newspapers, journals and online sources.\nVerify the accuracy, relevance and authenticity of collected information.\nAssist in preparing, editing and organizing book manuscripts.\nResearch new topics and identify important content for upcoming publications.\nWork closely with the academic and content development teams.\nSupport the development and improvement of Safollo Academy's courses and educational materials.\nMaintain prope",
+      "description": "About Safollo Academy\nSafollo Academy is an online education platform dedicated to BCS, Government Job and Academic preparation. We provide quality educational courses and learning resources to help students achieve their career goals.\nJob Responsibilities\nConduct research and collect relevant information for educational book publication.\nResearch, organize and develop content for BCS and other government job preparation books.\nCollect information from reliable books, newspapers, journals and online sources.\nVerify the accuracy, relevance and authenticity of collected information.\nAssist in preparing, editing and organizing book manuscripts.\nResearch new topics and identify important content for upcoming publications.\nWork closely with the academic and content development teams.\nSupport the development and improvement of Safollo Academy's courses and educational materials.\nMaintain prope",
       "requirements": [
-        "0 to 2 years"
+        "Minimum Bachelor's degree from any recognized university.",
+        "Candidates with a background in English, Bangla, Social Science, "
       ],
       "url": "https://bdjobs.com/h/details/1569039?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1569039?ln=1",
@@ -1525,6 +1870,39 @@
       "live": true
     },
     {
+      "id": "remotive-2091138",
+      "category": "International",
+      "source": "Remotive Live API",
+      "title": "Senior React Full-stack Developer",
+      "organization": "Lemon.io",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 120000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-18",
+      "employment_type": "full_time",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\nWhat you get\nCompetitive rate, based on your seniority and skills\nWe find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.\nFlexible schedule. Work async or with a small overlap with the team’s hours.\nNo micromanagement, no screen trackers\nDirect work with clients, most of them with technical backgrounds\nOngoing support from your application through every project, plus a community of engineers from 75+ countries\nWho we’re looking for\nSenior Node & React Developers with:\n5+ years of software development experience\nRelevant commercial experience, meeting one of these combinations:\nReact.js: 3+ ",
+      "requirements": [
+        ".Net",
+        "android",
+        "AWS",
+        "C++",
+        "fullstack",
+        "golang"
+      ],
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "apply_url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "scan_id": "remotive-2091138",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/remotive-2091138.jpg"
+    },
+    {
       "id": "remotive-2091220",
       "category": "International",
       "source": "Remotive Live API",
@@ -1712,8 +2090,7 @@
       "apply_url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
       "scan_id": "remotive-1185979",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/remotive-1185979.jpg"
+      "live": true
     },
     {
       "id": "remotive-1749306",
@@ -1843,6 +2220,38 @@
       "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
       "apply_url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
       "scan_id": "remotive-2091177",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "remotive-2091138",
+      "category": "International",
+      "source": "Remotive Live API",
+      "title": "Senior React Full-stack Developer",
+      "organization": "Lemon.io",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "salary": "Competitive Remote Package",
+      "salary_bdt_est": 120000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-18",
+      "employment_type": "full_time",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.\nWhat you get\nCompetitive rate, based on your seniority and skills\nWe find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.\nFlexible schedule. Work async or with a small overlap with the team’s hours.\nNo micromanagement, no screen trackers\nDirect work with clients, most of them with technical backgrounds\nOngoing support from your application through every project, plus a community of engineers from 75+ countries\nWho we’re looking for\nSenior Node & React Developers with:\n5+ years of software development experience\nRelevant commercial experience, meeting one of these combinations:\nReact.js: 3+ ",
+      "requirements": [
+        ".Net",
+        "android",
+        "AWS",
+        "C++",
+        "fullstack",
+        "golang"
+      ],
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "apply_url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "scan_id": "remotive-2091138",
       "http_verified": true,
       "live": true
     },
@@ -2162,12 +2571,39 @@
       "live": true
     },
     {
-      "id": "arbeitnow-software-engineer-architect-4754",
+      "id": "arbeitnow-hardware-test-engineer-munich-ba",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Software Engineer/Architect",
-      "organization": "orcristtechnologies",
-      "location": "",
+      "title": "Hardware Test Engineer (m/f/d)",
+      "organization": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-20",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "<p></p>\n<h4>About the Role</h4>\n<p>We are looking for a Hardware Test Engineer to support product safety and EMC testing. You will help prepare and maintain the test environment, carry out tests, investigate issues, and document results.</p>\n<h4>Your Responsibilities</h4>\n<ul>\n<li>Conduct product safety and electromagnetic compatibility (EMC) tests.</li>\n<li>Set up test environments and perform tests in accordance with applicable requirements.</li>\n<li>Investigate and analyze test issues, and prepare and review test reports.</li>\n<li>Prepare and maintain test case outlines and guidance on the inspection and safe use of commonly used instruments and equipment.</li>\n<li>Interpret product and industry testing standards.</li>\n<li>Maintain the laboratory and carry out other tasks assigned by the Test Lead.</li>\n</ul>\n<h4>Your Qualifications</h4>\n<ul>\n<li>Bachelor’s degree or above in Electron",
+      "requirements": [
+        "Robot Group 2"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523",
+      "scan_id": "arbeitnow-hardware-test-engineer-munich-ba",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-remote-senior-java-test-automati",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "organization": "ecosio",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2179,23 +2615,23 @@
         "Data & Statistics",
         "Marketing (Non-Sales)"
       ],
-      "description": "<div class=\"content-intro\"><p>Orcrist is building a next generation data intelligence platform using cutting-edge technologies. We're handling petabyte-scale data with sub-second queries. Our product is a Kubernetes‑based platform delivered as B2B SaaS or as a self‑hosted on‑prem solution, including air‑gapped deployments. We enable customers across defense, law enforcement, and enterprise to turn mission-critical data into actionable intelligence.</p></div><h3>Rolle</h3>\n<p>Wir suchen erfahrene Software Engineers und Architects für ein Projekt im sicherheitskritischen Umfeld in Berlin. Gemeinsam bauen wir Anwendungen auf einer neuen Datenplattform und führen sie technisch. Ziel ist, dass Fachanwender große Datenmengen deutlich schneller und besser nutzen können, auch mit KI-gestützten Funktionen. Das Spektrum reicht von Analyse- und Anwendungslogik über Visualisierung bis zur Integratio",
+      "description": "<p>ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX).<br><br>Our brand slogan is&nbsp;<em data-stringify-type=\"italic\">Connections That Work</em>&nbsp;as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals from all backgrounds and are committed to creating an inclusive work environment. We are technology lovers, set the highest standards for our solutions, and put innovative ideas first.</p>\n<p><strong>Job Description</strong></p>\n<p>You'll connect with the role if you enjoy...</p>\n<ul>\n<li>being responsible for continuously evolving and improving our test infrastructure</li>",
       "requirements": [
-        "Engineering"
+        "Messaging Development"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/software-engineer-architect-475466",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/software-engineer-architect-475466",
-      "scan_id": "arbeitnow-software-engineer-architect-4754",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
+      "scan_id": "arbeitnow-remote-senior-java-test-automati",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-data-platform-engineer-210583",
+      "id": "arbeitnow-senior-qa-engineer-mobile-berlin",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Data Platform Engineer",
-      "organization": "orcristtechnologies",
-      "location": "",
+      "title": "(Senior) QA Engineer - Mobile (x/f/m)",
+      "organization": "dkbcodefactory",
+      "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2204,25 +2640,51 @@
       "posted_at": "2026-12-20",
       "employment_type": "On-site",
       "tracks": [
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
+        "Data & Statistics"
       ],
-      "description": "<div class=\"content-intro\"><p>Orcrist is building a next generation data intelligence platform using cutting-edge technologies. We're handling petabyte-scale data with sub-second queries. Our product is a Kubernetes‑based platform delivered as B2B SaaS or as a self‑hosted on‑prem solution, including air‑gapped deployments. We enable customers across defense, law enforcement, and enterprise to turn mission-critical data into actionable intelligence.</p></div><h3>Rolle</h3>\n<p>Wir suchen erfahrene Data Platform Engineers für ein Projekt im sicherheitskritischen Umfeld. Du verarbeitest große Datenmengen auf einer vorhandenen Plattform und bereitest sie so auf, dass ein Application-Team darauf Anwendungen bauen kann. Du baust, entwickelst weiter und betreibst den Data Layer und machst Daten zuverlässig verarbeitbar, speicherbar und abfragbar. Du arbeitest auf einer vorhandenen Kubernetes-/Op",
+      "description": "<p><strong><span data-contrast=\"auto\">Welcome&nbsp;to&nbsp;DKB&nbsp;AG….&nbsp;</span></strong><span data-ccp-props=\"{&quot;335559738&quot;:240,&quot;335559739&quot;:240}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">We’re&nbsp;excited to share that our hiring process is now led by Code Factory (CoFa), DKB’s sister tech company, bringing a more agile and collaborative approach to building our cross-functional teams. While&nbsp;you’ll&nbsp;go through the hiring journey with&nbsp;CoFa, your employment will be with DKB, combining the stability of a leading bank with the speed and innovation of a tech-driven environment. Join us to be part of a team where collaboration and impact come first.</span><span data-ccp-props=\"{&quot;335559685&quot;:360,&quot;335559739&quot;:0}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 4\">{&nbsp;</span><span data-cc",
       "requirements": [
-        "Engineering"
+        "Technology & Infrastructure"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-platform-engineer-210583",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-platform-engineer-210583",
-      "scan_id": "arbeitnow-data-platform-engineer-210583",
+      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
+      "scan_id": "arbeitnow-senior-qa-engineer-mobile-berlin",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-system-engineer-storage-v",
+      "id": "arbeitnow-senior-qa-engineer-backend-berli",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior System Engineer (Storage Virtualization Team)",
-      "organization": "Nebius",
+      "title": "(Senior) QA Engineer - Backend (x/f/m)",
+      "organization": "dkbcodefactory",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-20",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "<p><strong><span data-contrast=\"auto\">Welcome&nbsp;to&nbsp;DKB&nbsp;AG….&nbsp;</span></strong><span data-ccp-props=\"{&quot;335559738&quot;:240,&quot;335559739&quot;:240}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">We’re&nbsp;excited to share that our hiring process is now led by Code Factory (CoFa), DKB’s sister tech company, bringing a more agile and collaborative approach to building our cross-functional teams. While&nbsp;you’ll&nbsp;go through the hiring journey with&nbsp;CoFa, your employment will be with DKB, combining the stability of a leading bank with the speed and innovation of a tech-driven environment. Join us to be part of a team where collaboration and impact come first.</span><span data-ccp-props=\"{&quot;335559685&quot;:360,&quot;335559739&quot;:0}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 4\">{&nbsp;</span><span data-cc",
+      "requirements": [
+        "Technology & Infrastructure"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-backend-berlin-236074",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-backend-berlin-236074",
+      "scan_id": "arbeitnow-senior-qa-engineer-backend-berli",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-tax-and-accuonting-team-assistan",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Tax and Accuonting Team Assistant (m/w/d)",
+      "organization": "bunch",
       "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2235,22 +2697,22 @@
         "Data & Statistics",
         "Marketing (Non-Sales)"
       ],
-      "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h3><strong><span data-contrast=\"auto\">The role</span></strong",
+      "description": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure, AI-powered workflows and expert fund services. If you value ownership, growth through real responsibility, and working with a thoughtful, ambitious team, this role might be for you.\nTax & Accounting Team Assistant (m/w/d)\nDeine Rolle\nAls Tax & Accounting Team Assistant unterstützt du das Tagesgeschäft unserer Tax- & Accounting-Teams und sorgst dafür, dass unsere Prozesse zuverlässig und effizient laufen.\nDeine Aufgaben:\nDu koordinierst wiederkehrende Steuer- und Buchhaltungsprozesse und behältst Fristen, Aufgaben und offene Punkte im Blick\nDu pflegst Mandanten-, Auftrags- und Prozessdaten in unseren operativen Systemen\nDu bearbeitest eingehende Korrespondenz und Unterlagen, einschließlich der Kommunikation mit Finanzbehörden und ",
       "requirements": [
-        "System Engineers"
+        "Delivery"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-system-engineer-storage-virtualization-team-berlin-196630",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-system-engineer-storage-virtualization-team-berlin-196630",
-      "scan_id": "arbeitnow-senior-system-engineer-storage-v",
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/tax-and-accuonting-team-assistant-berlin-232055",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/bunch/tax-and-accuonting-team-assistant-berlin-232055",
+      "scan_id": "arbeitnow-tax-and-accuonting-team-assistan",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-lead-software-engineer-ydb-team-",
+      "id": "arbeitnow-team-assistant-tax-and-accountin",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Lead Software Engineer (YDB Team)",
-      "organization": "Nebius",
+      "title": "Team Assistant - Tax and Accounting (f/m/d)",
+      "organization": "bunch",
       "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2260,128 +2722,17 @@
       "posted_at": "2026-12-20",
       "employment_type": "On-site",
       "tracks": [
+        "Banking & Finance",
         "Data & Statistics",
         "Marketing (Non-Sales)"
       ],
-      "description": "<div class=\"content-intro\"><p><strong>About Nebius:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.</p>\n<p>Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&amp;D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&amp;D.</p></div><h2 class=\"relative z-0 flex min-h-0 w-full flex-1\">The role</",
+      "description": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure, AI-powered workflows and expert fund services. If you value ownership, growth through real responsibility, and working with a thoughtful, ambitious team, this role might be for you.\nYour Role\nAs an Team Assistant , you will support the day-to-day operations of our Tax & Accounting teams and help ensure that our processes run reliably and efficiently.\nYou will:\nCoordinate recurring tax and accounting workflows, keeping track of deadlines, tasks and open items\nMaintain client, engagement and process data across our operational systems\nManage incoming correspondence and documentation, including communication with tax authorities and external advisers\nCollect, organise and prepare documents and information required for accounting, fi",
       "requirements": [
-        "Backend"
+        "Delivery"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/nebius/lead-software-engineer-ydb-team-berlin-455747",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/nebius/lead-software-engineer-ydb-team-berlin-455747",
-      "scan_id": "arbeitnow-lead-software-engineer-ydb-team-",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-remote-full-stack-engineer-backe",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-      "organization": "ElevenLabs",
-      "location": "Remote",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-20",
-      "employment_type": "Remote",
-      "tracks": [
-        "Data & Statistics",
-        "Research & M&E"
-      ],
-      "description": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ langu",
-      "requirements": [
-        "Engineering & Product"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
-      "scan_id": "arbeitnow-remote-full-stack-engineer-backe",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-remote-full-stack-engineer-backe",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-      "organization": "ElevenLabs",
-      "location": "Remote",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-20",
-      "employment_type": "Remote",
-      "tracks": [
-        "Data & Statistics",
-        "Research & M&E"
-      ],
-      "description": "About ElevenLabs\nElevenLabs is an AI research and product company transforming how we interact with technology.\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\nElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\nElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ langu",
-      "requirements": [
-        "Engineering & Product"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
-      "scan_id": "arbeitnow-remote-full-stack-engineer-backe",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-customer-success-partnerships-ma",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Customer Success Partnerships Manager",
-      "organization": "Pencil",
-      "location": "Germany",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-20",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "At Pencil, we are driving innovation in advertising technology through our state-of-the-art SaaS product, which harnesses Generative AI to redefine content creation. Our mission is to make AI the default in advertising without replacing creative people. To achieve this, we need to make sure that our technology isn’t just in the hands of big brands - we need to try to help small businesses and creative individuals too.\nAs a Customer Success Partnerships Manager, you'll own the commercial and strategic health of a portfolio of Pencil accounts — the roadmap of what's next, the relationship with key stakeholders, and the confidence that someone at Pencil is thinking ahead on their behalf. You'll work in lockstep with your Customer Success Technical Manager counterpart, who owns the day-to-day platform experience, while you own the account's trajectory: expansion, renewal, and the story we te",
-      "requirements": [
-        "Customer Success"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/pencil/customer-success-partnerships-manager-germany-285389",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/pencil/customer-success-partnerships-manager-germany-285389",
-      "scan_id": "arbeitnow-customer-success-partnerships-ma",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-pr-communications-manager-german",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "PR & Communications Manager - Germany",
-      "organization": "Cohere",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-20",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "Who are we?\nCohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.\nWe obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft.\nWe are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us!\nRole Overview\nCohere has a strong AI narrative",
-      "requirements": [
-        "Marketing"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/cohere/pr-communications-manager-germany-berlin-265492",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/cohere/pr-communications-manager-germany-berlin-265492",
-      "scan_id": "arbeitnow-pr-communications-manager-german",
+      "url": "https://www.arbeitnow.com/jobs/companies/bunch/team-assistant-tax-and-accounting-berlin-396803",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/bunch/team-assistant-tax-and-accounting-berlin-396803",
+      "scan_id": "arbeitnow-team-assistant-tax-and-accountin",
       "http_verified": true,
       "live": true
     }
