@@ -1,8 +1,58 @@
 {
-  "updated_at": "2026-12-21T04:24:16.596768+00:00",
+  "updated_at": "2026-12-21T17:39:30.357410+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "items": [
+    {
+      "id": "oc-28051",
+      "program": "MATS Summer 2027 Fellowship in USA (Fully Funded)",
+      "country": "USA",
+      "degree": "Fellowship / Summer Research",
+      "moi_accepted": "Check Portal",
+      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
+      "deadline": "January 10, 2027",
+      "deadline_iso": "2027-01-10",
+      "days_left": 20,
+      "published_date": "2026-12-21",
+      "timing_advice": "Applications are now open for the fully-funded MATS Summer 2027 Research Fellowship, an international research opportunity for aspiring researchers interested in Artificial Intelligence (AI) safety, alignment, security, and governance. The ",
+      "funding": "See Live Call (Official Portal Terms)",
+      "required_docs": [
+        "Transcript & Provisional Cert",
+        "Official English MOI / Test",
+        "CV & Motivation Letter"
+      ],
+      "url": "https://www.matsprogram.org/apply",
+      "source_article_url": "https://opportunitiescorners.com/mats-summer-2027-fellowship/",
+      "scan_id": "oc-28051",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/oc-28051.jpg"
+    },
+    {
+      "id": "oc-28046",
+      "program": "OHCHR Minorities Fellowship 2027 in Switzerland (Fully Funded)",
+      "country": "Switzerland",
+      "degree": "Master's / PhD / Research",
+      "moi_accepted": "Check Portal",
+      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
+      "deadline": "31st January 2027",
+      "deadline_iso": "2027-01-31",
+      "days_left": 41,
+      "published_date": "2026-12-21",
+      "timing_advice": "Applications are now open for the OHCHR Minorities Fellowship 2027. It is a Fully Funded fellowship for candidates from around the world. The OHCHR Minorities Fellowship Program lasts four to five weeks and will take place in Geneva, Switze",
+      "funding": "See Live Call (Official Portal Terms)",
+      "required_docs": [
+        "Transcript & Provisional Cert",
+        "Official English MOI / Test",
+        "CV & Motivation Letter"
+      ],
+      "url": "https://www.ohchr.org/en/about-us/fellowship-programmes/call-applications-ohchr-minorities-fellowship-program-2027",
+      "source_article_url": "https://opportunitiescorners.com/ohchr-minorities-fellowship-2027/",
+      "scan_id": "oc-28046",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/oc-28046.jpg"
+    },
     {
       "id": "oc-28043",
       "program": "NIG Summer Internship 2027 in Japan (Funded)",
@@ -172,8 +222,7 @@
       "source_article_url": "https://opportunitiescorners.com/aalto-university-excellence-scholarship/",
       "scan_id": "oc-28022",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/oc-28022.jpg"
+      "live": true
     },
     {
       "id": "oc-28016",
@@ -197,8 +246,7 @@
       "source_article_url": "https://opportunitiescorners.com/m3-fellowship-2027/",
       "scan_id": "oc-28016",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/oc-28016.jpg"
+      "live": true
     },
     {
       "id": "oc-28009",
@@ -270,52 +318,6 @@
       "url": "https://www.whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/ssf-faqs/",
       "source_article_url": "https://opportunitiescorners.com/woods-hole-summer-student-fellowship-2027/",
       "scan_id": "oc-27991",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "oc-27978",
-      "program": "Norway International Summer School 2027 (Fully Funded)",
-      "country": "Norway",
-      "degree": "Fellowship / Summer Research",
-      "moi_accepted": "Check Portal",
-      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
-      "deadline": "25th January 2027",
-      "deadline_iso": "2027-01-25",
-      "days_left": 35,
-      "published_date": "2026-12-09",
-      "timing_advice": "Applications are now open for the Norway International Summer School 2027 at the University of Oslo, Norway. The International Summer School (ISS) is a four-week academic programme designed for Bachelor’s and Master’s students. Participants",
-      "funding": "See Live Call (Official Portal Terms)",
-      "required_docs": [
-        "English MOI Eligibility Check",
-        "Recommendation Letters (2)",
-        "SOP / Study Plan"
-      ],
-      "url": "https://www.uio.no/english/studies/summerschool/courses/index.html",
-      "source_article_url": "https://opportunitiescorners.com/norway-international-summer-school-2027/",
-      "scan_id": "oc-27978",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "oc-27974",
-      "program": "Global Youth Convention 2027 in Germany (300 Scholarships)",
-      "country": "Germany",
-      "degree": "Master's / PhD / Research",
-      "moi_accepted": "Check Portal",
-      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
-      "deadline": "10 March 2027",
-      "deadline_iso": "2027-03-10",
-      "days_left": 79,
-      "published_date": "2026-12-09",
-      "timing_advice": "Applications are now open for the Global Youth Convention 2027 in Berlin, Germany, an international youth leadership gathering organized by the HISA – Public Policy Research Institute. The four-day convention will take place from 1 to 4 Jun",
-      "funding": "See Live Call (Official Portal Terms)",
-      "required_docs": [
-        "SOP / Study Plan"
-      ],
-      "url": "https://headwayinstitute.org/global-youth-convention-2027-berlin/ref/90/",
-      "source_article_url": "https://opportunitiescorners.com/global-youth-convention-2027-in-germany/",
-      "scan_id": "oc-27974",
       "http_verified": true,
       "live": true
     },

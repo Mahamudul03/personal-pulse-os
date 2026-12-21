@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T04:24:16.596768+00:00",
+  "updated_at": "2026-12-21T17:39:30.357410+00:00",
   "items": [
     {
       "id": "bukhari-1",
@@ -12,16 +12,6 @@
       "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json"
     },
     {
-      "id": "bukhari-6464",
-      "collection": "Sahih al-Bukhari",
-      "hadith_number": 6464,
-      "chapter_hint": "Book 81 — Consistent Deeds Loved by Allah",
-      "mood_tag": "consistency",
-      "english": "Narrated `Aisha:Allah's Messenger (ﷺ) said, \"Do good deeds properly, sincerely and moderately and know that your deeds will not make you enter Paradise, and that the most beloved deed to Allah is the most regular and constant even if it were little",
-      "bangla": "‘আয়িশাহ (রাঃ) হতে বর্ণিত। রাসূলুল্লাহ্ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেনঃ তোমরা ঠিকভাবে নিষ্ঠাসহ কাজ করে নৈকট্য লাভ কর। জেনে রেখ, তোমাদের কাউকে তার ‘আমল জান্নাতে প্রবেশ করাবে না এবং আল্লাহর কাছে সর্বাধিক প্রিয় ‘আমল হলো, যা সদাসর্বদা নিয়মিত করা হয় যদিও তা অল্প হয়। [৬৪৬৭; মুসলিম ৫০/১৭, হাঃ ২৮১৮, আহমাদ ২৪৯৯৫] (আধুনিক প্রকাশনী- ৬০১৪, ইসলামিক ফাউন্ডেশন)",
-      "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/6464.json"
-    },
-    {
       "id": "bukhari-6465",
       "collection": "Sahih al-Bukhari",
       "hadith_number": 6465,
@@ -30,16 +20,6 @@
       "english": "Narrated `Aisha:The Prophet (ﷺ) was asked, \"What deeds are loved most by Allah?\" He said, \"The most regular constant deeds even though they may be few.\" He added, 'Don't take upon yourselves, except the deeds which are within your ability",
       "bangla": "‘আয়িশাহ (রাঃ) বর্ণনা করেন। নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম-কে জিজ্ঞেস করা হলো, আল্লাহর কাছে সর্বাধিক প্রিয় ‘আমল কী? তিনি বললেনঃ যে ‘আমল সদাসর্বদা নিয়মিত করা হয়। যদিও তা অল্প হয়। তিনি আরও বললেন, তোমরা সাধ্যের অতীত কাজ নিজের উপর চাপিয়ে নিও না।[1] (আধুনিক প্রকাশনী- ৬০১৫, ইসলামিক ফাউন্ডেশন)",
       "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/6465.json"
-    },
-    {
-      "id": "bukhari-6412",
-      "collection": "Sahih al-Bukhari",
-      "hadith_number": 6412,
-      "chapter_hint": "Book 81 — Valuing Health and Free Time",
-      "mood_tag": "time",
-      "english": "Narrated Ibn `Abbas:The Prophet (ﷺ) said: \"There are two blessings that many people are deceived into losing: health and free time",
-      "bangla": "ইবনু ‘আব্বাস (রাঃ) হতে বর্ণিত। তিনি বলেন, রাসূলুল্লাহ্ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেনঃ এমন দু’টি নিয়ামত আছে, যে দু’টোতে অধিকাংশ মানুষ ক্ষতিগ্রস্ত। তা হচ্ছে, সুস্থতা আর অবসর। ‘আব্বাস আম্বরী (রহ.) .....সা‘ঈদ ইবনু আবূ হিন্দ (রহ.) থেকে ইবনু ‘আব্বাস (রাঃ) সূত্রে নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম থেকে এ রকমই হাদীস বর্ণনা করেছেন। (আধুনিক প্রকাশনী- ৫৯৬৪, ইসলামিক ফাউন্ডেশন)",
-      "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/6412.json"
     },
     {
       "id": "bukhari-71",
@@ -72,16 +52,6 @@
       "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/6463.json"
     },
     {
-      "id": "bukhari-6099",
-      "collection": "Sahih al-Bukhari",
-      "hadith_number": 6099,
-      "chapter_hint": "Book 78 — Restraint & Emotional Control",
-      "mood_tag": "discipline",
-      "english": "Narrated Abu Musa:The Prophet (ﷺ) said: None is more patient than Allah against the harmful saying. He hears from the people they ascribe children to Him, yet He gives them health and (supplies them with) provision",
-      "bangla": "আবূ মূসা (রাঃ) হতে বর্ণিত। নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেনঃ কষ্টদায়ক কথা শোনার পর আল্লাহ তা‘আলার চেয়ে বেশি ধৈর্যধারণকারী কেউ বা কোন কিছুই নেই। লোকেরা তাঁর জন্য সন্তান সাব্যস্ত করে, এরপরও তিনি তাদের বিপদ মুক্ত রাখেন এবং রিয্ক দান করেন। [৭৩৭৮; মুসলিম ৫০/৯, হাঃ ২৮০৪, আহমাদ ১৯৫৪৪] (আধুনিক প্রকাশনী- ৫৬৬০, ইসলামিক ফাউন্ডেশন)",
-      "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/6099.json"
-    },
-    {
       "id": "muslim-2699",
       "collection": "Sahih Muslim",
       "hadith_number": 2699,
@@ -90,26 +60,6 @@
       "english": "Ibn Buraida (Allah be pleased with him) reported on the authority of his father:A woman came to the Messenger of Allah (ﷺ), and the rest of the hadith is the same, but he said:\" Fasting of one month",
       "bangla": "আবদ ইবনু হুমায়দ (রহঃ) ..... ইবনু বুরায়দাহ (রাযিঃ) থেকে তার পিতার সূত্রে বর্ণিত। তিনি বলেন, একজন স্ত্রীলোক নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর নিকট আসল। ... উপরের হাদীসের অনুরূপ। তবে এ সূত্রে এক মাসের সিয়ামের কথা উল্লেখ আছে। (ইসলামিক ফাউন্ডেশন ২৫৬৬, ইসলামীক সেন্টার)",
       "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/2699.json"
-    },
-    {
-      "id": "muslim-2999",
-      "collection": "Sahih Muslim",
-      "hadith_number": 2999,
-      "chapter_hint": "Sahih Muslim — Patience & Gratitude in Every Affair",
-      "mood_tag": "gratitude",
-      "english": "Amr b. Dinar said:We asked Ibn Umar about a person who came for Umra and circumambulated the House, but he did not run between al-Safa' and al-Marwa, whether he is allowed to (put off Ihram) and have intercourse with his wife. He replied: Allah's Messenger (ﷺ) circumambulated the House seven times and offered two rak'ahs of prayer after staying (at 'Arafat), and ran between al-Safa and al-Marwa seven times.\" Verily there is in Allah's Messenger a model pattern for you\" (xxxill)",
-      "bangla": "যুহায়র ইবনু হারব (রহঃ) ..... আমর ইবনু দীনার (রহঃ) থেকে বর্ণিত। তিনি বলেন, আমরা ইবনু উমার (রাযিঃ) এর নিকট এক লোক সম্পর্কে জিজ্ঞেস করলাম যে, উমরাহ করার উদ্দেশে আগমন করেছে, অতঃপর বায়তুল্লাহ তওয়াফ করেছে কিন্তু সাফা-মারওয়ার মাঝে সাঈ করেনি- সে কি তার স্ত্রীর সাথে মিলতে পারে? ইবনু উমর (রাযিঃ) বললেন, রসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম মাক্কাহ (মক্কাহ) আগমন করে সাতবার বায়তুল্লাহ তওয়াফ করেন, মাকামে ইবরাহীমের পিছনে দু' রাকাআত সালাত (সালাত/নামাজ/নামায) আদায় করেন এবং সাফা-মারওয়ার মাঝে সাতবার সাঈ করেন। আর তোমাদের জন্য অবশ্যই আল্লাহর রসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর মধ্যে উত্তম আদর্শ রয়েছে। (ইসলামিক ফাউন্ডেশন ২৮৬৫, ইসলামীক সেন্টার)",
-      "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/2999.json"
-    },
-    {
-      "id": "muslim-2818",
-      "collection": "Sahih Muslim",
-      "hadith_number": 2818,
-      "chapter_hint": "Sahih Muslim — Beloved Deeds Even If Small",
-      "mood_tag": "consistency",
-      "english": "Ubaid b. Juraij said to 'Ahdullah b. 'Umar (Allah be pleased with them):'Abd al-Rahman, I find you doing four things which I do not see anyone among your companions doing. He said: Son of Juraij, what are these? Thereupon he said: You (while circumambulating the Ka'ba) do not touch but the two pillars situated on the side of yaman (south), and I find you wearing the sandals of tanned leather, and I find you with dyed beard and head, and I also found that, when you were at Mecca, the people pronounced Talbiya as they saw the new moon (Dhu'l-Hijja), but you did not do it till the 8th of Dhu'l-Hijja. Upon this 'Abdullab b. 'Umar said: (So far as the touching of) the pillars is concerned, I did not see the Messenger of Allah (ﷺ) touching them but only those situated on the side of yaman. (So far as the wearing of) the shoes of tanned leather is concerned, I saw the Messenger of Allah (ﷺ) wearing shoes without hair on them, and he (wore them with wet feet) after performing ablution, and I like to wear them. So far as the yellowness is concerned, I saw the Messenger of Allah (ﷺ) dyeing (head, beard and cloth) with this colour and I love to dye (my head, beard or cloth) with this colour. And so far as the pronouncing of Talbiya is concerned, I did not see the Messenger of Allah (ﷺ) pronouncing it until his camel proceeded on (to Dhu'l-Hulaifa)",
-      "bangla": "ইয়াহইয়া ইবনু ইয়াহইয়া (রহঃ) ..... উবায়দ ইবনু জুরায়জ (রহঃ) থেকে বর্ণিত। তিনি আবদুল্লাহ ইবনু উমর (রাযিঃ) কে বললেন, হে আবূ ‘আবদুর রহমান আমি আপনাকে এমন চারটি কাজ করতে দেখছি- যা আপনার সঙ্গী-সাথীদের কাউকে করতে দেখিনি। তিনি বললেন, হে ইবনু জুরায়জ! সেগুলো কী কী? তিনি বললেন, আমি দেখেছি আপনি রুকনে হাজারে আসওয়াদ ও রুকনে ইয়ামানী ব্যতীত আর কোন রুকন স্পর্শ করেন না। আমি আরও লক্ষ্য করেছি যে, আপনি পশমবিহীন চামড়ার স্যান্ডেল পরিধান করেন। আমি আরও দেখেছি যে, আপনি হলুদ বর্ণ ব্যবহার করেন। আমি আরও লক্ষ্য করেছি যে, আপনি মাক্কা (মক্কা)-তে অবস্থানকালে (যিলহাজ্জ মাসের) আট তারিখে ইহরাম বাঁধেন। অথচ লোকেরা নতুন চাঁদ দেখার সাথে সাথে ইহরাম বাঁধে। আবদুল্লাহ ইবনু উমর (রাযিঃ) বললেন, রুকনসমূহের ব্যাপারে কথা হচ্ছে এই যে, আমি রসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম কে রুকনে হাজারে আসওয়াদ ও রুকনে ইয়ামানী ছাড়া অন্য কোন রুকন স্পর্শ করতে দেখিনি।* আর পশমবিহীন স্যান্ডেলের ব্যাপার হচ্ছে এই যে, আমি রসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম কে পশমবিহীন চামড়ার স্যান্ডেল পরিধান করতে দেখেছি। তিনি তা পায়ে দিয়ে ওযুও করতেন। আমিও তাই এ ধরনের স্যান্ডেল পছন্দ করি। হলুদ রং-এর সম্পর্কে কথা হচ্ছে এই যে, আমি রসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম কে এ রং ব্যবহার করতে দেখেছি। অতএব আমিও এ রং পছন্দ করি। ইহরাম সম্পর্কে বলতে হয় যে, আমি রসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম কে তখনি তালবিয়াহ্ পাঠ করতে শুনেছি যখন তার উট যাত্রা শুরু করেছে। (ইসলামিক ফাউন্ডেশন ২৬৮৫, ইসলামীক সেন্টার)",
-      "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/2818.json"
     }
   ]
 }
