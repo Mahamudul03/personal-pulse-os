@@ -1,8 +1,31 @@
 {
-  "updated_at": "2026-12-22T11:04:15.493636+00:00",
+  "updated_at": "2026-12-22T18:51:48.200352+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "items": [
+    {
+      "id": "oc-28058",
+      "program": "International Volunteer Fellowship Azerbaijan 2027 | Fully Funded",
+      "country": "International",
+      "degree": "Master's / PhD / Research",
+      "moi_accepted": "IELTS / MOI (Check Dept)",
+      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
+      "deadline": "March 15, 2027",
+      "deadline_iso": "2027-03-15",
+      "days_left": 83,
+      "published_date": "2026-12-22",
+      "timing_advice": "The International Volunteer Fellowship 2027 (IVF 2027) is an international cultural exchange and leadership development opportunity taking place in Baku, Azerbaijan, from April 23–27, 2027. The five-day fellowship will bring together studen",
+      "funding": "See Live Call (Official Portal Terms)",
+      "required_docs": [
+        "IELTS / Language Proof"
+      ],
+      "url": "https://internationalvolunteerfellowship.org/international-volunteer-fellowship-azerbaijan-2027/",
+      "source_article_url": "https://opportunitiescorners.com/international-volunteer-fellowship-azerbaijan/",
+      "scan_id": "oc-28058",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/oc-28058.jpg"
+    },
     {
       "id": "oc-28051",
       "program": "MATS Summer 2027 Fellowship in USA (Fully Funded)",
@@ -198,8 +221,7 @@
       "source_article_url": "https://opportunitiescorners.com/world-press-institute-fellowship-2027/",
       "scan_id": "oc-28025",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/oc-28025.jpg"
+      "live": true
     },
     {
       "id": "oc-28022",
@@ -294,30 +316,6 @@
       "url": "https://summerstudents.desy.de/",
       "source_article_url": "https://opportunitiescorners.com/desy-summer-student-program-2027/",
       "scan_id": "oc-28003",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "oc-27991",
-      "program": "Woods Hole Summer Student Fellowship 2027 USA (Fully Funded)",
-      "country": "USA",
-      "degree": "Fellowship / Summer Research",
-      "moi_accepted": "Check Portal",
-      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
-      "deadline": "Check Live Call",
-      "deadline_iso": "",
-      "days_left": null,
-      "published_date": "2026-12-11",
-      "timing_advice": "Applications are now open for the Woods Hole Summer Student Fellowship 2027 in the USA. The Woods Hole Summer Internship is a fully funded 10-week internship for international students from all countries. Each year, Woods Hole selects 25-30",
-      "funding": "See Live Call (Official Portal Terms)",
-      "required_docs": [
-        "Academic Transcript & Provisional Cert",
-        "Recommendation Letters (2)",
-        "Academic CV"
-      ],
-      "url": "https://www.whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/ssf-faqs/",
-      "source_article_url": "https://opportunitiescorners.com/woods-hole-summer-student-fellowship-2027/",
-      "scan_id": "oc-27991",
       "http_verified": true,
       "live": true
     },

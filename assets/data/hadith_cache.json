@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:04:15.493636+00:00",
+  "updated_at": "2026-12-22T18:51:48.200352+00:00",
   "items": [
     {
       "id": "bukhari-1",
@@ -80,6 +80,16 @@
       "english": "Narrated Abu Musa:The Prophet (ﷺ) said: None is more patient than Allah against the harmful saying. He hears from the people they ascribe children to Him, yet He gives them health and (supplies them with) provision",
       "bangla": "আবূ মূসা (রাঃ) হতে বর্ণিত। নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেনঃ কষ্টদায়ক কথা শোনার পর আল্লাহ তা‘আলার চেয়ে বেশি ধৈর্যধারণকারী কেউ বা কোন কিছুই নেই। লোকেরা তাঁর জন্য সন্তান সাব্যস্ত করে, এরপরও তিনি তাদের বিপদ মুক্ত রাখেন এবং রিয্ক দান করেন। [৭৩৭৮; মুসলিম ৫০/৯, হাঃ ২৮০৪, আহমাদ ১৯৫৪৪] (আধুনিক প্রকাশনী- ৫৬৬০, ইসলামিক ফাউন্ডেশন)",
       "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/6099.json"
+    },
+    {
+      "id": "muslim-2699",
+      "collection": "Sahih Muslim",
+      "hadith_number": 2699,
+      "chapter_hint": "Sahih Muslim — Easing the Path to Knowledge",
+      "mood_tag": "knowledge",
+      "english": "Ibn Buraida (Allah be pleased with him) reported on the authority of his father:A woman came to the Messenger of Allah (ﷺ), and the rest of the hadith is the same, but he said:\" Fasting of one month",
+      "bangla": "আবদ ইবনু হুমায়দ (রহঃ) ..... ইবনু বুরায়দাহ (রাযিঃ) থেকে তার পিতার সূত্রে বর্ণিত। তিনি বলেন, একজন স্ত্রীলোক নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম এর নিকট আসল। ... উপরের হাদীসের অনুরূপ। তবে এ সূত্রে এক মাসের সিয়ামের কথা উল্লেখ আছে। (ইসলামিক ফাউন্ডেশন ২৫৬৬, ইসলামীক সেন্টার)",
+      "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/2699.json"
     },
     {
       "id": "muslim-2999",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:04:15.493636+00:00",
+  "updated_at": "2026-12-22T18:51:48.200352+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
@@ -422,6 +422,37 @@
       "live": true
     },
     {
+      "id": "teletalk-15816",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Khalasi (খালাসী)",
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-06",
+      "deadline_iso": "2027-01-06",
+      "days_left": 15,
+      "posted_at": "2026-12-17",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15816).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15816",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797482178634.pdf",
+      "apply_url": "https://gsb.teletalk.com.bd/",
+      "scan_id": "teletalk-15816",
+      "http_verified": true,
+      "live": true
+    },
+    {
       "id": "teletalk-15811",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
@@ -449,37 +480,6 @@
       "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797481820046.pdf",
       "apply_url": "https://gsb.teletalk.com.bd/",
       "scan_id": "teletalk-15811",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15808",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Laboratory Attendant (পরীক্ষাগার পরিচারক)",
-      "organization": "Geological Survey of Bangladesh (GSB)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-06",
-      "deadline_iso": "2027-01-06",
-      "days_left": 15,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15808).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15808",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797481582710.pdf",
-      "apply_url": "https://gsb.teletalk.com.bd/",
-      "scan_id": "teletalk-15808",
       "http_verified": true,
       "live": true
     },
@@ -936,31 +936,32 @@
       "live": true
     },
     {
-      "id": "bdjobs-1559148",
+      "id": "bdjobs-1569516",
       "category": "BD Private",
       "source": "BDJobs Live API",
-      "title": "Management Trainee Officer (MTO)",
-      "organization": "Starlight Sweaters Ltd. & Labib Dyeing Mills Ltd.",
-      "location": "GULSHAN 2",
+      "title": "Management Trainee Officer - HR",
+      "organization": "PRAN Group",
+      "location": "Anywhere in Bangladesh",
       "salary": "--",
       "salary_bdt_est": 30000,
-      "deadline": "2026-12-22",
-      "deadline_iso": "2026-12-22",
-      "days_left": 0,
-      "posted_at": "2026-11-22",
-      "vacancies": "1",
+      "deadline": "2027-01-20",
+      "deadline_iso": "2027-01-20",
+      "days_left": 29,
+      "posted_at": "2026-12-21",
+      "vacancies": "20",
       "employment_type": "FullTime",
       "tracks": [
         "MTO & Trainee"
       ],
-      "description": "Assist in day-to-day departmental activities and operations.\nCoordinate with internal teams and external stakeholders.\nPrepare and maintain reports, records, and documents.\nSupport departmental planning and execution of assigned tasks.\nFollow up on ongoing activities and ensure timely completion.\nCommunicate effectively and provide necessary support to the team.\nPerform other duties as assigned by the supervisor or management.\n\nMasters of Professional Human Resource Management (MPHRM)\nMaster of Business Administration (MBA)",
+      "description": "Manage end-to-end recruitment, from manpower requisition to onboarding.\nUnderstand business requirements and develop effective hiring plans.\nSource, screen, shortlist, and interview candidates for various positions.\nCoordinate written tests, interviews, assessments, and selection processes.\nPartner with business units to understand workforce needs and talent requirements.\nProvide HR support to employees and business managers on day-to-day people matters.\nMaintain strong relationships with hiring managers and key stakeholders.\nSupport employee engagement, performance management, and retention initiatives.\nIdentify workforce gaps and support manpower planning and organizational development.\nMaintain accurate employee and recruitment records in HRIS.\nPrepare HR reports, recruitment analytics, and workforce-related insights.\nSupport training, career development, and succession planning activ",
       "requirements": [
-        "Masters of Professional Human Resource Management (MPHRM)",
-        "Master of Business Administration (MBA)"
+        "Master of Business Administration (MBA) in Human Resource Managem",
+        "Bachelor of Business Administration (BBA) in Human Resource Manag",
+        "Bachelor’s & Master’s degree in Human Resource Management, or a r"
       ],
-      "url": "https://bdjobs.com/h/details/1559148?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1559148?ln=1",
-      "scan_id": "bdjobs-1559148",
+      "url": "https://bdjobs.com/h/details/1569516?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1569516?ln=1",
+      "scan_id": "bdjobs-1569516",
       "http_verified": true,
       "live": true
     },
@@ -1205,35 +1206,6 @@
       "live": true
     },
     {
-      "id": "bdjobs-1559241",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Senior Manager (Research & Development)",
-      "organization": "A Group of Company",
-      "location": "Anywhere in Bangladesh",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-22",
-      "deadline_iso": "2026-12-22",
-      "days_left": 0,
-      "posted_at": "2026-11-22",
-      "vacancies": "1",
-      "employment_type": "FullTime",
-      "tracks": [
-        "Research & M&E",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "Lead research, design, development, and innovation of LED lighting, switches, sockets, ceiling fans, electrical wires & cables, and other electrical products.\nDevelop new products and improve existing product designs, functionality, durability, safety, and cost efficiency.\nOversee product prototyping, technical testing, validation, and commercial production readiness.\nConduct competitor product benchmarking and market analysis, focusing on leading electrical and electronics brands in Bangladesh.\nDrive value engineering, product localization, raw material optimization, and manufacturing cost reduction without compromising quality.\nSupervise technical testing of LED performance, electrical safety, fan efficiency, switch/socket durability, and cable conductor resistance, insulation, and electrical properties.\nEnsure compliance with applicable BSTI, BDS, IEC, and other relevant national and ",
-      "requirements": [
-        "Bachelor of Science (BSc) in Electrical & Electronic Engineering"
-      ],
-      "url": "https://bdjobs.com/h/details/1559241?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1559241?ln=1",
-      "scan_id": "bdjobs-1559241",
-      "http_verified": true,
-      "live": true
-    },
-    {
       "id": "bdjobs-1569039",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -1261,6 +1233,34 @@
       "url": "https://bdjobs.com/h/details/1569039?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1569039?ln=1",
       "scan_id": "bdjobs-1569039",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "bdjobs-1564750",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Research Executive - European Admission Process",
+      "organization": "GCB EUROPE EDUCATION",
+      "location": "Anywhere in Bangladesh",
+      "salary": "Tk. 20000 - 40000 (Monthly)",
+      "salary_bdt_est": 40000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 9,
+      "posted_at": "2026-12-07",
+      "vacancies": "2",
+      "employment_type": "FullTime",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "GCB Europe Education is hiring a Bangladesh-based researcher to work from home on European university admissions and the recognition of foreign qualifications. Your research will help our team tell a student exactly how to apply, which documents to prepare, where to obtain them, what the process costs and which points still need confirmation.\nKey responsibilities\nResearch English-taught bachelor’s and master’s programmes for specific universities, faculties and admission cycles. Record deadlines, tuition and application fees, English-language requirements, entrance exams such as SCIO where applicable, and the steps for submitting an application.\nResearch qualification recognition (nostrification) for Bangladeshi applicants. Identify the responsible authority, whether applications are submitted online or on paper, the documents required, who issues them, and any translation, certification",
+      "requirements": [
+        "NA"
+      ],
+      "url": "https://bdjobs.com/h/details/1564750?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1564750?ln=1",
+      "scan_id": "bdjobs-1564750",
       "http_verified": true,
       "live": true
     },
@@ -2344,12 +2344,40 @@
       "live": true
     },
     {
-      "id": "arbeitnow-teamleitung-operations-im-energi",
+      "id": "arbeitnow-marketing-manager-performance-ma",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Teamleitung Operations (m/w/d) im Energie-Scale-up",
-      "organization": "Effizienzpioniere GmbH",
-      "location": "Stuttgart",
+      "title": "Marketing Manager (m/w/d) – Performance Marketing, E-Commerce & Content",
+      "organization": "JayKay GmbH",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-22",
+      "employment_type": "Remote",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Über JAYKAY\nJayKay ist ein innovatives E-Mobility-Unternehmen mit Sitz in Kressbronn am Bodensee und Teil des Portfolios der Summiteer. Mit unseren elektrischen Antriebslösungen schaffen wir neue Möglichkeiten im Bereich Mikromobilität und Wassersport. Nach dem erfolgreichen Aufbau der Serienproduktion unserer E-Finne und einem starken Wachstum von über 100 % im vergangenen Jahr steht nun die nächste Phase im Fokus: der Ausbau internationaler Vertriebskanäle, die Skalierung unseres E-Commerce-Geschäfts sowie der Aufbau eines globalen Partnernetzwerks. Deine Aufgaben\nSteuerung und Optimierung unserer Performance-Kanäle (Google, Meta, Amazon) mit klarem Fokus auf ROAS und Skalierbarkeit\nKontinuierliche Weiterentwicklung von Website und Webshop (SEO, Content, Conversion-Rate und Performance)\nKonzeption, Organisation und Umsetzung unserer Messeauftritte – vom Standkonzept über das Material b",
+      "requirements": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/jaykay-gmbh/marketing-manager-performance-marketing-e-commerce-content-berlin-392485",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/jaykay-gmbh/marketing-manager-performance-marketing-e-commerce-content-berlin-392485",
+      "scan_id": "arbeitnow-marketing-manager-performance-ma",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-chief-of-staff-munich-225478",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Chief of Staff (f/m/d)",
+      "organization": "IP Pilot",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2360,22 +2388,106 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "Als Teil des Managementboards übernimmst du ein eingespieltes Team von Ingenieur:innen und Planer:innen und berichtest direkt an die Geschäftsführung. Das Team berät und plant Heizungs- und PV-Projekte für Wohnungseigentümergemeinschaften. Dein Auftrag: mit deinem Team das nächste Level erreichen. Über Effizienzpioniere GmbH\nEffizienzpioniere ist ein Scale-up mit 60 Mitarbeitenden am Stuttgarter Feuersee. Wir begleiten energetische Sanierungen von der ersten Analyse bis zur Umsetzung, entscheiden schnell und arbeiten selbstverständlich mit KI. Unser Ziel: der größte Sanierungspartner für Eigentümergemeinschaften, Wohnungsunternehmen und Kommunen in Baden-Württemberg werden. Was erwartet dich?\nDu führst das Team: Du setzt Prioritäten, gibst regelmäßig Feedback und entwickelst jede:n Einzelne:n weiter.\nDu steuerst nach Zahlen und bringst Auslastung, Durchlaufzeit und Ergebnis auf das nächs",
+      "description": "Job Description Chief of Staff (f/m/d): the deputy and right hand of our leadership\nIP Pilot builds the AI platform that turns global patent and trademark data into a competitive edge for IP law firms and IP professionals in around 35 countries. We are an independent, bootstrapped B2B software company of 12 people in Munich. In October 2026 we launched AutoPilot , our AI agent for IP market intelligence, and we are now scaling it.\nWe are looking for a Chief of Staff: the deputy and right hand of our leadership, the person who makes a small, fast team run smoothly, and the owner of the initiatives that no single function owns. Our values are Take Ownership, Raise the Bar, and Swift and Sharp . What you will own\nThe operating rhythm of the company. You keep our goals, planning cycle and monthly reporting running, and you make sure decisions turn into actions with an owner and a date. You t",
       "requirements": [
-        "Project Management"
+        "Business Operations"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/effizienzpioniere-gmbh/teamleitung-operations-im-energie-scale-up-stuttgart-333788",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/effizienzpioniere-gmbh/teamleitung-operations-im-energie-scale-up-stuttgart-333788",
-      "scan_id": "arbeitnow-teamleitung-operations-im-energi",
+      "url": "https://www.arbeitnow.com/jobs/companies/ip-pilot/chief-of-staff-munich-225478",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/ip-pilot/chief-of-staff-munich-225478",
+      "scan_id": "arbeitnow-chief-of-staff-munich-225478",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-vice-president-marketing-all-gen",
+      "id": "arbeitnow-creative-strategist-berlin-34513",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Vice President Marketing (all genders)",
-      "organization": "NFON",
+      "title": "Creative Strategist (m/w/d)",
+      "organization": "bamtoo GmbH",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-22",
+      "employment_type": "On-site",
+      "tracks": [
+        "MTO & Trainee",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Du hast ständig neue Ideen, wie man Produkte besser bewerben könnte, und denkst immer zuerst an die Kund:innen? Dann komm zu bamtoo.\nUnsere Oral-Care-E-Commerce-Brand wächst stark über Performance Marketing, und wir suchen jemanden wie dich, der unsere Kunden versteht, starke Werbebotschaften entwickelt und daraus neue Anzeigenkonzepte macht. Dabei arbeitest du eng mit unserem Performance-Team zusammen und siehst direkt, welche deiner Ideen funktionieren. Über bamtoo\nWir sind bamtoo, 2022 in Berlin gegründet. Gestartet sind wir mit einer Schallzahnbürste, die moderne Schalltechnik mit Bürstenköpfen aus Bambus verbindet, für gründliche Reinigung und weniger Plastik im Bad. Inzwischen haben wir weitere Produkte rund um Oral Care im Sortiment und konnten bereits über 100.000 Kund:innen in DACH gewinnen.\nWir sind profitabel, komplett gebootstrapped und wachsen jedes Jahr um mehr als 300 %. U",
+      "requirements": [
+        "Online Marketing"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/bamtoo-gmbh/creative-strategist-berlin-345137",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/bamtoo-gmbh/creative-strategist-berlin-345137",
+      "scan_id": "arbeitnow-creative-strategist-berlin-34513",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-financial-services-specialist-be",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Financial Services Specialist (m/w/d)",
+      "organization": "1KOMMA5˚",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-22",
+      "employment_type": "Remote",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "1KOMMA5°\nBei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei?\nWir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, Wärmepumpe und E-Mobilität denken wir nicht einzeln, sondern steuern sie als intelligentes, integriertes Gesamtsystem in unserem virtuellen Kraftwerk. Direkt verbunden mit dem Strommarkt – in Echtzeit, vollautomatisiert. So wird Energie dann genutzt, wenn sie erneuerbar verfügbar und besonders günstig ist. Bis 2030 wollen wir 1,5 Millionen Haushalte auf erneuerbare Energien umstellen. Über 3.000 Menschen arbeiten jeden Tag daran, an mehr als 80 Standorten weltweit, von Finnland bis Australien.\nDu willst Verantwortung übernehmen und Lösungen bauen, die wirklich zählen? Bewirb dich jetzt und gestalte mit uns die Energiewelt von morgen.",
+      "requirements": [
+        "Remote",
+        "Credit Analysis"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/financial-services-specialist-berlin-392480",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma50/financial-services-specialist-berlin-392480",
+      "scan_id": "arbeitnow-financial-services-specialist-be",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-data-reliability-engineer-trustf",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Data Reliability Engineer (TrustFlow)",
+      "organization": "All Your BI",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-22",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Maybe you call yourself a Data Reliability Engineer, a DataOps Engineer, an ETL Developer, or the \"why is this number different from yesterday?\" detective, or maybe you just call yourself Luca.\nWhatever you call yourself: you'll join TrustFlow, AYBI's managed data service, and make sure our customers can trust their data. Our Delivery teams build client data platforms, once they're live, TrustFlow runs them. We keep data on time, complete and correct, from the source systems customers run on to the reports they depend on. TrustFlow is growing faster than the team behind it, and more services are on the way.\nWhat you get\nA salary between €92,000–€105,000 per year, including holiday allowance. We use location-based salary zones, so the range will be adjusted for other European countries. If you're applying from outside the Netherlands, we'll share the applicable range before your first int",
+      "requirements": [
+        "Information technology",
+        "bachelor's degree"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-reliability-engineer-trustflow-berlin-56027",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/data-reliability-engineer-trustflow-berlin-56027",
+      "scan_id": "arbeitnow-data-reliability-engineer-trustf",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-forward-deployed-ai-engin",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Forward Deployed AI Engineer",
+      "organization": "Sphere",
       "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2385,25 +2497,52 @@
       "posted_at": "2026-12-22",
       "employment_type": "On-site",
       "tracks": [
-        "Marketing (Non-Sales)"
+        "Data & Statistics"
       ],
-      "description": "Your new role\nAs Vice President Marketing (all genders), you take ownership of the entire marketing function at NFON, a European provider of intelligent, AI-powered business communications, and turn it into a measurable driver of growth. Together with your team, you strengthen the positioning of our cloud telephony, contact centre and AI solutions across European markets, unlock growth opportunities with customers and partners, and build the NFON brand. You bring Marketing and Sales closer together and actively shape the transformation towards an integrated revenue organisation. This role offers you the opportunity to take the next step in your career at VP level and shape the strategic direction of our marketing organisation.\nThe work you‘ll do\nDevelop the group-wide marketing strategy and translate business objectives into clear priorities, budgets and measurable growth targets.\nLead a",
+      "description": "Senior Forward Deployed AI Engineer, 100% (m/w/d)\nLocation: Munich / Zurich ABOUT THE COMPANY\nSphere is a young, dynamic and technology-driven company, committed to developing targeted AI-driven solutions that revolutionize physical product development. Our mission is to fundamentally change how engineering is done by leveraging the newest deep-tech models and unlocking the latent potential of internal company data. Backed by significant funding, and with teams across Germany and Switzerland, we are partnering with global and European industry leaders to become the category-defining AI Operating System for engineering companies. ABOUT THE ROLE\nWe are looking for a Senior Forward Deployed AI Engineer to join our growing team and bridge the gap between cutting-edge AI research and mission-critical industrial deployments. You will work directly alongside engineering leaders, R&D teams, and ",
       "requirements": [
-        "Marketing Manager"
+        "Data Scientist"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/nfon/vice-president-marketing-all-genders-munich-156590",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/nfon/vice-president-marketing-all-genders-munich-156590",
-      "scan_id": "arbeitnow-vice-president-marketing-all-gen",
+      "url": "https://www.arbeitnow.com/jobs/companies/sphere/senior-forward-deployed-ai-engineer-munich-49762",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/sphere/senior-forward-deployed-ai-engineer-munich-49762",
+      "scan_id": "arbeitnow-senior-forward-deployed-ai-engin",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-marketing-manager-campaig",
+      "id": "arbeitnow-strategic-account-executive-new-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Marketing Manager - Campaigns, Communications & AI (m/w/d)",
-      "organization": "Alteos GmbH",
-      "location": "Berlin",
+      "title": "Strategic Account Executive, New Logo",
+      "organization": "Jfrog",
+      "location": "",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-22",
+      "employment_type": "On-site",
+      "tracks": [
+        "Banking & Finance"
+      ],
+      "description": "<p class=\"p1\"><strong>Residency in Germany is required. This role is currently fully remote.</strong></p>\n<p>At JFrog, we’re reinventing DevOps, DevSecOps and governance for the age of AI, helping the world’s greatest companies innovate, and we want you along for the ride. Thousands of customers, including the majority of the Fortune 100, trust JFrog as their control plane and single source of truth for the software supply chain. Whether it’s built by developers, AI agents, or both, JFrog helps create a trusted infrastructure. It’s a concept we call “liquid software,” where trusted code, artifacts, packages, and models flow freely and securely. Our platform was built for this moment, and our customers are already asking what comes next?</p>\n<p>But behind every great product, is a connected team. A team of curious, bold thinkers who embrace change, take real ownership, and refuse to settl",
+      "requirements": [
+        "Sales"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/jfrog/strategic-account-executive-new-logo-422086",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/jfrog/strategic-account-executive-new-logo-422086",
+      "scan_id": "arbeitnow-strategic-account-executive-new-",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-solutions-architect-33346",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Solutions Architect",
+      "organization": "Elastic",
+      "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2415,148 +2554,13 @@
         "Data & Statistics",
         "Marketing (Non-Sales)"
       ],
-      "description": "Diese Aufgaben warten auf Dich\nDu verantwortest Kampagnen von Anfang bis Ende: Idee und Kernbotschaft, Kanalmix, Budget, Ziele und KPIs, Auswertung. Dafür entwickelst du Konzepte und Storylines und schreibst die wichtigsten Texte selbst – vom Branchenreport über das Pitch Deck bis zum Mailing.\nDu gestaltest unsere Kommunikation u. a. in Embedded Insurance operativ und bringst dich projektbezogen in weitere Verticals und Partnerschaften ein.\nDu unterstützt die Pressearbeit zu deinen Themen, etwa mit Textentwürfen für Pressemitteilungen und Inhalten für den Newsroom.\nDu planst und versendest Partner- und Lead-Mailings in HubSpot und wertest sie aus. Landingpages und Inhalte für deine Kampagnen und Verticals baust und pflegst du selbst in unserem CMS Webflow.\nDu arbeitest eng mit Außendienst und Key Account Management zusammen, übersetzt Feedback aus dem Feld in Kampagnen und sorgst dafür, ",
+      "description": "<div class=\"content-intro\"><p>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.</p></div><h3><strong>What Is The Role</strong></h3>\n<p>Are you looking to make a real impact and play a meaningful role in the growth of our company?</p>\n<p>As a Solutions Architect at Elastic you will serve as a technical authority and t",
       "requirements": [
-        "Marketing Manager"
+        "SA - EMEA - Central"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/alteos-gmbh/senior-marketing-manager-campaigns-communications-ai-berlin-322189",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/alteos-gmbh/senior-marketing-manager-campaigns-communications-ai-berlin-322189",
-      "scan_id": "arbeitnow-senior-marketing-manager-campaig",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-growth-marketing-manager-munster",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Growth Marketing Manager (m/w/d)",
-      "organization": "Papke Consulting GmbH",
-      "location": "Münster",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-22",
-      "employment_type": "On-site",
-      "tracks": [
-        "Marketing (Non-Sales)"
-      ],
-      "description": "Vollzeit · Büro Münster · ab sofort\nDu willst kein Agenturkonto verwalten, sondern eine Marketingfunktion besitzen? Du baust lieber selbst, als zu briefen – und KI, Automatisierung und Daten gehören für dich ganz selbstverständlich zum Arbeitsalltag?\nWir holen unser komplettes Performance Marketing ins Haus und lösen alle externen Agenturen ab. Dafür suchen wir eine Person, die diesen Bereich für unsere Marke Papke Consulting und das Konzept Geschäftsführer-Depot® von null aufbaut : Strategie, Kampagnen, Creatives, Tracking, Datenbasis und Automatisierung.\nDu bekommst ein eigenes Werbebudget, moderne Tools und den direkten Draht zur Geschäftsführung. Was du baust, siehst du unmittelbar in den Zahlen. Deine Aufgaben\nDu verantwortest unsere bezahlte Lead-Generierung end-to-end – und baust die Strukturen dahinter selbst.\nAufbau der Inhouse-Funktion: Übernahme der laufenden Kampagnen von uns",
-      "requirements": [
-        "Online Marketing"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/papke-consulting-gmbh/growth-marketing-manager-munster-33946",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/papke-consulting-gmbh/growth-marketing-manager-munster-33946",
-      "scan_id": "arbeitnow-growth-marketing-manager-munster",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-talent-acquisition-partne",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior Talent Acquisition Partner (m/w/d)",
-      "organization": "Superchat",
-      "location": "Berlin, Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-22",
-      "employment_type": "On-site",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "<p><strong>Bei Superchat gestalten wir neu, wie Unternehmen mit ihren Kund:innen kommunizieren. KI wird dabei immer mehr zum Motor dieser Kommunikation. Integrationen sind das, was diesem Motor echte Power gibt: die Daten, Tools und Systeme, die aus einem cleveren AI-Agenten einen machen, der Prozesse wirklich automatisiert und Probleme löst.</strong></p>\n<p>Gegründet im Jahr 2020, ist Superchat heute die Plattform für über <strong>10.000 Unternehmen weltweit</strong> - von bekannten Marken wie Allianz, Auto1, Enpal, Danone und GASAG bis hin zu kleinen Unternehmen, Zahnarztpraxen und Solo-Founder:innen, die professioneller auftreten möchten.</p>\n<p>Inzwischen laufen täglich <strong>Millionen von Nachrichten</strong> über Superchat.</p>\n<p>Gestartet sind wir als Unified Inbox – ein zentraler Ort für alle Kommunikationskanäle wie WhatsApp, E-Mail, SMS oder Instagram. Mit dem Aufstieg von C",
-      "requirements": [
-        "Human Resources"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/superchat/senior-talent-acquisition-partner-berlin-berlin-480865",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/superchat/senior-talent-acquisition-partner-berlin-berlin-480865",
-      "scan_id": "arbeitnow-senior-talent-acquisition-partne",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-account-executive-smb-dac",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "(Senior) Account Executive SMB | DACH Market (m/w/d)",
-      "organization": "Superchat",
-      "location": "Berlin, Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-22",
-      "employment_type": "On-site",
-      "tracks": [
-        "Banking & Finance"
-      ],
-      "description": "<p><strong>Bei Superchat gestalten wir neu, wie Unternehmen mit ihren Kund:innen kommunizieren. KI wird dabei immer mehr zum Motor dieser Kommunikation. Integrationen sind das, was diesem Motor echte Power gibt: die Daten, Tools und Systeme, die aus einem cleveren AI-Agenten einen machen, der Prozesse wirklich automatisiert und Probleme löst.</strong></p>\n<p>Gegründet im Jahr 2020, ist Superchat heute die Plattform für über <strong>10.000 Unternehmen weltweit</strong> - von bekannten Marken wie Allianz, Auto1, Enpal, Danone und GASAG bis hin zu kleinen Unternehmen, Zahnarztpraxen und Solo-Founder:innen, die professioneller auftreten möchten.</p>\n<p>Inzwischen laufen täglich <strong>Millionen von Nachrichten</strong> über Superchat.</p>\n<p>Gestartet sind wir als Unified Inbox – ein zentraler Ort für alle Kommunikationskanäle wie WhatsApp, E-Mail, SMS oder Instagram. Mit dem Aufstieg von C",
-      "requirements": [
-        "Sales"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/superchat/senior-account-executive-smb-dach-market-berlin-berlin-83595",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/superchat/senior-account-executive-smb-dach-market-berlin-berlin-83595",
-      "scan_id": "arbeitnow-senior-account-executive-smb-dac",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-databricks-consulting-eng",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior Databricks Consulting Engineer (m/f/*)",
-      "organization": "Ultratendency",
-      "location": "Magdeburg, Saxony-Anhalt",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-22",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "<h3><strong>About Ultra Tendency</strong></h3>\n<p>Ultra Tendency is a leading data and AI consultancy helping organizations accelerate digital transformation through modern data platforms, advanced analytics, and AI-driven solutions. As a trusted partner to enterprise customers across Europe, we specialize in delivering cloud-native data architectures and scalable solutions that unlock business value.</p>\n<p>We are expanding our Databricks practice and are looking for an experienced&nbsp;<strong>Senior Databricks Consulting Engineer</strong>&nbsp;to work closely with our clients and delivery teams across EMEA.</p>\n<hr>\n<h2><strong>The Role</strong></h2>\n<p>As a Senior Databricks Consulting Engineer, you will serve as a trusted technical advisor and strategic partner to enterprise customers. You will guide organizations through their data and AI transformation journeys, helping them desig",
-      "requirements": [
-        "Engineering"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-databricks-consulting-engineer-m-f-magdeburg-saxony-anhalt-145664",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-databricks-consulting-engineer-m-f-magdeburg-saxony-anhalt-145664",
-      "scan_id": "arbeitnow-senior-databricks-consulting-eng",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-databricks-resident-solutions-ar",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Databricks Resident Solutions Architect (m/f/*)",
-      "organization": "Ultratendency",
-      "location": "Magdeburg, Saxony-Anhalt",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-22",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "<h3><strong>About Ultra Tendency</strong></h3>\n<p>Ultra Tendency is a leading data and AI consultancy helping organizations accelerate digital transformation through modern data platforms, advanced analytics, and AI-driven solutions. As a trusted partner to enterprise customers across Europe, we specialize in delivering cloud-native data architectures and scalable solutions that unlock business value.</p>\n<p>We are expanding our Databricks practice and are looking for an experienced <strong>Databricks Resident Solutions Architect (RSA)</strong> to work closely with our clients and delivery teams across EMEA.</p>\n<hr>\n<h2><strong>The Role</strong></h2>\n<p>As a Databricks Resident Solutions Architect, you will serve as a trusted technical advisor and strategic partner to enterprise customers. You will guide organizations through their data and AI transformation journeys, helping them desig",
-      "requirements": [
-        "Engineering"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/databricks-resident-solutions-architect-m-f-magdeburg-saxony-anhalt-387648",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/ultratendency/databricks-resident-solutions-architect-m-f-magdeburg-saxony-anhalt-387648",
-      "scan_id": "arbeitnow-databricks-resident-solutions-ar",
+      "url": "https://www.arbeitnow.com/jobs/companies/elastic/senior-solutions-architect-333468",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/elastic/senior-solutions-architect-333468",
+      "scan_id": "arbeitnow-senior-solutions-architect-33346",
       "http_verified": true,
       "live": true
     }
