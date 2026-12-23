@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-23T11:16:47.401844+00:00",
+  "updated_at": "2026-12-23T18:45:59.505717+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
   "counts": {
     "bd_govt": 16,
-    "bd_private": 38,
+    "bd_private": 39,
     "international": 28,
-    "total": 82
+    "total": 83
   },
   "jobs": [
     {
-      "id": "teletalk-15870",
+      "id": "teletalk-15869",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
-      "title": "Draftsman (Non-Diploma Holder) (ড্রাফটসম্যান (নন-ডিপ্লোমাধারী))",
+      "title": "Stenotypist cum-Computer Operator (সাঁটমুদ্রাক্ষরিক কাম-কম্পিউটার অপারেটর)",
       "organization": "Office of the Chief Conservator of Forests(CCFFD)",
       "location": "Bangladesh (Official Govt Posting)",
       "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
@@ -23,30 +23,30 @@
       "deadline_iso": "2027-01-14",
       "days_left": 22,
       "posted_at": "2026-12-24",
-      "vacancies": "07",
+      "vacancies": "16",
       "employment_type": "Government / Statutory Circular",
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15870).\nOrganization: Office of the Chief Conservator of Forests(CCFFD) | Vacancies: 07 | Age: 18-32.\nMemo / Circular No: 22.01.0000.000.007.05.0394.26.2489. Apply via: https://ccffd.teletalk.com.bd/.\nN/A",
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15869).\nOrganization: Office of the Chief Conservator of Forests(CCFFD) | Vacancies: 16 | Age: 18-32.\nMemo / Circular No: 22.01.0000.000.007.05.0394.26.2489. Apply via: https://ccffd.teletalk.com.bd/.\nN/A",
       "requirements": [
         "Age 18-32 yrs",
-        "Vacancies: 07",
+        "Vacancies: 16",
         "See Official Circular PDF"
       ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1195?jobId=15870",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798017799763.pdf",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1195?jobId=15869",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798017729192.pdf",
       "apply_url": "https://ccffd.teletalk.com.bd/",
-      "scan_id": "teletalk-15870",
+      "scan_id": "teletalk-15869",
       "http_verified": true,
       "live": true,
-      "scan_img": "assets/data/scans/teletalk-15870.jpg"
+      "scan_img": "assets/data/scans/teletalk-15869.jpg"
     },
     {
-      "id": "teletalk-15873",
+      "id": "teletalk-15872",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Support Staff (অফিস সহায়ক)",
+      "title": "Office Assistant cum Computer Typist (অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক)",
       "organization": "Office of the Chief Conservator of Forests(CCFFD)",
       "location": "Bangladesh (Official Govt Posting)",
       "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
@@ -55,56 +55,24 @@
       "deadline_iso": "2027-01-14",
       "days_left": 22,
       "posted_at": "2026-12-24",
-      "vacancies": "220",
+      "vacancies": "94",
       "employment_type": "Government / Statutory Circular",
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15873).\nOrganization: Office of the Chief Conservator of Forests(CCFFD) | Vacancies: 220 | Age: 18-32.\nMemo / Circular No: 22.01.0000.000.007.05.0394.26.2489. Apply via: https://ccffd.teletalk.com.bd/.\nN/A",
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15872).\nOrganization: Office of the Chief Conservator of Forests(CCFFD) | Vacancies: 94 | Age: 18-32.\nMemo / Circular No: 22.01.0000.000.007.05.0394.26.2489. Apply via: https://ccffd.teletalk.com.bd/.\nN/A",
       "requirements": [
         "Age 18-32 yrs",
-        "Vacancies: 220",
+        "Vacancies: 94",
         "See Official Circular PDF"
       ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1195?jobId=15873",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798018238368.pdf",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1195?jobId=15872",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798018171379.pdf",
       "apply_url": "https://ccffd.teletalk.com.bd/",
-      "scan_id": "teletalk-15873",
+      "scan_id": "teletalk-15872",
       "http_verified": true,
       "live": true,
-      "scan_img": "assets/data/scans/teletalk-15873.jpg"
-    },
-    {
-      "id": "teletalk-15867",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Duplicating Machine Operator cum-Clerk (ডুপ্লিকেটিং মেশিন অপারেটর কাম-দপ্তরী)",
-      "organization": "Zila Parishad, Naogaon(ZPNGN)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-02-11",
-      "deadline_iso": "2027-02-11",
-      "days_left": 50,
-      "posted_at": "2027-01-04",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15867).\nOrganization: Zila Parishad, Naogaon(ZPNGN) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 46.00.6400.001.01.57.03.2025-494. Apply via: https://zpngn.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1065?jobId=15867",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798004101994.pdf",
-      "apply_url": "https://zpngn.teletalk.com.bd/",
-      "scan_id": "teletalk-15867",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15867.jpg"
+      "scan_img": "assets/data/scans/teletalk-15872.jpg"
     },
     {
       "id": "teletalk-15868",
@@ -137,6 +105,38 @@
       "http_verified": true,
       "live": true,
       "scan_img": "assets/data/scans/teletalk-15868.jpg"
+    },
+    {
+      "id": "teletalk-15867",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Duplicating Machine Operator cum-Clerk (ডুপ্লিকেটিং মেশিন অপারেটর কাম-দপ্তরী)",
+      "organization": "Zila Parishad, Naogaon(ZPNGN)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-02-11",
+      "deadline_iso": "2027-02-11",
+      "days_left": 50,
+      "posted_at": "2027-01-04",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15867).\nOrganization: Zila Parishad, Naogaon(ZPNGN) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 46.00.6400.001.01.57.03.2025-494. Apply via: https://zpngn.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1065?jobId=15867",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798004101994.pdf",
+      "apply_url": "https://zpngn.teletalk.com.bd/",
+      "scan_id": "teletalk-15867",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15867.jpg"
     },
     {
       "id": "teletalk-15866",
@@ -544,6 +544,35 @@
       "scan_img": "assets/data/scans/bdjobs-1568085.jpg"
     },
     {
+      "id": "bdjobs-1570454",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Trainee Data Analyst",
+      "organization": "A Reputed Group of Companies",
+      "location": "Mirpur",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2027-01-22",
+      "deadline_iso": "2027-01-22",
+      "days_left": 30,
+      "posted_at": "2026-12-23",
+      "vacancies": "1",
+      "employment_type": "FullTime",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "We are looking for a motivated, analytical, and tech-savvy Trainee Data Analyst to join our Human Resources – Organizational Development (OD) team.\nThe selected candidate will assist in collecting, processing, analyzing, and visualizing HR, workforce, administrative, and compliance-related data to support data-driven decision-making across the organization.\nThis is an excellent opportunity for fresh graduates to develop practical expertise in Business Intelligence, HR Analytics, dashboard development, and data management while working with experienced professionals and senior management. Key Responsibilities\nAssist in developing and maintaining interactive dashboards and automated reports using Power BI, Tableau, or advanced Excel.\nCollect, organize, clean, and analyze HR and workforce data, including headcount, employee turnover, absenteeism, recruitment, training, and performance metri",
+      "requirements": [
+        "BSc in Computer Science & Engineering (CSE), Data Science, Statis"
+      ],
+      "url": "https://bdjobs.com/h/details/1570454?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1570454?ln=1",
+      "scan_id": "bdjobs-1570454",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/bdjobs-1570454.jpg"
+    },
+    {
       "id": "bdjobs-1560937",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -754,35 +783,6 @@
       "http_verified": true,
       "live": true,
       "scan_img": "assets/data/scans/bdjobs-1564332.jpg"
-    },
-    {
-      "id": "bdjobs-1560969",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Analyst, Business Intelligence",
-      "organization": "Gildan-G.A.B. Limited",
-      "location": "GULSHAN 2",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-26",
-      "deadline_iso": "2026-12-26",
-      "days_left": 3,
-      "posted_at": "2026-11-26",
-      "vacancies": "1",
-      "employment_type": "FullTime",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "As a Business intelligence analyst, you will be responsible of enterprise wide data and analytics solutions. You will be participating in design, development, documenting and testing of the BI solutions. You will be working closely with the internal business lines, IT functional business analysts and the BI development team. You will be responsible to supervise and ensure the quality of BI solutions. In this role, you will enforce the governance of the BI solutions portfolio.\nAnalyze and provide data management and data analysis solutions through visualization tools such as Tableau.\nSupport the core business processes, such as but not limited to: Sales, Marketing, Manufacturing and Finance.\nConvert business logic into code (SQL)\nCreate technical specification for data flow and transformation\nDocument solution design (architecture, schedule, monitoring, support, etc.)\nConduct reviews, wal",
-      "requirements": [
-        "Bachelor of Science (BSc)"
-      ],
-      "url": "https://bdjobs.com/h/details/1560969?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1560969?ln=1",
-      "scan_id": "bdjobs-1560969",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/bdjobs-1560969.jpg"
     },
     {
       "id": "bdjobs-1569574",
@@ -1261,6 +1261,37 @@
       "url": "https://bdjobs.com/h/details/1564750?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1564750?ln=1",
       "scan_id": "bdjobs-1564750",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "brac-3249",
+      "category": "BD Private",
+      "source": "BRAC Careers Live API",
+      "title": "Center Manager, BRAC Health Programme (BHP)",
+      "organization": "BRAC Bangladesh",
+      "location": "Field Office, Anywhere in Bangladesh",
+      "salary": "Negotiable",
+      "salary_bdt_est": 40000,
+      "deadline": "2026-12-30",
+      "deadline_iso": "2026-12-30",
+      "days_left": 7,
+      "posted_at": "2026-12-23",
+      "employment_type": "PROJECT",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "To ensure the effective management and smooth operation of the BRAC Urban PHC Centre by overseeing the delivery of quality, integrated medical and healthcare services, supervising staff, managing clinical and administrative resources, and ensuring compliance with healthcare standards and project objectives to improve the health and wellbeing of the target population.",
+      "requirements": [
+        "-       Leadership and people management",
+        "-       Decision making and problem solving skill",
+        "-       Communication and documentation",
+        "-       Motivational Skill",
+        "-       Team management"
+      ],
+      "url": "https://careers.brac.net/jobs/center-manager-brac-health-programme-bhp-3249",
+      "apply_url": "https://careers.brac.net/jobs/center-manager-brac-health-programme-bhp-3249",
+      "scan_id": "brac-3249",
       "http_verified": true,
       "live": true
     },
@@ -2315,12 +2346,69 @@
       "live": true
     },
     {
-      "id": "arbeitnow-senior-associate-european-compet",
+      "id": "arbeitnow-forward-deployed-robotics-engine",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Associate (European Competition practice) - m/f/d",
-      "organization": "charlesriverassociates",
-      "location": "Dusseldorf; Munich",
+      "title": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
+      "organization": "Batch Robotics GmbH",
+      "location": "Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-23",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Teaching & Academia"
+      ],
+      "description": "Batch Robotics is revolutionizing how robots operate in factories — not through rigid programming or teaching by human demonstration, but with smart perception and AI intelligence. We are a team of 8 motivated people with 50 years of experience in industry and robotics. Our mission is to make robots smarter and more flexible, enabling batch-size-1 automation for surface treatment economically. Our technology helps factories in Europe to remain competitive with intelligent robotics.\nWe are now looking for a Forward Deployed Robotics Engineer / Application Engineer (m/f/d) with technical excellence and entrepreneurial drive to take full ownership of our physical systems and lower-level control interfaces — and to bring them to life at our customers' factories — mostly in Germany, Austria and Switzerland (DACH) for now, later across Central Europe. Around 60% of your working time you will b",
+      "requirements": [
+        "Automation Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
+      "scan_id": "arbeitnow-forward-deployed-robotics-engine",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-data-annotation-contributor-eea-",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Data Annotation Contributor - EEA Based",
+      "organization": "Lightly AG",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-23",
+      "employment_type": "Remote",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection.\nWe are looking for experienced data annotation contributors for an upcoming project involving confidential image datasets and strict security requirements.\nWe are particularly interested in contributors who would be available for an initial pilot and potentially longer-term collaboration.\nThis is a fully remote part-time contractor role with flexible hours. Preferred profile\nPrevious experience in image annotation and computer vision projects.\nFamiliarity with professional annotation platforms.\nStrong attention to detail and ability to follow detailed guidelines consistently.\nComfortable working independently and incorporating QA feedback.",
+      "requirements": [
+        "Remote",
+        "Data Processing",
+        "Data Engineer"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
+      "scan_id": "arbeitnow-data-annotation-contributor-eea-",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-junior-software-engineer-berlin-",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "(Junior) Software Engineer (m/w/d)",
+      "organization": "PflegeHelfer24 GmbH",
+      "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2331,22 +2419,50 @@
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "<p><strong>About Charles River Associates</strong></p>\n<p><a href=\"https://www.crai.com\">Charles River Associates</a> is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the world. CRA advises clients on economic and financial matters pertaining to litigation and regulatory proceedings, and guides corporations through critical business strategy and performance-related issues. Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analyses that provide clients with clear, implementable solutions to complex business concerns.</p>\n<p><strong>Position Overview</strong></p>\n<p></p>\n<p>CRA's <a href=\"https://www.crai.com/services/antitrust-and-competition/ecp/\">European Competition practice</a> specialises in providing economic advice on",
+      "description": "Competitive Salary + Equity · Berlin-Charlottenburg · 100 % vor Ort, kein Remote\nWir sind aktuell sechs Entwickler. Bei uns gibt es keine Tickets und keine Meetings . Den gesamten Code schreiben AI-Agenten.\nWas ist dein Job?\nDu findest selbst heraus, was wir bauen sollten. Dafür sprichst mit Kunden, lässt dir zeigen, wie sie arbeiten, und fragst so lange nach, bis du das Problem verstanden hast. Du entscheidest, wie du es löst, und bringst die Lösung selbst live. Du bist auch für den Code verantwortlich, den die AI schreibt. Wenn etwas nicht stimmt, steigst du so tief ein, bis du genau weißt, warum. Du entwickelst unser internes Agent Management System weiter. Was wir bauen\nMit PflegeHelfer24 helfen wir Familien, die Pflege zu Hause zu organisieren. Mit Aldor (aldor.ai) bauen wir das Betriebssystem für soziale Dienste. Wir fangen in Deutschland an.\nDu skalierst beide Produkte und entwick",
       "requirements": [
-        "Antitrust & Competition Economics"
+        "Software Development"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/senior-associate-european-competition-practice-dusseldorf-munich-419227",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/senior-associate-european-competition-practice-dusseldorf-munich-419227",
-      "scan_id": "arbeitnow-senior-associate-european-compet",
+      "url": "https://www.arbeitnow.com/jobs/companies/pflegehelfer24-gmbh/junior-software-engineer-berlin-465641",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/pflegehelfer24-gmbh/junior-software-engineer-berlin-465641",
+      "scan_id": "arbeitnow-junior-software-engineer-berlin-",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-credit-risk-analyst-31291",
+      "id": "arbeitnow-kaufmannischer-leiterin-general-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Credit Risk Analyst",
-      "organization": "mewssystems",
+      "title": "Kaufmännische:r Leiter:in / General Manager (m/w/d) Deutschland",
+      "organization": "Lovebetter Gesellschaft für männliche Sexualität mbH",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-23",
+      "employment_type": "On-site",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Jobbeschreibung\nAls Kaufmännische:r Leiter:in / General Manager Deutschland verantwortest du das Wachstum unseres High-Ticket-Geschäfts: Du treibst den Vertrieb unserer Programme voran und baust gemeinsam mit unserem CMO die Marketingkanäle auf, die uns qualifizierte Leads bringen. Tausende Männer haben bei Lovebetter Hilfe bei Erektionsproblemen oder vorzeitigem Samenerguss gesucht und mit unserem Online-Programm und unseren Coachings an sich gearbeitet. Über dieses Thema sprichst du respektvoll und ohne Scheu. Unsere Programme verkaufen wir über Content auf YouTube, Instagram und TikTok, über Funnels und ein Sales-Team aus Settern und Closern. Du reportest direkt an Sebastian (COO), arbeitest eng mit Gavin (CEO & Founder) und Philipp (CMO) zusammen und führst vier Heads (Sales, Marketing, Fulfillment & Customer Retention sowie Business Development) mit einem Team von rund 20 Mitarbeite",
+      "requirements": [
+        "Directors",
+        "Chief Executives"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/kaufmannischer-leiterin-general-manager-deutschland-berlin-461797",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/kaufmannischer-leiterin-general-manager-deutschland-berlin-461797",
+      "scan_id": "arbeitnow-kaufmannischer-leiterin-general-",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-consultant-sepa-payments-",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "(Senior) Consultant* - SEPA-Payments",
+      "organization": "capco",
       "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2357,53 +2473,52 @@
       "employment_type": "On-site",
       "tracks": [
         "Banking & Finance",
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
+        "Data & Statistics"
       ],
-      "description": "<div class=\"content-intro\"><h4><strong>Help make the world more hospitable </strong></h4>\n<p>The hospitality industry is uniquely human, and it deserves technology that’s just as inspiring as the people behind it. At Mews, we’re transforming the industry with a platform that helps hotels run smarter, move faster and create better guest experiences.</p>\n<p>You’ll work with smart, curious people who care deeply about what they do. You’ll have autonomy and the trust to make good decisions and move quickly. And you’ll enjoy a real sense of purpose as you see the impact of what we’re building.</p>\n<p>If you’re motivated by ownership, curiosity and meaningful impact, and are driven to deliver consistent high performance, you’ll feel at home here.</p>\n<h4><strong>About the role</strong></h4>\n<p>Let's get into the specifics. It’s impossible to capture every nuance of a role – especially at a rap",
+      "description": "<p></p>\n<p data-pm-slice=\"1 1 []\">Standort: Frankfurt, Düsseldorf, Berlin, München (Hybrid) | <strong><em>Practice Area</em></strong>: Banking &amp; Payments | Anstellungsart: Unbefristet</p>\n<p><strong>Gestalte mit uns die Zukunft des Zahlungsverkehrs – von SEPA-Prozessen und ISO-20022-Nachrichten bis hin zu modernen, AI-gestützten Arbeitsweisen.</strong></p>\n<p><strong>Die Rolle</strong></p>\n<p>Als (Senior) Consultant* – SEPA Payments begleitest Du anspruchsvolle Beratungsprojekte im Zahlungsverkehr und unterstützt unsere Kunden entlang des gesamten Projektzyklus – von der Business Analyse und Fachkonzeption über das Testing bis hin zur Implementierung. Dabei bringst Du Deine Payments-Expertise ein und <strong>nutzt geeignete, freigegebene AI-Tools und AI-gestützte Workflows, um Analysen, Qualität und Produktivität zu verbessern – stets mit menschlicher Beurteilung und unter Berücksich",
       "requirements": [
-        "GTM Fintech"
+        "Business Consulting"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/mewssystems/senior-credit-risk-analyst-312910",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/mewssystems/senior-credit-risk-analyst-312910",
-      "scan_id": "arbeitnow-senior-credit-risk-analyst-31291",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-sepa-payments-147017",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-sepa-payments-147017",
+      "scan_id": "arbeitnow-senior-consultant-sepa-payments-",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-remote-associate-counsel-295071",
+      "id": "arbeitnow-senior-consultant-manager-insura",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Associate Counsel",
-      "organization": "Fieldguide",
-      "location": "Remote",
+      "title": "Senior Consultant*/ Manager* - Insurance (m/w/d)",
+      "organization": "capco",
+      "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
       "posted_at": "2026-12-23",
-      "employment_type": "Remote",
+      "employment_type": "On-site",
       "tracks": [
-        "Data & Statistics"
+        "General Graduate Fit"
       ],
-      "description": "About Us\nFieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial audit. Put simply, we build software and AI agents for the people who enable trust between businesses.\nWe’re based in San Francisco, CA, but built as a remote-first company that enables you to do your best work from anywhere. We’re backed by top investors including Growth Equity at Goldman Sachs Alternatives, Bessemer Venture Partners, 8VC, Floodgate, Y Combinator, DNX Ventures, Global Founders Capital, Justin Kan, Elad Gil, and more.\nWe value diversity — in backgrounds and in experiences. We need people from all backgrounds and walks of life to help build the future of audit and advisory. Fieldguide’s team is inclusive, driven, humble and supportive. We ",
+      "description": "<p><strong>Location: Frankfurt (Hybrid) | Practice Area: Insurance | Type: Permanent</strong></p>\n<p><strong>Gestalte mit uns die Zukunft der Versicherungsbranche – von neuen Geschäftsmodellen und digitalen Prozessen bis hin zu modernen, AI-gestützten Arbeitsweisen.</strong></p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>Deine Rolle</strong></p>\n<p>Als <strong>Senior Consultant*/ Manager* - Insurance (m/w/d)</strong> gestaltest Du gemeinsam mit uns die digitale Transformation führender Versicherungsunternehmen. Du unterstützt unsere Kunden dabei, ihre Prozesse und IT-Systeme weiterzuentwickeln und zukunftsfähig aufzustellen.</p>\n<p>Dabei gestaltest Du interessante Transformationsprojekte von der Strategie und Konzeption bis hin zur Umsetzung und verbindest fachliches Versicherungswissen mit technologischen Entwicklungen und neuen Markttrends. Hierfür bringst Du Dein fachliches Wissen, Dei",
       "requirements": [
-        "General & Administrative"
+        "Business Consulting"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-associate-counsel-295071",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-associate-counsel-295071",
-      "scan_id": "arbeitnow-remote-associate-counsel-295071",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-manager-insurance-477175",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-manager-insurance-477175",
+      "scan_id": "arbeitnow-senior-consultant-manager-insura",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-it-partnership-manager-german-ma",
+      "id": "arbeitnow-senior-data-scientist-munich-459",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "IT Partnership Manager | German Market (Berlin)",
-      "organization": "Lexroom",
-      "location": "Berlin",
+      "title": "Senior Data Scientist",
+      "organization": "Omegga",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2414,23 +2529,23 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "Lexroom is building the AI platform where legal work gets done. In just over two years, we've grown from zero to €25M ARR, and today more than 20,000 legal professionals across Italy, Spain, Germany, France, and Bulgaria rely on Lexroom .\nWe're backed by $73M from Left Lane Capital, Base10 Partners, and Eurazeo, and we're a team of around 300 builders who move fast, say things straight, and own each outcome.\nOur next goal? Become Europe's most-used legal product.\nWhy Lexroom ?\nShape the Standard: Be part of the team setting the benchmark for legal AI in Europe.\nWork with the Best: Collaborate with exceptional colleagues in a culture that values competence, curiosity, and ambition.\nDeliver Meaningful Results: Your work will directly influence how legal professionals operate—faster, clearer, and more efficiently.\nAt Lexroom , we leave buzzwords behind. Here, you’ll build something that las",
+      "description": "What We’re Building Towards\nAt Omegga, we're on a mission to reinvent how AI and spectroscopy can drive positive change for animals, people and the planet. We started with a clear objective: eliminate chick culling on a global scale through early, non-invasive detection. This outdated practice still impacts billions of lives, and we're here to change that. We're not building for the niche, we're building for the global standard.\nToday, our systems are already in use, and the focus is on scaling performance, robustness, and deployment across an international customer base. For us, scaling means more than growth. It means changing an industry for the better.\nWe are looking for people who take ownership, think in systems, and want to help turn a working product into the industry benchmark. If that sounds like you, we'd love to hear from you.\nWhat We Are Looking For\nWe are looking for a Seni",
       "requirements": [
-        "Partnership"
+        "Engineering"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lexroom/it-partnership-manager-german-market-berlin-51267",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lexroom/it-partnership-manager-german-market-berlin-51267",
-      "scan_id": "arbeitnow-it-partnership-manager-german-ma",
+      "url": "https://www.arbeitnow.com/jobs/companies/omegga/senior-data-scientist-munich-459451",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/omegga/senior-data-scientist-munich-459451",
+      "scan_id": "arbeitnow-senior-data-scientist-munich-459",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-bdr-it-partnerships-german-marke",
+      "id": "arbeitnow-senior-projektmanagerin-onboardi",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "BDR | IT Partnerships | German Market (Berlin)",
-      "organization": "Lexroom",
-      "location": "Berlin",
+      "title": "(Senior) Projektmanager:in Onboarding & Integration (m/w/d)",
+      "organization": "Ralph",
+      "location": "Berlin HQ",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2441,97 +2556,13 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "Lexroom is building the AI platform where legal work gets done. In just over two years, we've grown from zero to €25M ARR, and today more than 20,000 legal professionals across Italy, Spain, Germany, France, and Bulgaria rely on Lexroom .\nWe're backed by $73M from Left Lane Capital, Base10 Partners, and Eurazeo, and we're a team of around 300 builders who move fast, say things straight, and own each outcome.\nOur next goal? Become Europe's most-used legal product.\nWhy Lexroom ?\nShape the Standard: Be part of the team setting the benchmark for legal AI in Europe.\nWork with the Best: Collaborate with exceptional colleagues in a culture that values competence, curiosity, and ambition.\nDeliver Meaningful Results: Your work will directly influence how legal professionals operate—faster, clearer, and more efficiently.\nAt Lexroom , we leave buzzwords behind. Here, you’ll build something that las",
+      "description": "Ralph baut das Operating System für Wohnimmobilien. Der Markt ist riesig, und er läuft noch größtenteils auf Aktenordnern, Outlook und USB-Sticks. Wir sind der erste AI Property Manager, der auf einem eigenen Operating System läuft, und betreiben Gebäude damit End-to-End. Ralph OS automatisiert Zahlungen, Buchhaltung, Compliance und Kommunikation. AI-Agenten bereiten die Arbeit vor, und unser Team gibt sie frei. Die Hausverwaltung ist unser Einstieg. Das Ziel ist die neue Infrastruktur für die ganze Kategorie, mit Fintech, Versicherung und Finanzierung auf derselben Plattform. Heute verwalten wir über 10.000 Wohneinheiten und wachsen schnell, organisch und durch Zukäufe. Verantwortung bekommst du bei uns früh, und was du baust, nutzen wir direkt im Alltag. Deine Rolle\nMit unserem Wachstum kommen laufend neue Objekte zu Ralph. Du begleitest sie als Projektmanager:in von der Übergabe bis z",
       "requirements": [
-        "Partnership"
+        "Operations"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lexroom/bdr-it-partnerships-german-market-berlin-372626",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lexroom/bdr-it-partnerships-german-market-berlin-372626",
-      "scan_id": "arbeitnow-bdr-it-partnerships-german-marke",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-bdr-legal-partnerships-german-ma",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "BDR | Legal Partnerships | German Market (Berlin)",
-      "organization": "Lexroom",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-23",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Lexroom is building the AI platform where legal work gets done. In just over two years, we've grown from zero to €25M ARR, and today more than 20,000 legal professionals across Italy, Spain, Germany, France, and Bulgaria rely on Lexroom .\nWe're backed by $73M from Left Lane Capital, Base10 Partners, and Eurazeo, and we're a team of around 300 builders who move fast, say things straight, and own each outcome.\nOur next goal? Become Europe's most-used legal product.\nWhy Lexroom ?\nShape the Standard: Be part of the team setting the benchmark for legal AI in Europe.\nWork with the Best: Collaborate with exceptional colleagues in a culture that values competence, curiosity, and ambition.\nDeliver Meaningful Results: Your work will directly influence how legal professionals operate—faster, clearer, and more efficiently.\nAt Lexroom , we leave buzzwords behind. Here, you’ll build something that las",
-      "requirements": [
-        "Partnership"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lexroom/bdr-legal-partnerships-german-market-berlin-247563",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lexroom/bdr-legal-partnerships-german-market-berlin-247563",
-      "scan_id": "arbeitnow-bdr-legal-partnerships-german-ma",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-remote-marketing-manager-germany",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Marketing Manager, Germany",
-      "organization": "Sierra",
-      "location": "Remote",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-23",
-      "employment_type": "Remote",
-      "tracks": [
-        "Banking & Finance",
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "About us\nSierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow their businesses. We are primarily an in-person company based in San Francisco, with growing offices across North America, Europe, and Asia.\nWe are guided by a set of values that are at the core of our actions and define our culture: Trust, Customer Obsession, Craftsmanship, Intensity, and a commitment to balancing Family along the way. These values are the foundation of our work, and we are committed to upholding them in everything we do.\nSierra was co-founded by Bret Taylor and Clay Bavor who first met while working together at Google over 20 years ago. Bret currently serves as Chairman of the Board of Open AI. Previously, he was co-CEO of Salesforce",
-      "requirements": [
-        "Marketing & Communications"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/sierra/remote-marketing-manager-germany-290917",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/sierra/remote-marketing-manager-germany-290917",
-      "scan_id": "arbeitnow-remote-marketing-manager-germany",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-founders-associate-product-berli",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Founders Associate (Product)",
-      "organization": "Peec AI",
-      "location": "Berlin",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-23",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "About Peec AI\nAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google's AI answers what they used to search for, and AI assistants increasingly shape the journey from discovery to purchase. Winning customers now means winning over the AI systems that influence their decisions.\nPeec AI is an AI search platform that helps marketing teams understand and improve how their brands are discovered, represented, and recommended. We show them where they stand, what's shaping it, and where to act. Since launching in January 2025, Peec AI has gone from $5M to $25M ARR in 12 months and has 4,000+ paying customers. We're a Series A company backed by 20VC and Singular, with 100+ people across our Berlin HQ and our New York office.\nAbout The Role\nYou'll report to our Head of Product and work directly with them on strategy, building the Product team, ",
-      "requirements": [
-        "Product"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/founders-associate-product-berlin-220987",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/peec-ai/founders-associate-product-berlin-220987",
-      "scan_id": "arbeitnow-founders-associate-product-berli",
+      "url": "https://www.arbeitnow.com/jobs/companies/ralph/senior-projektmanagerin-onboarding-integration-berlin-181363",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/ralph/senior-projektmanagerin-onboarding-integration-berlin-181363",
+      "scan_id": "arbeitnow-senior-projektmanagerin-onboardi",
       "http_verified": true,
       "live": true
     }

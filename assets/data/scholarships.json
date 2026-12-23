@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-23T11:16:47.401844+00:00",
+  "updated_at": "2026-12-23T18:45:59.505717+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "items": [
+    {
+      "id": "oc-28067",
+      "program": "TIGP Taiwan International Internship Program 2027 (Fully Funded)",
+      "country": "International",
+      "degree": "Fellowship / Summer Research",
+      "moi_accepted": "IELTS / MOI (Check Dept)",
+      "moi_note": "Extracted from live call text — verify BRUR Registrar MOI certificate acceptance.",
+      "deadline": "15th January 2027",
+      "deadline_iso": "2027-01-15",
+      "days_left": 23,
+      "published_date": "2026-12-23",
+      "timing_advice": "Are you ready to pursue a Summer Internship 2027 in Taiwan? Applications are now open for the TIGP Taiwan International Internship Program 2027. This is a fully funded internship offering hands-on training and scientific research experience",
+      "funding": "See Live Call (Official Portal Terms)",
+      "required_docs": [
+        "IELTS / Language Proof",
+        "Academic Transcript & Provisional Cert",
+        "Recommendation Letters (2)",
+        "SOP / Study Plan",
+        "Academic CV"
+      ],
+      "url": "https://tigp.sinica.edu.tw/pages/3127",
+      "source_article_url": "https://opportunitiescorners.com/tigp-taiwan-international-internship-program-2027/",
+      "scan_id": "oc-28067",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/oc-28067.jpg"
+    },
     {
       "id": "oc-28058",
       "program": "International Volunteer Fellowship Azerbaijan 2027 | Fully Funded",
@@ -196,8 +223,7 @@
       "source_article_url": "https://opportunitiescorners.com/university-of-rochester-summer-program-2027/",
       "scan_id": "oc-28031",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/oc-28031.jpg"
+      "live": true
     },
     {
       "id": "oc-28025",
@@ -353,7 +379,7 @@
       "deadline": "2027-01-15",
       "deadline_iso": "2027-01-15",
       "days_left": 23,
-      "timing_advice": "Live HTTP 200 portal check completed @ 2026-12-23.",
+      "timing_advice": "Live HTTP 404 portal check completed @ 2026-12-23.",
       "funding": "Full Tuition + Monthly Living Stipend (Official Portal Terms)",
       "required_docs": [
         "BRUR Transcript & Provisional Cert",
@@ -364,7 +390,7 @@
       "url": "https://stipendiumhungaricum.hu/apply/",
       "source_article_url": "https://shed.gov.bd/",
       "scan_id": "sch-hungary",
-      "http_verified": true,
+      "http_verified": false,
       "live": true
     },
     {
