@@ -1,15 +1,207 @@
 {
-  "updated_at": "2026-12-23T00:12:39.908606+00:00",
+  "updated_at": "2026-12-23T11:16:47.401844+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
-  "visual_scans": 31,
+  "visual_scans": 32,
   "counts": {
     "bd_govt": 16,
-    "bd_private": 37,
+    "bd_private": 38,
     "international": 28,
-    "total": 81
+    "total": 82
   },
   "jobs": [
+    {
+      "id": "teletalk-15870",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Draftsman (Non-Diploma Holder) (ড্রাফটসম্যান (নন-ডিপ্লোমাধারী))",
+      "organization": "Office of the Chief Conservator of Forests(CCFFD)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-14",
+      "deadline_iso": "2027-01-14",
+      "days_left": 22,
+      "posted_at": "2026-12-24",
+      "vacancies": "07",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15870).\nOrganization: Office of the Chief Conservator of Forests(CCFFD) | Vacancies: 07 | Age: 18-32.\nMemo / Circular No: 22.01.0000.000.007.05.0394.26.2489. Apply via: https://ccffd.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 07",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1195?jobId=15870",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798017799763.pdf",
+      "apply_url": "https://ccffd.teletalk.com.bd/",
+      "scan_id": "teletalk-15870",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15870.jpg"
+    },
+    {
+      "id": "teletalk-15873",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Office Support Staff (অফিস সহায়ক)",
+      "organization": "Office of the Chief Conservator of Forests(CCFFD)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-14",
+      "deadline_iso": "2027-01-14",
+      "days_left": 22,
+      "posted_at": "2026-12-24",
+      "vacancies": "220",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15873).\nOrganization: Office of the Chief Conservator of Forests(CCFFD) | Vacancies: 220 | Age: 18-32.\nMemo / Circular No: 22.01.0000.000.007.05.0394.26.2489. Apply via: https://ccffd.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 220",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1195?jobId=15873",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798018238368.pdf",
+      "apply_url": "https://ccffd.teletalk.com.bd/",
+      "scan_id": "teletalk-15873",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15873.jpg"
+    },
+    {
+      "id": "teletalk-15867",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Duplicating Machine Operator cum-Clerk (ডুপ্লিকেটিং মেশিন অপারেটর কাম-দপ্তরী)",
+      "organization": "Zila Parishad, Naogaon(ZPNGN)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-02-11",
+      "deadline_iso": "2027-02-11",
+      "days_left": 50,
+      "posted_at": "2027-01-04",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15867).\nOrganization: Zila Parishad, Naogaon(ZPNGN) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 46.00.6400.001.01.57.03.2025-494. Apply via: https://zpngn.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1065?jobId=15867",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798004101994.pdf",
+      "apply_url": "https://zpngn.teletalk.com.bd/",
+      "scan_id": "teletalk-15867",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15867.jpg"
+    },
+    {
+      "id": "teletalk-15868",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Office Support Staff (অফিস সহায়ক)",
+      "organization": "Zila Parishad, Naogaon(ZPNGN)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-02-11",
+      "deadline_iso": "2027-02-11",
+      "days_left": 50,
+      "posted_at": "2027-01-04",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15868).\nOrganization: Zila Parishad, Naogaon(ZPNGN) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No: 46.00.6400.001.01.57.03.2025-494. Apply via: https://zpngn.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1065?jobId=15868",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798004183418.pdf",
+      "apply_url": "https://zpngn.teletalk.com.bd/",
+      "scan_id": "teletalk-15868",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15868.jpg"
+    },
+    {
+      "id": "teletalk-15866",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Office Assistant Cum-Computer Operator (হিসাব সহকারী কাম-কম্পিউটার অপারেটর)",
+      "organization": "DC Office SYLHET (DCSYLHET)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-13",
+      "deadline_iso": "2027-01-13",
+      "days_left": 21,
+      "posted_at": "2026-12-24",
+      "vacancies": "05",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15866).\nOrganization: DC Office SYLHET (DCSYLHET) | Vacancies: 05 | Age: 18-32.\nMemo / Circular No: 05.46.9100.000.009.11.0001.26-854. Apply via: https://dcsylhet.teletalk.com.bd/.\nSylhet district at a glance\nSylhet district at a glance\nBorder\nIt is bounded by Khasia, Jaintia Hills of India, Maulvi Bazar district on the south, India's Cachar and Karimganj districts (Assam state of India), and Sunamganj and Habiganj districts on the west.\nArea\n3,452.07 sq km or 1332.00 square miles\nPopulation\n35,67,138 (2011) (male 17,93,858 p",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 05",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/728?jobId=15866",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798003575183.pdf",
+      "apply_url": "https://dcsylhet.teletalk.com.bd/",
+      "scan_id": "teletalk-15866",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15866.jpg"
+    },
+    {
+      "id": "teletalk-15865",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Union Parishad Administrative Officer (ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা)",
+      "organization": "DC Office SYLHET (DCSYLHET)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-13",
+      "deadline_iso": "2027-01-13",
+      "days_left": 21,
+      "posted_at": "2026-12-24",
+      "vacancies": "16",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15865).\nOrganization: DC Office SYLHET (DCSYLHET) | Vacancies: 16 | Age: 18-32.\nMemo / Circular No: 05.46.9100.000.009.11.0001.26-854. Apply via: https://dcsylhet.teletalk.com.bd/.\nSylhet district at a glance\nSylhet district at a glance\nBorder\nIt is bounded by Khasia, Jaintia Hills of India, Maulvi Bazar district on the south, India's Cachar and Karimganj districts (Assam state of India), and Sunamganj and Habiganj districts on the west.\nArea\n3,452.07 sq km or 1332.00 square miles\nPopulation\n35,67,138 (2011) (male 17,93,858 p",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 16",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/728?jobId=15865",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1798003482582.pdf",
+      "apply_url": "https://dcsylhet.teletalk.com.bd/",
+      "scan_id": "teletalk-15865",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/teletalk-15865.jpg"
+    },
     {
       "id": "teletalk-15853",
       "category": "BD Government",
@@ -71,39 +263,8 @@
       "apply_url": "https://biwta.teletalk.com.bd/",
       "scan_id": "teletalk-15854",
       "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15846",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Driver (গাড়িচালক)",
-      "organization": "Directorate of July Mass Uprising(DJMU)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-20",
-      "deadline_iso": "2027-01-20",
-      "days_left": 28,
-      "posted_at": "2026-12-20",
-      "vacancies": "02",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15846).\nOrganization: Directorate of July Mass Uprising(DJMU) | Vacancies: 02 | Age: 18-32.\nMemo / Circular No:  48.04.0000.000.001.20.0039.26-361. Apply via: https://djmu.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 02",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1193?jobId=15846",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797753779175.pdf",
-      "apply_url": "https://djmu.teletalk.com.bd/",
-      "scan_id": "teletalk-15846",
-      "http_verified": true,
       "live": true,
-      "scan_img": "assets/data/scans/teletalk-15846.jpg"
+      "scan_img": "assets/data/scans/teletalk-15854.jpg"
     },
     {
       "id": "teletalk-15843",
@@ -134,8 +295,38 @@
       "apply_url": "https://djmu.teletalk.com.bd/",
       "scan_id": "teletalk-15843",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15843.jpg"
+      "live": true
+    },
+    {
+      "id": "teletalk-15842",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Assistant Accounts Officer (সহকারী হিসাবরক্ষণ কর্মকর্তা)",
+      "organization": "Directorate of July Mass Uprising(DJMU)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-20",
+      "deadline_iso": "2027-01-20",
+      "days_left": 28,
+      "posted_at": "2026-12-20",
+      "vacancies": "01",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "Banking & Finance"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15842).\nOrganization: Directorate of July Mass Uprising(DJMU) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:  48.04.0000.000.001.20.0039.26-361. Apply via: https://djmu.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 01",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1193?jobId=15842",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797753504309.pdf",
+      "apply_url": "https://djmu.teletalk.com.bd/",
+      "scan_id": "teletalk-15842",
+      "http_verified": true,
+      "live": true
     },
     {
       "id": "teletalk-15838",
@@ -166,8 +357,7 @@
       "apply_url": "https://ciid.teletalk.com.bd/",
       "scan_id": "teletalk-15838",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15838.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15837",
@@ -198,8 +388,7 @@
       "apply_url": "https://ciid.teletalk.com.bd/",
       "scan_id": "teletalk-15837",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15837.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15832",
@@ -230,8 +419,7 @@
       "apply_url": "https://dcmagura.teletalk.com.bd/",
       "scan_id": "teletalk-15832",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15832.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15651",
@@ -262,8 +450,7 @@
       "apply_url": "https://acc.teletalk.com.bd/acc_2026/",
       "scan_id": "teletalk-15651",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/teletalk-15651.jpg"
+      "live": true
     },
     {
       "id": "teletalk-15650",
@@ -324,192 +511,6 @@
       "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797492416728.pdf",
       "apply_url": "https://mora.teletalk.com.bd/",
       "scan_id": "teletalk-15828",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15829",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Office Assistant (অফিস সহায়ক)",
-      "organization": "Ministry of Religious Affairs (MORA)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-10",
-      "deadline_iso": "2027-01-10",
-      "days_left": 18,
-      "posted_at": "2026-12-20",
-      "vacancies": "06",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15829).\nOrganization: Ministry of Religious Affairs (MORA) | Vacancies: 06 | Age: 18-32.\nMemo / Circular No:  16.00.0000.001.18.018.26.1471. Apply via: https://mora.teletalk.com.bd/.\nWelcome to the official website of Ministry of Religious Affairs.After the independence of Bangladesh, Religious Affairs activities started under Ministry of Education. Then, the Ministry was under the Ministry of Sports, Culture and Religion. In January 25, 1980 Ministry of Religious Affairs started as a separate Ministry of the Government of the ",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 06",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/480?jobId=15829",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797492495623.pdf",
-      "apply_url": "https://mora.teletalk.com.bd/",
-      "scan_id": "teletalk-15829",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15819",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Computer Operator ((কম্পিউটার অপারেটর))",
-      "organization": "Civil Surgeon Office, Jashore(CSJASHORE)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 8,
-      "posted_at": "2026-12-17",
-      "vacancies": "03",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15819).\nOrganization: Civil Surgeon Office, Jashore(CSJASHORE) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No: CSJ/PROSHA-1/TRITTIO CHOTURTHA SRENI NIYOUG/2026/3583. Apply via: http://csjashore.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 03",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15819",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797482990420.pdf",
-      "apply_url": "http://csjashore.teletalk.com.bd/",
-      "scan_id": "teletalk-15819",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15827",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Driver ((গাড়ী চালক))",
-      "organization": "Civil Surgeon Office, Jashore(CSJASHORE)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 8,
-      "posted_at": "2026-12-17",
-      "vacancies": "04",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15827).\nOrganization: Civil Surgeon Office, Jashore(CSJASHORE) | Vacancies: 04 | Age: 18-32.\nMemo / Circular No: CSJ/PROSHA-1/TRITTIO CHOTURTHA SRENI NIYOUG/2026/3583. Apply via: http://csjashore.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 04",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/928?jobId=15827",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797483682243.pdf",
-      "apply_url": "http://csjashore.teletalk.com.bd/",
-      "scan_id": "teletalk-15827",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15816",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Khalasi (খালাসী)",
-      "organization": "Geological Survey of Bangladesh (GSB)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-06",
-      "deadline_iso": "2027-01-06",
-      "days_left": 14,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15816).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15816",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797482178634.pdf",
-      "apply_url": "https://gsb.teletalk.com.bd/",
-      "scan_id": "teletalk-15816",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15811",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Ferroprinter (ফেরোপ্রিন্টার)",
-      "organization": "Geological Survey of Bangladesh (GSB)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-06",
-      "deadline_iso": "2027-01-06",
-      "days_left": 14,
-      "posted_at": "2026-12-17",
-      "vacancies": "01",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15811).\nOrganization: Geological Survey of Bangladesh (GSB) | Vacancies: 01 | Age: 18-32.\nMemo / Circular No:    28.05.0000.000.101.18.0003.26.638. Apply via: https://gsb.teletalk.com.bd/.\nVision: Sustainable development and building a prosperous country through geological activities.\nMission: To explore, reserve, and valuable minerals and other resources for sustainable development; Geological, geophysical, engineering-geological, geochemical, geophysical mapping, exploration and research, and mitigation of natural disasters and env",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 01",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/584?jobId=15811",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797481820046.pdf",
-      "apply_url": "https://gsb.teletalk.com.bd/",
-      "scan_id": "teletalk-15811",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15781",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Statistical Assistant (পরিসংখ্যান সহকারী)",
-      "organization": "Bangladesh Bureau of Statistics(BBS)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 8,
-      "posted_at": "2026-12-17",
-      "vacancies": "24",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15781).\nOrganization: Bangladesh Bureau of Statistics(BBS) | Vacancies: 24 | Age: 18-32.\nMemo / Circular No: 52.01.0000.000.104.11.0013.26.5108. Apply via: https://bbs.teletalk.com.bd/.\nবাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) দেশের জাতীয় পরিসংখ্যান সংস্থা হিসাবে কাজ করছে । বাংলাদেশ পরিসংখ্যান ব্যুরোর অফিসিয়াল ওয়েবসাইট-এ স্বাগতম। এই ওয়েবসাইট-টি বাংলাদেশ পরিসংখ্যান ব্যুরোর বর্তমান কার্যাবলী এবং তথ্য সংরক্ষণের একটি প্রদর্শনী স্থান। আপনার কাঙ্খিত তথ্য খুঁজে পেতে পৃষ্ঠা ও লিঙ্ক গুলির মাধ্যমে ব্রাউজ করুন। ১৯৭১ সালের স্বাধীনতা সংগ্রামের পর ব",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 24",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/951?jobId=15781",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797327917697.pdf",
-      "apply_url": "https://bbs.teletalk.com.bd/",
-      "scan_id": "teletalk-15781",
       "http_verified": true,
       "live": true
     },
@@ -1264,6 +1265,37 @@
       "live": true
     },
     {
+      "id": "brac-3245",
+      "category": "BD Private",
+      "source": "BRAC Careers Live API",
+      "title": "Assistant Manager, Operations, BRAC Learning Center (BLC)",
+      "organization": "BRAC Bangladesh",
+      "location": "BRAC Field Office",
+      "salary": "Negotiable",
+      "salary_bdt_est": 40000,
+      "deadline": "2027-01-02",
+      "deadline_iso": "2027-01-02",
+      "days_left": 10,
+      "posted_at": "2026-12-23",
+      "employment_type": "REGULAR",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "The Assistant Manager, Operations is responsible for supporting and executing smooth day-to-day operations of BRAC Learning Centres and ensures quality guest services, efficient coordination across departments, financial discipline, compliance with policies, and continuous service improvement and contributes to maintaining profitability, operational excellence, and a safe, learner-friendly environment across BLCs.",
+      "requirements": [
+        "Excellent communication and coordination skills",
+        "Strong reporting and documentation skills",
+        "Negotiation",
+        "presentation",
+        "and stakeholder management skills"
+      ],
+      "url": "https://careers.brac.net/jobs/assistant-manager-operations-brac-learning-center-blc-3245",
+      "apply_url": "https://careers.brac.net/jobs/assistant-manager-operations-brac-learning-center-blc-3245",
+      "scan_id": "brac-3245",
+      "http_verified": true,
+      "live": true
+    },
+    {
       "id": "brac-3238",
       "category": "BD Private",
       "source": "BRAC Careers Live API",
@@ -1531,9 +1563,9 @@
       "location": "BRAC Field Office",
       "salary": "Negotiable",
       "salary_bdt_est": 40000,
-      "deadline": "2026-12-23",
-      "deadline_iso": "2026-12-23",
-      "days_left": 0,
+      "deadline": "2027-01-02",
+      "deadline_iso": "2027-01-02",
+      "days_left": 10,
       "posted_at": "2026-12-14",
       "employment_type": "REGULAR",
       "tracks": [
@@ -2283,12 +2315,12 @@
       "live": true
     },
     {
-      "id": "arbeitnow-software-engineer-in-test-50042",
+      "id": "arbeitnow-senior-associate-european-compet",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Software Engineer in Test (f/m/d)",
-      "organization": "Think Cell",
-      "location": "",
+      "title": "Senior Associate (European Competition practice) - m/f/d",
+      "organization": "charlesriverassociates",
+      "location": "Dusseldorf; Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2297,52 +2329,24 @@
       "posted_at": "2026-12-23",
       "employment_type": "On-site",
       "tracks": [
-        "Data & Statistics"
+        "General Graduate Fit"
       ],
-      "description": "<p><strong>What you will do</strong>&nbsp;</p>\n<p><span data-contrast=\"auto\">thinkcell provides graphics software that performs most of the painstaking work of creating data-driven slides for professional Excel and PowerPoint users. As a Test Automation Engineer, you will continue developing our internal test automation product.</span><span data-ccp-props=\"{&quot;134233117&quot;:false,&quot;134233118&quot;:false,&quot;335551550&quot;:0,&quot;335551620&quot;:0,&quot;335559738&quot;:0,&quot;335559739&quot;:0}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">You are expected to be curious, able to teach yourself subjects in depth through experimentation when documentation is unavailable, and to work with a high degree of autonomy. We are looking for someone excited by the engineering challenges of automating testing and verification. You will turn repetitive manual checks into reliable auto",
+      "description": "<p><strong>About Charles River Associates</strong></p>\n<p><a href=\"https://www.crai.com\">Charles River Associates</a> is a leading global consulting firm that provides economic, financial, and business management expertise to major law firms, corporations and governments around the world. CRA advises clients on economic and financial matters pertaining to litigation and regulatory proceedings, and guides corporations through critical business strategy and performance-related issues. Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analyses that provide clients with clear, implementable solutions to complex business concerns.</p>\n<p><strong>Position Overview</strong></p>\n<p></p>\n<p>CRA's <a href=\"https://www.crai.com/services/antitrust-and-competition/ecp/\">European Competition practice</a> specialises in providing economic advice on",
       "requirements": [
-        "Product Development"
+        "Antitrust & Competition Economics"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/think-cell/software-engineer-in-test-50042",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/think-cell/software-engineer-in-test-50042",
-      "scan_id": "arbeitnow-software-engineer-in-test-50042",
+      "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/senior-associate-european-competition-practice-dusseldorf-munich-419227",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/senior-associate-european-competition-practice-dusseldorf-munich-419227",
+      "scan_id": "arbeitnow-senior-associate-european-compet",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-account-executive-influencer-mar",
+      "id": "arbeitnow-senior-credit-risk-analyst-31291",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Account Executive, Influencer Marketing",
-      "organization": "Accelerationpartners",
-      "location": "Berlin; Munich; Hamburg; Frankfurt",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-23",
-      "employment_type": "On-site",
-      "tracks": [
-        "Banking & Finance",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "<div><strong>Position: Account Specialist</strong><br><strong>The Account Specialist </strong>position is a remote, work-from-home role, as are all positions at Acceleration Partners (a structure central to our culture and vision to change the work/life paradigm). Some travel may be required for client meetings, internal meetings, conferences, and other events. <strong>Please note: </strong>This position requires verbal and written fluency in German.</div>\n<div><br><strong>The Role:</strong><br>As an <strong>Account Specialist</strong>, you will provide white glove service to diverse brands investing in influencer marketing campaigns. This role is particularly focused on campaign execution, including but not limited to driving influencer recruitment, managing influencer partnerships, and owning campaign deliverables, tracking, and reporting. The Account Specialist will also drive strateg",
-      "requirements": [
-        "EMEA Client Services Early Career"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/accelerationpartners/account-executive-influencer-marketing-berlin-munich-hamburg-frankfurt-265492",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/accelerationpartners/account-executive-influencer-marketing-berlin-munich-hamburg-frankfurt-265492",
-      "scan_id": "arbeitnow-account-executive-influencer-mar",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-account-executive-influencer-mar",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Account Executive, Influencer Marketing",
-      "organization": "Accelerationpartners",
+      "title": "Senior Credit Risk Analyst",
+      "organization": "mewssystems",
       "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2353,78 +2357,52 @@
       "employment_type": "On-site",
       "tracks": [
         "Banking & Finance",
+        "Data & Statistics",
         "Marketing (Non-Sales)"
       ],
-      "description": "<div><strong>Position: Account Specialist</strong><br><strong>The Account Specialist </strong>position is a remote, work-from-home role, as are all positions at Acceleration Partners (a structure central to our culture and vision to change the work/life paradigm). Some travel may be required for client meetings, internal meetings, conferences, and other events. <strong>Please note: </strong>This position requires verbal and written fluency in German.</div>\n<div><br><strong>The Role:</strong><br>As an <strong>Account Specialist</strong>, you will provide white glove service to diverse brands investing in influencer marketing campaigns. This role is particularly focused on campaign execution, including but not limited to driving influencer recruitment, managing influencer partnerships, and owning campaign deliverables, tracking, and reporting. The Account Specialist will also drive strateg",
+      "description": "<div class=\"content-intro\"><h4><strong>Help make the world more hospitable </strong></h4>\n<p>The hospitality industry is uniquely human, and it deserves technology that’s just as inspiring as the people behind it. At Mews, we’re transforming the industry with a platform that helps hotels run smarter, move faster and create better guest experiences.</p>\n<p>You’ll work with smart, curious people who care deeply about what they do. You’ll have autonomy and the trust to make good decisions and move quickly. And you’ll enjoy a real sense of purpose as you see the impact of what we’re building.</p>\n<p>If you’re motivated by ownership, curiosity and meaningful impact, and are driven to deliver consistent high performance, you’ll feel at home here.</p>\n<h4><strong>About the role</strong></h4>\n<p>Let's get into the specifics. It’s impossible to capture every nuance of a role – especially at a rap",
       "requirements": [
-        "EMEA Client Services Early Career"
+        "GTM Fintech"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/accelerationpartners/account-executive-influencer-marketing-138563",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/accelerationpartners/account-executive-influencer-marketing-138563",
-      "scan_id": "arbeitnow-account-executive-influencer-mar",
+      "url": "https://www.arbeitnow.com/jobs/companies/mewssystems/senior-credit-risk-analyst-312910",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/mewssystems/senior-credit-risk-analyst-312910",
+      "scan_id": "arbeitnow-senior-credit-risk-analyst-31291",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-head-of-people-tech-analytics-be",
+      "id": "arbeitnow-remote-associate-counsel-295071",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Head of People Tech & Analytics",
-      "organization": "SumUp",
-      "location": "Berlin, Germany",
+      "title": "Associate Counsel",
+      "organization": "Fieldguide",
+      "location": "Remote",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
       "posted_at": "2026-12-23",
-      "employment_type": "On-site",
+      "employment_type": "Remote",
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "At SumUp our People Systems carry more than 4,500 colleagues across 25+ markets, and every record, integration and data flow shapes how people get hired, paid and developed.\nAs Head of People Technology and Analytics, you'll own the architecture behind it: how Workday, Greenhouse, Leapsome, payroll and our people data connect, and how they reflect the reality of SumUp's org structure across entities and markets.\nYou'll lead a team spanning analytics, systems, integrations, and engineering, setting the direction as it moves from running the stack to building on it. That means removing manual effort from People Operations, Payroll and Talent Acquisition, keeping delivery fast and secure as we scale, and working shoulder to shoulder with InfoSec, IT and Platform so speed never costs you safety.\nOur stack includes Workday, Greenhouse, Metaview, Leapsome, Snowflake as a data warehouse, Tablea",
+      "description": "About Us\nFieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial audit. Put simply, we build software and AI agents for the people who enable trust between businesses.\nWe’re based in San Francisco, CA, but built as a remote-first company that enables you to do your best work from anywhere. We’re backed by top investors including Growth Equity at Goldman Sachs Alternatives, Bessemer Venture Partners, 8VC, Floodgate, Y Combinator, DNX Ventures, Global Founders Capital, Justin Kan, Elad Gil, and more.\nWe value diversity — in backgrounds and in experiences. We need people from all backgrounds and walks of life to help build the future of audit and advisory. Fieldguide’s team is inclusive, driven, humble and supportive. We ",
       "requirements": [
-        "Analytical Skills"
+        "General & Administrative"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/sumup/head-of-people-tech-analytics-berlin-35314",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/sumup/head-of-people-tech-analytics-berlin-35314",
-      "scan_id": "arbeitnow-head-of-people-tech-analytics-be",
+      "url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-associate-counsel-295071",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-associate-counsel-295071",
+      "scan_id": "arbeitnow-remote-associate-counsel-295071",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-legal-ai-engineer-all-genders-mu",
+      "id": "arbeitnow-it-partnership-manager-german-ma",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Legal AI Engineer (all genders)",
-      "organization": "Kertos",
-      "location": "Munich",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-23",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Compliance is what stands between a European company and its next enterprise deal. Kertos clears it. Information security, data protection, and AI management run in one system covering ISO 27001, GDPR, NIS2, the EU AI Act, and more, with certified experts on the project from start to finish.\nKAIA, our AI assistant , drafts the policies, checks the evidence, and monitors the controls, eliminating roughly 80% of manual work .\n400+ customers, including Personio, Enpal, Flink, and Blacklane use Kertos. Every audit with us has been successful. A powerhouse of 75+ people in Munich and Berlin and a €14M Series A behind us. We are hiring for what comes next!\nDeine Mission bei Kertos\nBei Kertos läuft Datenschutzarbeit auf zwei Dingen gleichzeitig: Agenten, die die Grundlagenarbeit erledigen, und Experten, die die Entscheidungen treffen. Unsere Agenten erstellen Entwürfe für Verzeichnisse von Vera",
-      "requirements": [
-        "Business Operations"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/kertos/legal-ai-engineer-all-genders-munich-239677",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/kertos/legal-ai-engineer-all-genders-munich-239677",
-      "scan_id": "arbeitnow-legal-ai-engineer-all-genders-mu",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-enterprise-deployment-strategist",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Enterprise Deployment Strategist",
-      "organization": "Telli",
+      "title": "IT Partnership Manager | German Market (Berlin)",
+      "organization": "Lexroom",
       "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2436,23 +2414,23 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "about us\ntelli is an applied AI company that helps businesses build, deploy, and improve customer-facing agents.\nEvery 10 minutes, 18 million conversations happen between businesses and consumers around the world.\nFor decades, the consumer side of those conversations sucked: long queues, robotic menus, repeated explanations, and advice that is often unhelpful. Most people today still cannot simply say what their problem is in natural language when communicating with businesses.\nAI changes that. For the first time, companies can have natural conversations with customers at massive scale. Every B2C company - from energy providers to telcos to insurers - will use AI agents to interact with their customers. The number of conversations businesses will handle is going to explode in the coming years.\nWe are a small, AI-pilled team that likes to solve hard problems. Be it engineering, product, o",
+      "description": "Lexroom is building the AI platform where legal work gets done. In just over two years, we've grown from zero to €25M ARR, and today more than 20,000 legal professionals across Italy, Spain, Germany, France, and Bulgaria rely on Lexroom .\nWe're backed by $73M from Left Lane Capital, Base10 Partners, and Eurazeo, and we're a team of around 300 builders who move fast, say things straight, and own each outcome.\nOur next goal? Become Europe's most-used legal product.\nWhy Lexroom ?\nShape the Standard: Be part of the team setting the benchmark for legal AI in Europe.\nWork with the Best: Collaborate with exceptional colleagues in a culture that values competence, curiosity, and ambition.\nDeliver Meaningful Results: Your work will directly influence how legal professionals operate—faster, clearer, and more efficiently.\nAt Lexroom , we leave buzzwords behind. Here, you’ll build something that las",
       "requirements": [
-        "Customer Operations"
+        "Partnership"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/telli/enterprise-deployment-strategist-berlin-74925",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/telli/enterprise-deployment-strategist-berlin-74925",
-      "scan_id": "arbeitnow-enterprise-deployment-strategist",
+      "url": "https://www.arbeitnow.com/jobs/companies/lexroom/it-partnership-manager-german-market-berlin-51267",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/lexroom/it-partnership-manager-german-market-berlin-51267",
+      "scan_id": "arbeitnow-it-partnership-manager-german-ma",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-team-lead-talent-acquisition-all",
+      "id": "arbeitnow-bdr-it-partnerships-german-marke",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Team Lead Talent Acquisition (all genders)",
-      "organization": "Shiftmove",
-      "location": "Berlin, Germany",
+      "title": "BDR | IT Partnerships | German Market (Berlin)",
+      "organization": "Lexroom",
+      "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2461,26 +2439,81 @@
       "posted_at": "2026-12-23",
       "employment_type": "On-site",
       "tracks": [
-        "General Graduate Fit"
+        "Data & Statistics"
       ],
-      "description": "Across Europe, fleets are under enormous pressure. Fuel costs are rising, regulatory requirements are becoming more complex, and the shift to lower-emission vehicles is gaining momentum. At the same time, around 70% of European companies still manage their fleets with Excel spreadsheets, isolated tools, and processes that were never designed for today's challenges.\nShiftmove makes exactly that easier. We are a profitable B2B SaaS company and Europe's fastest-growing fleet management platform. Formed through the merger of Avrios and Vimcar, we now support tens of thousands of business customers in Germany, France, Spain, Switzerland, Poland, and other European markets. With our recent acquisitions of Optimum and Océan in France, we have further expanded our presence and strengthened our position in one of Europe's largest fleet markets.\nOur AI-powered platform connects real-time vehicle d",
+      "description": "Lexroom is building the AI platform where legal work gets done. In just over two years, we've grown from zero to €25M ARR, and today more than 20,000 legal professionals across Italy, Spain, Germany, France, and Bulgaria rely on Lexroom .\nWe're backed by $73M from Left Lane Capital, Base10 Partners, and Eurazeo, and we're a team of around 300 builders who move fast, say things straight, and own each outcome.\nOur next goal? Become Europe's most-used legal product.\nWhy Lexroom ?\nShape the Standard: Be part of the team setting the benchmark for legal AI in Europe.\nWork with the Best: Collaborate with exceptional colleagues in a culture that values competence, curiosity, and ambition.\nDeliver Meaningful Results: Your work will directly influence how legal professionals operate—faster, clearer, and more efficiently.\nAt Lexroom , we leave buzzwords behind. Here, you’ll build something that las",
       "requirements": [
-        "Computer Software",
-        "People"
+        "Partnership"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/shiftmove/team-lead-talent-acquisition-all-genders-berlin-462424",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/shiftmove/team-lead-talent-acquisition-all-genders-berlin-462424",
-      "scan_id": "arbeitnow-team-lead-talent-acquisition-all",
+      "url": "https://www.arbeitnow.com/jobs/companies/lexroom/bdr-it-partnerships-german-market-berlin-372626",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/lexroom/bdr-it-partnerships-german-market-berlin-372626",
+      "scan_id": "arbeitnow-bdr-it-partnerships-german-marke",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-director-strategic-partnerships-",
+      "id": "arbeitnow-bdr-legal-partnerships-german-ma",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Director, Strategic Partnerships (DACH)",
-      "organization": "Verve",
-      "location": "",
+      "title": "BDR | Legal Partnerships | German Market (Berlin)",
+      "organization": "Lexroom",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-23",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Lexroom is building the AI platform where legal work gets done. In just over two years, we've grown from zero to €25M ARR, and today more than 20,000 legal professionals across Italy, Spain, Germany, France, and Bulgaria rely on Lexroom .\nWe're backed by $73M from Left Lane Capital, Base10 Partners, and Eurazeo, and we're a team of around 300 builders who move fast, say things straight, and own each outcome.\nOur next goal? Become Europe's most-used legal product.\nWhy Lexroom ?\nShape the Standard: Be part of the team setting the benchmark for legal AI in Europe.\nWork with the Best: Collaborate with exceptional colleagues in a culture that values competence, curiosity, and ambition.\nDeliver Meaningful Results: Your work will directly influence how legal professionals operate—faster, clearer, and more efficiently.\nAt Lexroom , we leave buzzwords behind. Here, you’ll build something that las",
+      "requirements": [
+        "Partnership"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/lexroom/bdr-legal-partnerships-german-market-berlin-247563",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/lexroom/bdr-legal-partnerships-german-market-berlin-247563",
+      "scan_id": "arbeitnow-bdr-legal-partnerships-german-ma",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-remote-marketing-manager-germany",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Marketing Manager, Germany",
+      "organization": "Sierra",
+      "location": "Remote",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-23",
+      "employment_type": "Remote",
+      "tracks": [
+        "Banking & Finance",
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "About us\nSierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow their businesses. We are primarily an in-person company based in San Francisco, with growing offices across North America, Europe, and Asia.\nWe are guided by a set of values that are at the core of our actions and define our culture: Trust, Customer Obsession, Craftsmanship, Intensity, and a commitment to balancing Family along the way. These values are the foundation of our work, and we are committed to upholding them in everything we do.\nSierra was co-founded by Bret Taylor and Clay Bavor who first met while working together at Google over 20 years ago. Bret currently serves as Chairman of the Board of Open AI. Previously, he was co-CEO of Salesforce",
+      "requirements": [
+        "Marketing & Communications"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/sierra/remote-marketing-manager-germany-290917",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/sierra/remote-marketing-manager-germany-290917",
+      "scan_id": "arbeitnow-remote-marketing-manager-germany",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-founders-associate-product-berli",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Founders Associate (Product)",
+      "organization": "Peec AI",
+      "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2492,13 +2525,13 @@
         "Data & Statistics",
         "Marketing (Non-Sales)"
       ],
-      "description": "<div class=\"content-intro\"><p><strong>Who We Are </strong></p>\n<p>Verve has created a more efficient and privacy-focused way to buy and monetize advertising. Verve is an ecosystem of demand and supply technologies fusing data, media, and technology together to deliver results and growth to both advertisers and publishers–no matter the screen or location, no matter who, what, or where a customer is. With offices across the globe and with an eye on servicing forward-thinking advertising customers, Verve’s solutions are trusted by more than 90 of the United States’ top 100 advertisers, 4,000 publishers globally, and the world’s top demand-side platforms. Learn more at <a href=\"https://verve.com/\">verve.com</a>.<strong><br></strong></p></div><h1><strong>About the Position</strong></h1>\n<p>As part of the Verve Marketplace team, you will be the primary point of contact for a portfolio of deman",
+      "description": "About Peec AI\nAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google's AI answers what they used to search for, and AI assistants increasingly shape the journey from discovery to purchase. Winning customers now means winning over the AI systems that influence their decisions.\nPeec AI is an AI search platform that helps marketing teams understand and improve how their brands are discovered, represented, and recommended. We show them where they stand, what's shaping it, and where to act. Since launching in January 2025, Peec AI has gone from $5M to $25M ARR in 12 months and has 4,000+ paying customers. We're a Series A company backed by 20VC and Singular, with 100+ people across our Berlin HQ and our New York office.\nAbout The Role\nYou'll report to our Head of Product and work directly with them on strategy, building the Product team, ",
       "requirements": [
-        "Sales"
+        "Product"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/verve/director-strategic-partnerships-dach-323084",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/verve/director-strategic-partnerships-dach-323084",
-      "scan_id": "arbeitnow-director-strategic-partnerships-",
+      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/founders-associate-product-berlin-220987",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/peec-ai/founders-associate-product-berlin-220987",
+      "scan_id": "arbeitnow-founders-associate-product-berli",
       "http_verified": true,
       "live": true
     }
