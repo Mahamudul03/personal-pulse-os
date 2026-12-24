@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T05:52:30.299651+00:00",
+  "updated_at": "2026-12-24T15:28:47.771898+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
   "counts": {
     "bd_govt": 16,
-    "bd_private": 35,
+    "bd_private": 36,
     "international": 28,
-    "total": 79
+    "total": 80
   },
   "jobs": [
     {
@@ -786,6 +786,35 @@
       "scan_img": "assets/data/scans/bdjobs-1564332.jpg"
     },
     {
+      "id": "bdjobs-1570916",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Management Trainee",
+      "organization": "JF&I Packaging (BD) Limited",
+      "location": "Savar",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2027-01-15",
+      "deadline_iso": "2027-01-15",
+      "days_left": 22,
+      "posted_at": "2026-12-24",
+      "vacancies": "2",
+      "employment_type": "FullTime",
+      "tracks": [
+        "MTO & Trainee"
+      ],
+      "description": "Analyze production processes and identify opportunities for improvement.\nConduct time studies, method studies, and work measurement.\nMonitor production efficiency, productivity, and manpower utilization.\nPrepare daily, weekly, and monthly production performance reports.\nIdentify production bottlenecks and recommend corrective actions.\nAssist in production planning, line balancing, and capacity utilization.\nMonitor machine-wise and department-wise production performance.\nSupport waste reduction, cost optimization, and continuous improvement initiatives.\nCoordinate with Production, Quality, and other relevant departments.\n\nBachelor in Engineering (BEngg) in Industrial Eng & Production\nBachelor/Honors",
+      "requirements": [
+        "Bachelor in Engineering (BEngg) in Industrial Eng & Production"
+      ],
+      "url": "https://bdjobs.com/h/details/1570916?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1570916?ln=1",
+      "scan_id": "bdjobs-1570916",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/bdjobs-1570916.jpg"
+    },
+    {
       "id": "bdjobs-1569574",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -814,8 +843,7 @@
       "apply_url": "https://bdjobs.com/h/details/1569574?ln=1",
       "scan_id": "bdjobs-1569574",
       "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/bdjobs-1569574.jpg"
+      "live": true
     },
     {
       "id": "bdjobs-1566941",
@@ -902,67 +930,6 @@
       "url": "https://bdjobs.com/h/details/1561218?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1561218?ln=1",
       "scan_id": "bdjobs-1561218",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "bdjobs-1568310",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Management Trainee Officer - Export",
-      "organization": "RFL Group",
-      "location": "Kaliganj",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2027-01-15",
-      "deadline_iso": "2027-01-15",
-      "days_left": 22,
-      "posted_at": "2026-12-16",
-      "vacancies": "10",
-      "employment_type": "FullTime",
-      "tracks": [
-        "MTO & Trainee"
-      ],
-      "description": "Job Overview:\nPRAN-RFL Group, one of the largest and most diversified conglomerates in Bangladesh, is widely recognized for its legacy of excellence, innovation, and uncompromising commitment to quality. As part of our continued expansion in international markets, we are seeking dynamic, ambitious, and highly motivated individuals to join us as M anagement Trainee Officer – Export.\nThis role offers a valuable opportunity to gain hands-on experience in global trade operations, export management, and international market development, while contributing to the growing global footprint of one of Bangladesh’s leading business groups.\nThis position serves as a strong gateway for young professionals to build a solid foundation in international trade. The selected candidates will gain practical exposure to export documentation, international client coordination, and compliance with global trade ",
-      "requirements": [
-        "Master of Business Administration (MBA)",
-        "Master of Science (MSc)",
-        "Bachelor of Science (BSc)",
-        "MBA in Marketing, International Business, Finance & Banking, Mana"
-      ],
-      "url": "https://bdjobs.com/h/details/1568310?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1568310?ln=1",
-      "scan_id": "bdjobs-1568310",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "bdjobs-1569516",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Management Trainee Officer - HR",
-      "organization": "PRAN Group",
-      "location": "Anywhere in Bangladesh",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2027-01-20",
-      "deadline_iso": "2027-01-20",
-      "days_left": 27,
-      "posted_at": "2026-12-21",
-      "vacancies": "20",
-      "employment_type": "FullTime",
-      "tracks": [
-        "MTO & Trainee"
-      ],
-      "description": "Manage end-to-end recruitment, from manpower requisition to onboarding.\nUnderstand business requirements and develop effective hiring plans.\nSource, screen, shortlist, and interview candidates for various positions.\nCoordinate written tests, interviews, assessments, and selection processes.\nPartner with business units to understand workforce needs and talent requirements.\nProvide HR support to employees and business managers on day-to-day people matters.\nMaintain strong relationships with hiring managers and key stakeholders.\nSupport employee engagement, performance management, and retention initiatives.\nIdentify workforce gaps and support manpower planning and organizational development.\nMaintain accurate employee and recruitment records in HRIS.\nPrepare HR reports, recruitment analytics, and workforce-related insights.\nSupport training, career development, and succession planning activ",
-      "requirements": [
-        "Master of Business Administration (MBA) in Human Resource Managem",
-        "Bachelor of Business Administration (BBA) in Human Resource Manag",
-        "Bachelor’s & Master’s degree in Human Resource Management, or a r"
-      ],
-      "url": "https://bdjobs.com/h/details/1569516?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1569516?ln=1",
-      "scan_id": "bdjobs-1569516",
       "http_verified": true,
       "live": true
     },
@@ -1081,6 +1048,37 @@
       "url": "https://bdjobs.com/h/details/1563763?ln=1",
       "apply_url": "https://bdjobs.com/h/details/1563763?ln=1",
       "scan_id": "bdjobs-1563763",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "bdjobs-1570652",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Market Research Assistant",
+      "organization": "Viet Han Group",
+      "location": "Dhaka",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2027-01-22",
+      "deadline_iso": "2027-01-22",
+      "days_left": 29,
+      "posted_at": "2026-12-24",
+      "vacancies": "1",
+      "employment_type": "PartTime",
+      "tracks": [
+        "Research & M&E"
+      ],
+      "description": "Company: Viet Han Group\nLocation: Bangladesh (Remote – Work from Home)\nEmployment Type: Part-time\nWorking Hours: Flexible\nAbout the Role\nViet Han Group, a diversified investment group headquartered in Vietnam, is seeking a proactive, resourceful, and detail-oriented individual based in Bangladesh to support our international investment team in exploring investment opportunities within the Bangladeshi healthcare sector.\nThe successful candidate will work directly with our investment team in Vietnam, providing local market intelligence, conducting independent research, collecting and verifying information, and facilitating communication with relevant local stakeholders.\nThis position is fully remote and offers flexible working hours, with the potential for long-term cooperation and expanded responsibilities as our investment activities in Bangladesh develop.\nKey Responsibilities\nConduct ma",
+      "requirements": [
+        "Bachelor of Business Administration (BBA)",
+        "Bachelor of Commerce (BCom)",
+        "Bachelor of Medicine and Bachelor of Surgery(MBBS)",
+        "Academic background in Business Administration, Economics, Financ"
+      ],
+      "url": "https://bdjobs.com/h/details/1570652?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1570652?ln=1",
+      "scan_id": "bdjobs-1570652",
       "http_verified": true,
       "live": true
     },
@@ -1236,33 +1234,30 @@
       "live": true
     },
     {
-      "id": "bdjobs-1569039",
+      "id": "brac-3250",
       "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Research & Development (R&D) Executive",
-      "organization": "Safollo Publication",
-      "location": "Mirpur 6",
-      "salary": "Tk. 16000 - 24000 (Monthly)",
-      "salary_bdt_est": 24000,
-      "deadline": "2027-01-18",
-      "deadline_iso": "2027-01-18",
-      "days_left": 25,
-      "posted_at": "2026-12-19",
-      "vacancies": "10",
-      "employment_type": "FullTime",
+      "source": "BRAC Careers Live API",
+      "title": "Deputy Manager, SRS Review and UAT Management; Microfinance Programme",
+      "organization": "BRAC Bangladesh",
+      "location": "BRAC Head Office",
+      "salary": "Negotiable",
+      "salary_bdt_est": 40000,
+      "deadline": "2027-01-03",
+      "deadline_iso": "2027-01-03",
+      "days_left": 10,
+      "posted_at": "2026-12-24",
+      "employment_type": "REGULAR",
       "tracks": [
-        "Research & M&E",
-        "Teaching & Academia",
-        "Marketing (Non-Sales)"
+        "Banking & Finance"
       ],
-      "description": "About Safollo Academy\nSafollo Academy is an online education platform dedicated to BCS, Government Job and Academic preparation. We provide quality educational courses and learning resources to help students achieve their career goals.\nJob Responsibilities\nConduct research and collect relevant information for educational book publication.\nResearch, organize and develop content for BCS and other government job preparation books.\nCollect information from reliable books, newspapers, journals and online sources.\nVerify the accuracy, relevance and authenticity of collected information.\nAssist in preparing, editing and organizing book manuscripts.\nResearch new topics and identify important content for upcoming publications.\nWork closely with the academic and content development teams.\nSupport the development and improvement of Safollo Academy's courses and educational materials.\nMaintain prope",
+      "description": "Assist in analyzing, developing, deploying & supporting Financial Applications while following approved processes, and procedures and involving related stakeholders & partners. (Especially for ERP version V3)",
       "requirements": [
-        "Minimum Bachelor's degree from any recognized university.",
-        "Candidates with a background in English, Bangla, Social Science, "
+        "·        Negotiation",
+        "·        Critical Thinking"
       ],
-      "url": "https://bdjobs.com/h/details/1569039?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1569039?ln=1",
-      "scan_id": "bdjobs-1569039",
+      "url": "https://careers.brac.net/jobs/deputy-manager-srs-review-and-uat-management-microfinance-programme-3250",
+      "apply_url": "https://careers.brac.net/jobs/deputy-manager-srs-review-and-uat-management-microfinance-programme-3250",
+      "scan_id": "brac-3250",
       "http_verified": true,
       "live": true
     },
@@ -1422,6 +1417,33 @@
       "url": "https://careers.brac.net/jobs/senior-officer-mis-and-data-analyst-safeguarding-and-grievance-management-department-sgmd-3234",
       "apply_url": "https://careers.brac.net/jobs/senior-officer-mis-and-data-analyst-safeguarding-and-grievance-management-department-sgmd-3234",
       "scan_id": "brac-3234",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "brac-3233",
+      "category": "BD Private",
+      "source": "BRAC Careers Live API",
+      "title": "Office Assistant; Climate and Environmental Innovation Programme",
+      "organization": "BRAC Bangladesh",
+      "location": "Savar",
+      "salary": "Negotiable",
+      "salary_bdt_est": 40000,
+      "deadline": "2026-12-27",
+      "deadline_iso": "2026-12-27",
+      "days_left": 3,
+      "posted_at": "2026-12-15",
+      "employment_type": "PROJECT",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "To provide reliable day-to-day administrative, logistical, and record-keeping support for the office. She/he will support to smooth office operations, filing documentation, and logistical assistance for daily programme implementation related activities.",
+      "requirements": [
+        "●       Bangla communication verbal and written."
+      ],
+      "url": "https://careers.brac.net/jobs/office-assistant-climate-and-environmental-innovation-programme-3233",
+      "apply_url": "https://careers.brac.net/jobs/office-assistant-climate-and-environmental-innovation-programme-3233",
+      "scan_id": "brac-3233",
       "http_verified": true,
       "live": true
     },
@@ -2223,12 +2245,12 @@
       "live": true
     },
     {
-      "id": "arbeitnow-working-student-accounting-parsd",
+      "id": "arbeitnow-account-manager-munich-72354",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Working Student - Accounting (m/f/d)",
-      "organization": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
+      "title": "Account Manager (m/w/d)",
+      "organization": "Carwow",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2237,25 +2259,26 @@
       "posted_at": "2026-12-24",
       "employment_type": "On-site",
       "tracks": [
-        "Banking & Finance"
+        "Banking & Finance",
+        "Data & Statistics"
       ],
-      "description": "<p><strong><span lang=\"EN-US\">Mission Brief</span></strong></p>\n<p><span lang=\"EN-US\">We are looking for a motivated and detail-oriented Working Student Accounting (m/f/d) to support our Finance &amp; Accounting team at Isar Aerospace.<br>This is an excellent opportunity for a student interested in accounting and finance to gain practical experience in a dynamic, fast-growing, international environment.<br>You will work closely with our accounting team, supporting daily financial operations, month-end closing activities, and the continuous improvement of our accounting processes.<br></span></p>\n<p><span class=\"TextRun SCXW114497174 BCX8\" lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun CommentStart CommentHighlightPipeRest CommentHighlightRest SCXW114497174 BCX8\">Your Role in Our Space Mission</span><span class=\"NormalTextRun CommentHighlightRest SCXW114497174 BCX8\">:</span><",
+      "description": "Werde Account Manager (m/w/d) mit Fokus Digital Media bei Carwow in München.\nDu verkaufst unsere digitalen Mediaprodukte YouTube, Meta und Data an Automobilhersteller, Partner und Mediaagenturen und begleitest die Kampagnen von der Buchung bis zur Aussteuerung.\nDu bist dir nicht ganz sicher, ob die Position zu dir passt? Bewirb dich und lass es uns gemeinsam herausfinden.\nUnsere Mission\nCarwow ist Europas führende Plattform für den Autowechsel. Wir verändern, wie Menschen Autos kaufen, verkaufen und leasen. Mit Technologie, Medien und Automotive Expertise haben wir uns von einer reinen Bewertungsplattform zu einem der größten Online-Marktplätze entwickelt.\nUnsere Reichweite geht weit über die eigene Plattform hinaus: 10 Mio. YouTube Abonnenten und mehr als 350 Mio. Online Leser pro Jahr in der Gruppe. Genau diese Reichweite und unsere Daten machen wir jetzt für Werbekunden auch außerhalb",
       "requirements": [
-        "Finance"
+        "Commercial EU"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-accounting-parsdorf-bavaria-411184",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-accounting-parsdorf-bavaria-411184",
-      "scan_id": "arbeitnow-working-student-accounting-parsd",
+      "url": "https://www.arbeitnow.com/jobs/companies/carwow/account-manager-munich-72354",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/carwow/account-manager-munich-72354",
+      "scan_id": "arbeitnow-account-manager-munich-72354",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-devx-engineer-parsdorf-ba",
+      "id": "arbeitnow-machine-learning-data-scientist-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior DevX Engineer (f/m/d)",
-      "organization": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
+      "title": "Machine Learning Data Scientist",
+      "organization": "Differential.bio",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2266,23 +2289,50 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "<p><strong>Mission Brief</strong></p>\n<p><span data-contrast=\"auto\">As a <strong>Senior DevX Engineer</strong>, you will play a key role in building and evolving the Software Platform capabilities used across Ground Systems. You will enable engineering teams with scalable, secure, and efficient development workflows while continuously improving developer productivity and software delivery. You will own and evolve core engineering enablement platforms and practices, as well as automate recurring workloads and monitor system performance and reliability. You will </span><span data-contrast=\"auto\">create an engineering ecosystem that accelerates software delivery, improves quality, enhances collaboration, and enables teams to focus on delivering business value.</span>&nbsp;<br>&nbsp;<br><strong>Your role in our Space Mission...</strong></p>\n<ul>\n<li><span data-contrast=\"auto\"><span data-ccp-",
+      "description": "Role summary:\nAt Differential Bio, our mission is to unlock the potential of the bioeconomy by fixing how biological R&D and scale-up are done.\nWe’re looking for a Machine Learning Data Scientist to join our growing cutting-edge modelling team. You will develop novel machine learning algorithms and mechanistic models of bioprocess systems and push them from research proof-of-concept into production-ready commercial use.\nThis role is focused on research , including creating hybrid models that combine mechanistic and machine learning approaches to predict how microbial fermentations behave , and that keep working when we move to a new organism, a new sensor, or a larger reactor. You’ll play an instrumental role on two existing grants and work with leading academic groups and industrial partners on pilot- and production-scale data. In addition, you’ll develop new research projects and drive",
       "requirements": [
-        "Ground Systems"
+        "Research & Development"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-devx-engineer-parsdorf-bavaria-104622",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-devx-engineer-parsdorf-bavaria-104622",
-      "scan_id": "arbeitnow-senior-devx-engineer-parsdorf-ba",
+      "url": "https://www.arbeitnow.com/jobs/companies/differentialbio/machine-learning-data-scientist-munich-409553",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/differentialbio/machine-learning-data-scientist-munich-409553",
+      "scan_id": "arbeitnow-machine-learning-data-scientist-",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-devops-engineer-parsdorf-",
+      "id": "arbeitnow-remote-people-lead-283831",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior DevOps Engineer (f/m/d)",
-      "organization": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
+      "title": "People Lead",
+      "organization": "Nebuly",
+      "location": "Remote",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-24",
+      "employment_type": "Remote",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Location: Remote, Europe\nType: Full-time\nLevel: Mid-Senior\nReporting to: CEO\nAbout Nebuly\nEvery large company is investing in AI agents. Ask what that money has returned, and most can’t tell you.\nNebuly is the ROI platform for AI agents. We show companies which agents create business value, which ones waste budget, and where to invest next.\nGlobal enterprises like Vodafone already work with us, and we just closed a $21M Series A to grow across Europe and the US.\nThe bar\nWe want Nebuly to be the place where the strongest people in enterprise AI come to do their best work. The bar is extremely high, for who we hire and for how we work every day. People here own hard problems, get honest feedback and learn from colleagues who are as good as they are.\nYour job is to protect that bar and keep raising it.\nWhy this role matters\nYou will be our first dedicated People hire, and you will build the",
+      "requirements": [
+        "People"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/nebuly/remote-people-lead-283831",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/nebuly/remote-people-lead-283831",
+      "scan_id": "arbeitnow-remote-people-lead-283831",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-senior-product-manager-agent-too",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Senior Product Manager: Agent Tools",
+      "organization": "Constructor",
+      "location": "Remote",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2293,23 +2343,23 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "<p>&nbsp;</p>\n<p><strong>Mission Brief</strong></p>\n<p><span data-contrast=\"auto\">As a <strong>Senior DevOps Platform Engineer</strong>, you will play a key role in building and evolving the Software Platform capabilities used across Ground Systems. You will enable engineering teams with scalable, secure, and efficient development workflows while continuously improving developer productivity and software delivery.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:360}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">Specifically, this is a hands-on platform engineering role with a strong infrastructure core. Your mission is to own the runtime that Ground Systems software runs on both the on-premise Kubernetes clusters and the cloud services around them and the developer experience of getting software onto it. You wi",
+      "description": "Senior Product Manager, Agent Tools About You\nYou build tools for business users, such as merchandisers or category managers. You have shipped analytics, setup or review tools that people use every day without help from engineers. You know how AI agents make mistakes. You can make simple controls for these mistakes that a non-technical user trusts. You check the numbers before you show them. You write a clear brief quickly, so that a small team can start work. About Us\nConstructor is the next-generation platform for search and discovery in ecommerce, built to explicitly optimize for metrics like revenue, conversion rate, and profit. Our search engine is entirely invented in-house utilizing transformers and generative LLMs, and we use its core and personalization capabilities to power everything from search itself to recommendations to shopping agents. Engineering is by far our largest de",
       "requirements": [
-        "Ground Systems"
+        "Product"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-devops-engineer-parsdorf-bavaria-184110",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-devops-engineer-parsdorf-bavaria-184110",
-      "scan_id": "arbeitnow-senior-devops-engineer-parsdorf-",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-product-manager-agent-tools-munich-394177",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-product-manager-agent-tools-munich-394177",
+      "scan_id": "arbeitnow-senior-product-manager-agent-too",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-application-software-engi",
+      "id": "arbeitnow-duales-studium-wirtschaftsinform",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Application Software Engineer, Data & Analyitcs (f/m/d)",
-      "organization": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
+      "title": "Duales Studium Wirtschaftsinformatik - Data Engineering (m/w/d)",
+      "organization": "SkelTech  GmbH",
+      "location": "Frechen",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2320,23 +2370,24 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "<p><strong>Mission Brief&nbsp;</strong></p>\n<p><span data-contrast=\"auto\">Our Data Platform consolidates structured and unstructured test, flight, and process data from across the company, so that engineering, analysis, and launch teams can make data-driven decisions from one place.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559740&quot;:360}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">As Senior Application Software Engineer on the Data Platform you own the application and frontend architecture and build the web applications that make that data usable: live monitoring of real-time data, exploration of time-series and frequency-domain measurements, and dashboards that hold up at high data rates. You set the direction of our design system, define how high-frequency data is rendered, and own the performance and maintain",
+      "description": "Bei uns verbindest du dein Studium an der FOM Hochschule mit praktischer Erfahrung im Data Engineering. Du arbeitest mit modernen Daten- und Cloud-Technologien, wirkst an realen Kundenprojekten mit und lernst, wie leistungsfähige Daten- und Softwarelösungen entstehen. Aufgaben\nDu steigst mit Python, SQL und Databricks in das Data Engineering ein.\nDu lernst den Umgang mit großen Datenmengen, Datenpipelines und Cloud-Plattformen wie Azure, AWS und Google Cloud kennen.\nDu erhältst Einblicke in die Softwareentwicklung und lernst, Anwendungen strukturiert aufzubauen und wartbaren Code zu schreiben.\nDu arbeitest aktiv an Kundenprojekten mit und übernimmst dabei schrittweise Verantwortung.\nParallel zur praktischen Arbeit studierst du an der FOM Hochschule mit Schwerpunkten in Informatik, Wirtschaft und modernen Technologien.\nErgänzend kannst du eine IHK-Ausbildung zum Fachinformatiker beziehung",
       "requirements": [
-        "Ground Systems"
+        "Data Processing",
+        "Data Engineer"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
-      "scan_id": "arbeitnow-senior-application-software-engi",
+      "url": "https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/duales-studium-wirtschaftsinformatik-data-engineering-frechen-176605",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/skeltech-gmbh/duales-studium-wirtschaftsinformatik-data-engineering-frechen-176605",
+      "scan_id": "arbeitnow-duales-studium-wirtschaftsinform",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-application-portfolio-man",
+      "id": "arbeitnow-senior-manager-reactivation-stra",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Application Portfolio Manager, AI & Data Transformation (f/m/d)",
-      "organization": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
+      "title": "Senior Manager Reactivation Strategy ( all genders)",
+      "organization": "hellofresh",
+      "location": "Berlin, Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2345,25 +2396,25 @@
       "posted_at": "2026-12-24",
       "employment_type": "On-site",
       "tracks": [
-        "Data & Statistics"
+        "Marketing (Non-Sales)"
       ],
-      "description": "<p><strong>Mission Brief&nbsp;</strong></p>\n<p><span data-contrast=\"auto\">Isar Aerospace builds and launches rockets, owning the full value chain from design and production to testing and launch. We are scaling fast: we expect to more than double our team by the end of 2027, while ramping launch cadence and bringing new product categories online.</span><span data-ccp-props=\"{&quot;335559739&quot;:120}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">The AI &amp; Data Transformation team exists to make Isar an AI- and data-first company. We own the digital backbone that lets engineering, production, test and launch move at the speed the mission demands: enterprise systems, the digital thread, data, AI and IT operations across all our sites.</span><span data-ccp-props=\"{&quot;335559739&quot;:120}\">&nbsp;</span></p>\n<p><strong>Your role in our space mission</strong></p>\n<p><span data-contra",
+      "description": "<h2><strong>The role</strong></h2>\n<p><strong><br></strong>Are you passionate about re-engaging customers and driving growth through personalized marketing? As the <strong>Reactivation Strategy Senior Manager</strong>, you will play a critical role in reactivation performance across International Markets. You will bring together customer segmentation, market performance and channel strategy to win back cancelled customers and grow their Customer Lifetime Value (CLV).<br><br>This role goes beyond crafting and optimizing campaigns. You will <strong>help shape the overarching reactivation strategy</strong>, covering customer-centric journeys, the optimal marketing channel mix and finding the right balance between reactivation volume and profitability. You will keep results on track against Business Plan targets, act quickly when gaps appear, and run controlled experiments and lift studies t",
       "requirements": [
-        "AI & Data Transformation"
+        "Marketing"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-application-portfolio-manager-ai-data-transformation-parsdorf-bavaria-491995",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-application-portfolio-manager-ai-data-transformation-parsdorf-bavaria-491995",
-      "scan_id": "arbeitnow-senior-application-portfolio-man",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-reactivation-strategy-all-genders-berlin-berlin-460393",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-reactivation-strategy-all-genders-berlin-berlin-460393",
+      "scan_id": "arbeitnow-senior-manager-reactivation-stra",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-agent-platform-engineer-p",
+      "id": "arbeitnow-director-of-engineering-supply-c",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Agent Platform Engineer (f/m/d)",
-      "organization": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
+      "title": "Director of Engineering, Supply Chain Technology (all genders)",
+      "organization": "hellofresh",
+      "location": "Berlin, Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2372,25 +2423,25 @@
       "posted_at": "2026-12-24",
       "employment_type": "On-site",
       "tracks": [
-        "Data & Statistics"
+        "General Graduate Fit"
       ],
-      "description": "<p><strong>Mission Brief&nbsp;</strong></p>\n<p><span class=\"EOP Selected SCXW91886055 BCX0\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:70,&quot;335559740&quot;:220}\"><span class=\"TextRun SCXW107977271 BCX0\" lang=\"EN-GB\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW107977271 BCX0\">Own the platform that lets AI agents do real work across Isar Aerospace: ship software, operate business tools and connect safely to engineering systems. You will turn a fast-changing tool landscape into a reliable internal product, working with software, hardware, production, IT, Security and Data teams.</span></span><span class=\"EOP Selected SCXW107977271 BCX0\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:70,&quot;335559740&quot;:220}\">&nbsp;</span>&nbsp;</span></p>\n<p><strong>Your role in our space mission</strong></p>\n<ul>\n<li style=\"line-height: 1.5;\"><span data-",
+      "description": "<h3><span style=\"text-decoration: underline;\"><strong>About the role: What's in the Box</strong></span></h3>\n<p>At HelloFresh, procurement plays a critical role in ensuring that we source the right ingredients and materials, at the right quality, cost, and time, to deliver exceptional products to our customers.</p>\n<p>As<strong> Director of Engineering for Supply Chain Technology</strong>, you will lead the engineering organization responsible for building and evolving the technology platforms that power our global procurement capabilities. Your domain will span the end-to-end procurement lifecycle, with a particular focus on <strong>strategic sourcing, supplier collaboration, purchasing, procurement execution, and cost optimization</strong>.</p>\n<p>You will define and execute the technology strategy to transform procurement into a highly automated, intelligent, data-driven, and scalable",
       "requirements": [
-        "AI & Data Transformation"
+        "Tech"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-agent-platform-engineer-parsdorf-bavaria-253324",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-agent-platform-engineer-parsdorf-bavaria-253324",
-      "scan_id": "arbeitnow-senior-agent-platform-engineer-p",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-of-engineering-supply-chain-technology-all-genders-berlin-berlin-216367",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-of-engineering-supply-chain-technology-all-genders-berlin-berlin-216367",
+      "scan_id": "arbeitnow-director-of-engineering-supply-c",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-product-owner-monitoring-softwar",
+      "id": "arbeitnow-director-of-engineering-communic",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Product Owner Monitoring Software (f/m/d)",
-      "organization": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
+      "title": "Director of Engineering, Communications",
+      "organization": "hellofresh",
+      "location": "Berlin, Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2399,43 +2450,15 @@
       "posted_at": "2026-12-24",
       "employment_type": "On-site",
       "tracks": [
-        "Data & Statistics",
-        "Research & M&E"
+        "Marketing (Non-Sales)"
       ],
-      "description": "<p><strong>Mission Brief&nbsp;</strong></p>\n<p><span data-contrast=\"auto\"><span class=\"TextRun SCXW23109809 BCX8\" lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW23109809 BCX8\">Reliable decisions in </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW23109809 BCX8\">test</span><span class=\"NormalTextRun SCXW23109809 BCX8\"> and launch operations depend on data products that engineers and analysts can trust</span><span class=\"NormalTextRun SCXW23109809 BCX8\">. </span><span class=\"NormalTextRun SCXW23109809 BCX8\">As Product Owner for </span><span class=\"NormalTextRun SCXW23109809 BCX8\">the </span><span class=\"NormalTextRun SCXW23109809 BCX8\">m</span><span class=\"NormalTextRun SCXW23109809 BCX8\">onitoring </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW23109809 BCX8\">s</span><span class=\"NormalTextRun ContextualSpell",
+      "description": "<h2 id=\"the-communications-tribe\">The Communications Tribe</h2>\n<p>The Communications Tribe is part of HelloFresh's Growth Alliance. Our mission is to enable a highly personalised, automated CRM communication ecosystem that prioritises user-centric engagement across our owned channels: email, push, SMS, in-app and embedded.</p>\n<p>The problems we are solving:</p>\n<ul>\n<li>How anyone with a good reason to speak to customers can do it safely and in minutes.</li>\n<li>How we make sure every customer gets the right message, at the right moment, through the right channel, so that our communication is truly personal.</li>\n<li>How we move to an autonomous, self-optimising system that continuously learns from every past interaction and gets better with each send.</li>\n<li>How we make sure we can reach our customers in their preferred channels.</li>\n</ul>\n<p>Our vision is to decentralise how Hello",
       "requirements": [
-        "Ground Systems"
+        "Tech"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/product-owner-monitoring-software-parsdorf-bavaria-76441",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/product-owner-monitoring-software-parsdorf-bavaria-76441",
-      "scan_id": "arbeitnow-product-owner-monitoring-softwar",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-product-designer-parsdorf-bavari",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Product Designer (f/m/d)",
-      "organization": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-24",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "<p><strong>Mission Brief&nbsp;</strong></p>\n<p><span data-contrast=\"auto\">Ground Control Systems software platform develops software for engineers and operators working with telemetry, test data, and launch operations. As a Product Designer, you help make these complex systems intuitive, efficient, and reliable. </span></p>\n<p><span data-contrast=\"auto\">As a Product Designer, you own and shape the user experience of software products, from defining workflows and designing interfaces to establishing and maintaining design systems and validating solutions with users. You are also responsible for maintaining product design documentation and supporting design-to-development handoffs. You partner with Product Owners during user research activities to identify user needs and translate requirements into design solutions. You also plan and conduct usability evaluations and monitor the overall us",
-      "requirements": [
-        "Ground Systems"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/product-designer-parsdorf-bavaria-400409",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/product-designer-parsdorf-bavaria-400409",
-      "scan_id": "arbeitnow-product-designer-parsdorf-bavari",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-of-engineering-communications-berlin-berlin-488923",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/hellofresh/director-of-engineering-communications-berlin-berlin-488923",
+      "scan_id": "arbeitnow-director-of-engineering-communic",
       "http_verified": true,
       "live": true
     }
