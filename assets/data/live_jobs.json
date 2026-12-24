@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-23T18:45:59.505717+00:00",
+  "updated_at": "2026-12-23T23:59:14.571676+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
   "counts": {
     "bd_govt": 16,
-    "bd_private": 39,
+    "bd_private": 35,
     "international": 28,
-    "total": 83
+    "total": 79
   },
   "jobs": [
     {
@@ -827,7 +827,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-28",
       "deadline_iso": "2026-12-28",
-      "days_left": 5,
+      "days_left": 4,
       "posted_at": "2026-12-13",
       "vacancies": "5",
       "employment_type": "Intern",
@@ -856,7 +856,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-14",
       "vacancies": "2",
       "employment_type": "FullTime",
@@ -885,7 +885,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-28",
       "deadline_iso": "2026-12-28",
-      "days_left": 5,
+      "days_left": 4,
       "posted_at": "2026-11-28",
       "vacancies": "20",
       "employment_type": "FullTime",
@@ -915,7 +915,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2027-01-15",
       "deadline_iso": "2027-01-15",
-      "days_left": 23,
+      "days_left": 22,
       "posted_at": "2026-12-16",
       "vacancies": "10",
       "employment_type": "FullTime",
@@ -946,7 +946,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2027-01-20",
       "deadline_iso": "2027-01-20",
-      "days_left": 28,
+      "days_left": 27,
       "posted_at": "2026-12-21",
       "vacancies": "20",
       "employment_type": "FullTime",
@@ -976,7 +976,7 @@
       "salary_bdt_est": 45850,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-17",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1008,7 +1008,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-24",
       "deadline_iso": "2026-12-24",
-      "days_left": 1,
+      "days_left": 0,
       "posted_at": "2026-12-07",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1037,7 +1037,7 @@
       "salary_bdt_est": 27720,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-06",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1065,7 +1065,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-05",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1094,7 +1094,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-01",
       "vacancies": "2",
       "employment_type": "FullTime",
@@ -1126,7 +1126,7 @@
       "salary_bdt_est": 185000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-14",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1157,7 +1157,7 @@
       "salary_bdt_est": 30000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-21",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1187,7 +1187,7 @@
       "salary_bdt_est": 200000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-01",
       "vacancies": "1",
       "employment_type": "FullTime",
@@ -1216,7 +1216,7 @@
       "salary_bdt_est": 24000,
       "deadline": "2027-01-18",
       "deadline_iso": "2027-01-18",
-      "days_left": 26,
+      "days_left": 25,
       "posted_at": "2026-12-19",
       "vacancies": "10",
       "employment_type": "FullTime",
@@ -1247,7 +1247,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-07",
       "vacancies": "2",
       "employment_type": "FullTime",
@@ -1275,7 +1275,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-30",
       "deadline_iso": "2026-12-30",
-      "days_left": 7,
+      "days_left": 6,
       "posted_at": "2026-12-23",
       "employment_type": "PROJECT",
       "tracks": [
@@ -1306,7 +1306,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2027-01-02",
       "deadline_iso": "2027-01-02",
-      "days_left": 10,
+      "days_left": 9,
       "posted_at": "2026-12-23",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1337,7 +1337,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2027-01-27",
       "deadline_iso": "2027-01-27",
-      "days_left": 35,
+      "days_left": 34,
       "posted_at": "2026-12-17",
       "employment_type": "CONTRACT",
       "tracks": [
@@ -1369,7 +1369,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-27",
       "deadline_iso": "2026-12-27",
-      "days_left": 4,
+      "days_left": 3,
       "posted_at": "2026-12-17",
       "employment_type": "CONTRACT",
       "tracks": [
@@ -1402,7 +1402,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-26",
       "deadline_iso": "2026-12-26",
-      "days_left": 3,
+      "days_left": 2,
       "posted_at": "2026-12-15",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1434,7 +1434,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-31",
       "deadline_iso": "2026-12-31",
-      "days_left": 8,
+      "days_left": 7,
       "posted_at": "2026-12-15",
       "employment_type": "SERVICE",
       "tracks": [
@@ -1457,102 +1457,6 @@
       "live": true
     },
     {
-      "id": "brac-3230",
-      "category": "BD Private",
-      "source": "BRAC Careers Live API",
-      "title": "Senior Manager, Solution Management; Microfinance Programme",
-      "organization": "BRAC Bangladesh",
-      "location": "BRAC Head Office",
-      "salary": "Negotiable",
-      "salary_bdt_est": 40000,
-      "deadline": "2026-12-23",
-      "deadline_iso": "2026-12-23",
-      "days_left": 0,
-      "posted_at": "2026-12-14",
-      "employment_type": "REGULAR",
-      "tracks": [
-        "Banking & Finance"
-      ],
-      "description": "Responsible for governing solution delivery through strategic leadership, technical oversight, and operational excellence across multidisciplinary engineering and design functions. The role ensures alignment of technology solutions with organizational objectives by establishing governance frameworks, delivery standards, architectural direction, and cross-functional collaboration models. The position drives innovation, quality assurance, resource optimization, and continuous improvement to ensure scalable, secure, and business-aligned solution outcomes across the organization.",
-      "requirements": [
-        "●       Ability to evaluate technical solutions and guide architectural decisions aligned with strategic business objectives and long-term platform sustainability.",
-        "●    Strong capability to govern enterprise solution delivery across multidisciplinary teams and technology domains.",
-        "●    Expertise in managing complex multi-team technology portfolios with projects at different stages of planning",
-        "execution",
-        "and deployment.",
-        "●    Ability to assess architectural risks",
-        "identify dependencies"
-      ],
-      "url": "https://careers.brac.net/jobs/senior-manager-solution-management-microfinance-programme-3230",
-      "apply_url": "https://careers.brac.net/jobs/senior-manager-solution-management-microfinance-programme-3230",
-      "scan_id": "brac-3230",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "brac-3229",
-      "category": "BD Private",
-      "source": "BRAC Careers Live API",
-      "title": "Manager, Solution Specialist; Microfinance Programme",
-      "organization": "BRAC Bangladesh",
-      "location": "BRAC Head Office",
-      "salary": "Negotiable",
-      "salary_bdt_est": 40000,
-      "deadline": "2026-12-23",
-      "deadline_iso": "2026-12-23",
-      "days_left": 0,
-      "posted_at": "2026-12-14",
-      "employment_type": "REGULAR",
-      "tracks": [
-        "Banking & Finance"
-      ],
-      "description": "Responsible for designing and orchestrating scalable full-stack architectures, with a strong understanding of mobile application architecture and system integrations. The role involves translating business requirements into robust technical solutions, leading cross-functional development teams, defining architectural standards and integration patterns, enforcing engineering best practices and ensuring high performance, scalability, security, and maintainability across systems.",
-      "requirements": [
-        "●       Ability to design and implement scalable",
-        "secure high-performance full-stack web and mobile applications that accommodate evolving business requirements.",
-        "●       Advanced hands-on development skills across frontend and backend technologies",
-        "with strong technical decision-making in architecture",
-        "coding",
-        "and technology selection.",
-        "●       Strong technical leadership skills to guide development teams"
-      ],
-      "url": "https://careers.brac.net/jobs/manager-solution-specialist-microfinance-programme-3229",
-      "apply_url": "https://careers.brac.net/jobs/manager-solution-specialist-microfinance-programme-3229",
-      "scan_id": "brac-3229",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "brac-3227",
-      "category": "BD Private",
-      "source": "BRAC Careers Live API",
-      "title": "Junior Sector Specialist, Potato (BRAC Seed and Agro Enterprise)",
-      "organization": "BRAC Bangladesh",
-      "location": "Anywhere in Bangladesh",
-      "salary": "Negotiable",
-      "salary_bdt_est": 40000,
-      "deadline": "2026-12-23",
-      "deadline_iso": "2026-12-23",
-      "days_left": 0,
-      "posted_at": "2026-12-14",
-      "employment_type": "REGULAR",
-      "tracks": [
-        "Research & M&E"
-      ],
-      "description": "Proper utilize production related materials and be save for next year, reduce production cost, manage problematic farmers during production period and finally produce quality seed as per target.",
-      "requirements": [
-        "Disease’s diagnosis. Motivation power to convince farmers",
-        "Report writing",
-        "Preparation action plan",
-        "Good interpersonal communication skill."
-      ],
-      "url": "https://careers.brac.net/jobs/junior-sector-specialist-potato-brac-seed-and-agro-enterprise-3227",
-      "apply_url": "https://careers.brac.net/jobs/junior-sector-specialist-potato-brac-seed-and-agro-enterprise-3227",
-      "scan_id": "brac-3227",
-      "http_verified": true,
-      "live": true
-    },
-    {
       "id": "brac-3226",
       "category": "BD Private",
       "source": "BRAC Careers Live API",
@@ -1563,7 +1467,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-26",
       "deadline_iso": "2026-12-26",
-      "days_left": 3,
+      "days_left": 2,
       "posted_at": "2026-12-14",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1596,7 +1500,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2027-01-02",
       "deadline_iso": "2027-01-02",
-      "days_left": 10,
+      "days_left": 9,
       "posted_at": "2026-12-14",
       "employment_type": "REGULAR",
       "tracks": [
@@ -1629,7 +1533,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-26",
       "deadline_iso": "2026-12-26",
-      "days_left": 3,
+      "days_left": 2,
       "posted_at": "2026-12-14",
       "employment_type": "SERVICE",
       "tracks": [
@@ -1651,35 +1555,6 @@
       "live": true
     },
     {
-      "id": "brac-3220",
-      "category": "BD Private",
-      "source": "BRAC Careers Live API",
-      "title": "Driver ( Aarong Dairy )",
-      "organization": "BRAC Bangladesh",
-      "location": "Gazipur, BDFP Factory, Gazipur Sadar, Gazipur, Dhaka",
-      "salary": "Negotiable",
-      "salary_bdt_est": 40000,
-      "deadline": "2026-12-23",
-      "deadline_iso": "2026-12-23",
-      "days_left": 0,
-      "posted_at": "2026-12-13",
-      "employment_type": "SERVICE",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "To ensure all raw milk collection from different chilling center & distribute finished product in right time & right place for achieving organizational goal.",
-      "requirements": [
-        "Maintain proper speed",
-        "Keeping a safe following distance",
-        "Identifying road signs and exits."
-      ],
-      "url": "https://careers.brac.net/jobs/driver-aarong-dairy-3220",
-      "apply_url": "https://careers.brac.net/jobs/driver-aarong-dairy-3220",
-      "scan_id": "brac-3220",
-      "http_verified": true,
-      "live": true
-    },
-    {
       "id": "brac-3218",
       "category": "BD Private",
       "source": "BRAC Careers Live API",
@@ -1690,7 +1565,7 @@
       "salary_bdt_est": 40000,
       "deadline": "2026-12-26",
       "deadline_iso": "2026-12-26",
-      "days_left": 3,
+      "days_left": 2,
       "posted_at": "2026-12-13",
       "employment_type": "REGULAR",
       "tracks": [
@@ -2346,223 +2221,222 @@
       "live": true
     },
     {
-      "id": "arbeitnow-forward-deployed-robotics-engine",
+      "id": "arbeitnow-senior-product-marketing-manager",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
-      "organization": "Batch Robotics GmbH",
-      "location": "Munich",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-23",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics",
-        "Teaching & Academia"
-      ],
-      "description": "Batch Robotics is revolutionizing how robots operate in factories — not through rigid programming or teaching by human demonstration, but with smart perception and AI intelligence. We are a team of 8 motivated people with 50 years of experience in industry and robotics. Our mission is to make robots smarter and more flexible, enabling batch-size-1 automation for surface treatment economically. Our technology helps factories in Europe to remain competitive with intelligent robotics.\nWe are now looking for a Forward Deployed Robotics Engineer / Application Engineer (m/f/d) with technical excellence and entrepreneurial drive to take full ownership of our physical systems and lower-level control interfaces — and to bring them to life at our customers' factories — mostly in Germany, Austria and Switzerland (DACH) for now, later across Central Europe. Around 60% of your working time you will b",
-      "requirements": [
-        "Automation Engineering"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
-      "scan_id": "arbeitnow-forward-deployed-robotics-engine",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-data-annotation-contributor-eea-",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Data Annotation Contributor - EEA Based",
-      "organization": "Lightly AG",
+      "title": "Senior Product Marketing Manager (f/m/d)",
+      "organization": "SPREAD GmbH",
       "location": "Berlin",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-24",
       "employment_type": "Remote",
+      "tracks": [
+        "Marketing (Non-Sales)"
+      ],
+      "description": "Short Description\nSPREAD builds engineering intelligence for the world's most complex products. Our AI-native platform gives automotive OEMs, defense primes, and industrial manufacturers a single source of product truth so engineering teams can make confident product decisions, fast. We work with companies like Volkswagen, BMW, Mercedes, Bosch, Stadler, and Rheinmetall. Backed by HV Capital, DTCP, La Famiglia / General Catalyst, and Salesforce.\nIn this role, you close the enablement and competitive intelligence gaps that slow enterprise deals worth six digits. You arm account executives for conversations with VP Engineering, program managers, and CTOs who each care about different things, and you do it with battlecards, objection-handling playbooks, and deal-specific positioning, not brand campaigns. As you build credibility, you grow into shaping how SPREAD is positioned and packaged fo",
+      "requirements": [
+        "Remote",
+        "Marketing Manager"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-product-marketing-manager-berlin-306418",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-product-marketing-manager-berlin-306418",
+      "scan_id": "arbeitnow-senior-product-marketing-manager",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-working-student-business-analyst",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Working Student - Business Analyst (m/w/d)",
+      "organization": "Teampicnic",
+      "location": "Düsseldorf, North Rhine-Westphalia",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-24",
+      "employment_type": "On-site",
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection.\nWe are looking for experienced data annotation contributors for an upcoming project involving confidential image datasets and strict security requirements.\nWe are particularly interested in contributors who would be available for an initial pilot and potentially longer-term collaboration.\nThis is a fully remote part-time contractor role with flexible hours. Preferred profile\nPrevious experience in image annotation and computer vision projects.\nFamiliarity with professional annotation platforms.\nStrong attention to detail and ability to follow detailed guidelines consistently.\nComfortable working independently and incorporating QA feedback.",
+      "description": "<h2>Kurz und knapp<strong>&nbsp;</strong></h2>\n<p>Als Business Analyst Werkstudent:in bei Picnic bist du an vorderster Front der Innovation und stellst dich komplexen Herausforderungen mit bahnbrechenden Lösungen. Diese Rolle dreht sich um Innovation – du analysierst Daten, deckst Wachstumspotenziale auf und entwickelst strategische Lösungen, die unser Geschäftsmodell vorantreiben, Grenzen verschieben und das Einkaufserlebnis neu denken. Du wirst Teil eines dynamischen und kooperativen Teams in einem schnelllebigen, innovativen Umfeld.&nbsp;</p>\n<h2>Das erwartet dich</h2>\n<ul>\n<li>\n<p><strong>Von Daten zu Business-Insights</strong>: Arbeite an echten Business Cases, analysiere datenbasierte Fragestellungen und gestalte unser Geschäftsmodell aktiv mit. Bereit, echten Impact zu schaffen?</p>\n</li>\n<li>\n<p><strong>Ermögliche</strong>: Erreiche operative Exzellenz, indem du Herausforderungen",
       "requirements": [
-        "Remote",
-        "Data Processing",
-        "Data Engineer"
+        "Students"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
-      "scan_id": "arbeitnow-data-annotation-contributor-eea-",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/working-student-business-analyst-dusseldorf-north-rhine-westphalia-145815",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/teampicnic/working-student-business-analyst-dusseldorf-north-rhine-westphalia-145815",
+      "scan_id": "arbeitnow-working-student-business-analyst",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-junior-software-engineer-berlin-",
+      "id": "arbeitnow-supply-chain-analytics-business-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "(Junior) Software Engineer (m/w/d)",
-      "organization": "PflegeHelfer24 GmbH",
-      "location": "Berlin",
+      "title": "Supply Chain & Analytics Business Lead (m/w/d)",
+      "organization": "Teampicnic",
+      "location": "Düsseldorf, North Rhine-Westphalia",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-24",
       "employment_type": "On-site",
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "Competitive Salary + Equity · Berlin-Charlottenburg · 100 % vor Ort, kein Remote\nWir sind aktuell sechs Entwickler. Bei uns gibt es keine Tickets und keine Meetings . Den gesamten Code schreiben AI-Agenten.\nWas ist dein Job?\nDu findest selbst heraus, was wir bauen sollten. Dafür sprichst mit Kunden, lässt dir zeigen, wie sie arbeiten, und fragst so lange nach, bis du das Problem verstanden hast. Du entscheidest, wie du es löst, und bringst die Lösung selbst live. Du bist auch für den Code verantwortlich, den die AI schreibt. Wenn etwas nicht stimmt, steigst du so tief ein, bis du genau weißt, warum. Du entwickelst unser internes Agent Management System weiter. Was wir bauen\nMit PflegeHelfer24 helfen wir Familien, die Pflege zu Hause zu organisieren. Mit Aldor (aldor.ai) bauen wir das Betriebssystem für soziale Dienste. Wir fangen in Deutschland an.\nDu skalierst beide Produkte und entwick",
+      "description": "<p><em>Only about 1% of our applicants end up in the offer stage. To increase your chances, give yourself a competitive edge and come fully prepared!</em></p>\n<h2>In a nutshell</h2>\n<p>As we are building the best milkman on earth, we are looking for sharp minds that can help us further shape Picnic as we expand across Europe. We are looking for experienced hires with a background in top strategy consulting, private equity, investment banking, e-commerce or commercial roles, that can tackle challenges and growth opportunities at Picnic.</p>\n<h2><strong>Tricks of the trade</strong></h2>\n<ul>\n<li><strong>Lead with ambition</strong>: Bring your relentless determination, creativity, and grit. Take the driver’s seat and redefine the grocery shopping experience for millions. You will be expected to think independently, move fast, and deliver results.</li>\n<li><strong>Steep learning curve</stron",
       "requirements": [
-        "Software Development"
+        "Analytics"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/pflegehelfer24-gmbh/junior-software-engineer-berlin-465641",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/pflegehelfer24-gmbh/junior-software-engineer-berlin-465641",
-      "scan_id": "arbeitnow-junior-software-engineer-berlin-",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/supply-chain-analytics-business-lead-dusseldorf-north-rhine-westphalia-99345",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/teampicnic/supply-chain-analytics-business-lead-dusseldorf-north-rhine-westphalia-99345",
+      "scan_id": "arbeitnow-supply-chain-analytics-business-",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-kaufmannischer-leiterin-general-",
+      "id": "arbeitnow-supply-chain-analytics-business-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Kaufmännische:r Leiter:in / General Manager (m/w/d) Deutschland",
-      "organization": "Lovebetter Gesellschaft für männliche Sexualität mbH",
-      "location": "Berlin",
+      "title": "Supply Chain & Analytics Business Lead (m/w/d)",
+      "organization": "Teampicnic",
+      "location": "Hamburg, Hamburg",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-24",
       "employment_type": "On-site",
       "tracks": [
-        "Marketing (Non-Sales)"
+        "General Graduate Fit"
       ],
-      "description": "Jobbeschreibung\nAls Kaufmännische:r Leiter:in / General Manager Deutschland verantwortest du das Wachstum unseres High-Ticket-Geschäfts: Du treibst den Vertrieb unserer Programme voran und baust gemeinsam mit unserem CMO die Marketingkanäle auf, die uns qualifizierte Leads bringen. Tausende Männer haben bei Lovebetter Hilfe bei Erektionsproblemen oder vorzeitigem Samenerguss gesucht und mit unserem Online-Programm und unseren Coachings an sich gearbeitet. Über dieses Thema sprichst du respektvoll und ohne Scheu. Unsere Programme verkaufen wir über Content auf YouTube, Instagram und TikTok, über Funnels und ein Sales-Team aus Settern und Closern. Du reportest direkt an Sebastian (COO), arbeitest eng mit Gavin (CEO & Founder) und Philipp (CMO) zusammen und führst vier Heads (Sales, Marketing, Fulfillment & Customer Retention sowie Business Development) mit einem Team von rund 20 Mitarbeite",
+      "description": "<p><em>Only about 1% of our applicants end up in the offer stage. To increase your chances, give yourself a competitive edge and come fully prepared!</em></p>\n<h2>In a nutshell</h2>\n<p>As we are building the best milkman on earth, we are looking for sharp minds that can help us further shape Picnic as we expand across Europe. We are looking for experienced hires with a background in top strategy consulting, private equity, investment banking, e-commerce or commercial roles, that can tackle challenges and growth opportunities at Picnic.</p>\n<h2><strong>Tricks of the trade</strong></h2>\n<ul>\n<li><strong>Lead with ambition</strong>: Bring your relentless determination, creativity, and grit. Take the driver’s seat and redefine the grocery shopping experience for millions. You will be expected to think independently, move fast, and deliver results.</li>\n<li><strong>Steep learning curve</stron",
       "requirements": [
-        "Directors",
-        "Chief Executives"
+        "Analytics"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/kaufmannischer-leiterin-general-manager-deutschland-berlin-461797",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/kaufmannischer-leiterin-general-manager-deutschland-berlin-461797",
-      "scan_id": "arbeitnow-kaufmannischer-leiterin-general-",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/supply-chain-analytics-business-lead-hamburg-hamburg-6415",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/teampicnic/supply-chain-analytics-business-lead-hamburg-hamburg-6415",
+      "scan_id": "arbeitnow-supply-chain-analytics-business-",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-consultant-sepa-payments-",
+      "id": "arbeitnow-teamleiter-mechanik-kfz-meister-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "(Senior) Consultant* - SEPA-Payments",
-      "organization": "capco",
+      "title": "Teamleiter Mechanik / KFZ Meister (m/w/d)",
+      "organization": "Auto1Group",
       "location": "",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-24",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "<p>&nbsp;</p>\n<div class=\"section company-description \">\n<h2 class=\"section-title\">Unternehmensbeschreibung</h2>\n<div class=\"job-subsection \">\n<div class=\"job-subsection__content\">\n<p>Diese Abteilung verantwortet und sichert die Top-Qualität unseres Autohero-Bestands. Wir als Autohero, der innovative Online Shop für geprüfte Gebrauchtwagen, sind Teil der AUTO1 Group, Europas führender Plattform für den Automobilhandel. Unsere innovative Plattform ermöglicht es Kunden bequem, sicher und transparent hochwertige Gebrauchtwagen online zu kaufen.</p>\n</div>\n</div>\n<div class=\"job-subsection job-subsection--collapsed\">\n<p><u><strong>Unser Angebot:</strong></u></p>\n<div class=\"job-subsection__content\">\n<ul>\n<li>Du erhältst eine Prepaid-MasterCard, die jeden Monat mit <strong>50€ </strong>aufgeladen wird</li>\n<li>Deine Zeit und dein Engagement sind uns wichtig, deshalb werden alle geleisteten Ar",
+      "requirements": [
+        "Production"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/teamleiter-mechanik-kfz-meister-433955",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/teamleiter-mechanik-kfz-meister-433955",
+      "scan_id": "arbeitnow-teamleiter-mechanik-kfz-meister-",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-kfz-meister-als-teamleiter-fahrz",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "KFZ-Meister als Teamleiter Fahrzeugtechnik (m/w/d)",
+      "organization": "Auto1Group",
+      "location": "",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-24",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
+      ],
+      "description": "<p>&nbsp;</p>\n<div class=\"section company-description \">\n<h2 class=\"section-title\">Unternehmensbeschreibung</h2>\n<div class=\"job-subsection \">\n<div class=\"job-subsection__content\">\n<p>Diese Abteilung verantwortet und sichert die Top-Qualität unseres Autohero-Bestands. Wir als Autohero, der innovative Online Shop für geprüfte Gebrauchtwagen, sind Teil der AUTO1 Group, Europas führender Plattform für den Automobilhandel. Unsere innovative Plattform ermöglicht es Kunden bequem, sicher und transparent hochwertige Gebrauchtwagen online zu kaufen.</p>\n</div>\n</div>\n<div class=\"job-subsection job-subsection--collapsed\">\n<p><u><strong>Unser Angebot:</strong></u></p>\n<div class=\"job-subsection__content\">\n<ul>\n<li>Du erhältst eine Prepaid-MasterCard, die jeden Monat mit <strong>50€ </strong>aufgeladen wird</li>\n<li>Deine Zeit und dein Engagement sind uns wichtig, deshalb werden alle geleisteten Ar",
+      "requirements": [
+        "Production"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/kfz-meister-als-teamleiter-fahrzeugtechnik-365077",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/kfz-meister-als-teamleiter-fahrzeugtechnik-365077",
+      "scan_id": "arbeitnow-kfz-meister-als-teamleiter-fahrz",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-software-engineer-database-berli",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Software Engineer - Database",
+      "organization": "Motherduck",
+      "location": "Berlin",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-24",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "About MotherDuck\nAt MotherDuck, we are building the AI data team for every company. Our serverless analytics platform gives every person, dashboard, and AI agent its own isolated compute that spins up in milliseconds. Humans and agents use MotherDuck to bring in data, ask questions, and build data apps and visualizations, without the overhead of a traditional warehouse. Under the hood is DuckDB, the fastest-growing query engine on the planet, and our customers range from AI-native companies to teams shipping customer-facing analytics. We're a thoughtful, flexible and delightfully unorthodox flock of data industry veterans and builders who take ownership in shaping what data work looks like in the agentic era.\nWhat you will do\nThe Database team is the bridge between DuckDB and the cloud. We own the core server and client extension logic that lets DuckDB run seamlessly, whether it's local ",
+      "requirements": [
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/motherduck/software-engineer-database-berlin-334240",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/motherduck/software-engineer-database-berlin-334240",
+      "scan_id": "arbeitnow-software-engineer-database-berli",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-business-development-representat",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Business Development Representative",
+      "organization": "Finto",
+      "location": "Finto HQ, Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-24",
       "employment_type": "On-site",
       "tracks": [
         "Banking & Finance",
         "Data & Statistics"
       ],
-      "description": "<p></p>\n<p data-pm-slice=\"1 1 []\">Standort: Frankfurt, Düsseldorf, Berlin, München (Hybrid) | <strong><em>Practice Area</em></strong>: Banking &amp; Payments | Anstellungsart: Unbefristet</p>\n<p><strong>Gestalte mit uns die Zukunft des Zahlungsverkehrs – von SEPA-Prozessen und ISO-20022-Nachrichten bis hin zu modernen, AI-gestützten Arbeitsweisen.</strong></p>\n<p><strong>Die Rolle</strong></p>\n<p>Als (Senior) Consultant* – SEPA Payments begleitest Du anspruchsvolle Beratungsprojekte im Zahlungsverkehr und unterstützt unsere Kunden entlang des gesamten Projektzyklus – von der Business Analyse und Fachkonzeption über das Testing bis hin zur Implementierung. Dabei bringst Du Deine Payments-Expertise ein und <strong>nutzt geeignete, freigegebene AI-Tools und AI-gestützte Workflows, um Analysen, Qualität und Produktivität zu verbessern – stets mit menschlicher Beurteilung und unter Berücksich",
+      "description": "About Finto\nFinto is on a mission to reinvent how enterprises run their finance operations. Our AI agents take over the manual work in finance departments. We started with invoice-to-pay, where our first customers process more than 80% of their invoices without anyone touching them. From there, we are moving into purchase order matching, tax, controlling and fixed assets. Backed by Y Combinator, Gradient and Lightspeed, we’re building the AI infrastructure of enterprise finance.\nAbout the role\nWe are looking for a Business Development Representative who loves talking to people and wants to learn fast. You are the first person at Finto that CFOs and finance leaders speak to. You listen, find out what is really holding their company back, and decide with them whether we can help.\nYou’ll learn how to talk to a CFO, how large companies make decisions, and how to sell a new technology in a co",
       "requirements": [
-        "Business Consulting"
+        "Go-To-Market"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-sepa-payments-147017",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-sepa-payments-147017",
-      "scan_id": "arbeitnow-senior-consultant-sepa-payments-",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-consultant-manager-insura",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior Consultant*/ Manager* - Insurance (m/w/d)",
-      "organization": "capco",
-      "location": "",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-23",
-      "employment_type": "On-site",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "<p><strong>Location: Frankfurt (Hybrid) | Practice Area: Insurance | Type: Permanent</strong></p>\n<p><strong>Gestalte mit uns die Zukunft der Versicherungsbranche – von neuen Geschäftsmodellen und digitalen Prozessen bis hin zu modernen, AI-gestützten Arbeitsweisen.</strong></p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>Deine Rolle</strong></p>\n<p>Als <strong>Senior Consultant*/ Manager* - Insurance (m/w/d)</strong> gestaltest Du gemeinsam mit uns die digitale Transformation führender Versicherungsunternehmen. Du unterstützt unsere Kunden dabei, ihre Prozesse und IT-Systeme weiterzuentwickeln und zukunftsfähig aufzustellen.</p>\n<p>Dabei gestaltest Du interessante Transformationsprojekte von der Strategie und Konzeption bis hin zur Umsetzung und verbindest fachliches Versicherungswissen mit technologischen Entwicklungen und neuen Markttrends. Hierfür bringst Du Dein fachliches Wissen, Dei",
-      "requirements": [
-        "Business Consulting"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-manager-insurance-477175",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-manager-insurance-477175",
-      "scan_id": "arbeitnow-senior-consultant-manager-insura",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-data-scientist-munich-459",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Senior Data Scientist",
-      "organization": "Omegga",
-      "location": "Munich",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-23",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "What We’re Building Towards\nAt Omegga, we're on a mission to reinvent how AI and spectroscopy can drive positive change for animals, people and the planet. We started with a clear objective: eliminate chick culling on a global scale through early, non-invasive detection. This outdated practice still impacts billions of lives, and we're here to change that. We're not building for the niche, we're building for the global standard.\nToday, our systems are already in use, and the focus is on scaling performance, robustness, and deployment across an international customer base. For us, scaling means more than growth. It means changing an industry for the better.\nWe are looking for people who take ownership, think in systems, and want to help turn a working product into the industry benchmark. If that sounds like you, we'd love to hear from you.\nWhat We Are Looking For\nWe are looking for a Seni",
-      "requirements": [
-        "Engineering"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/omegga/senior-data-scientist-munich-459451",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/omegga/senior-data-scientist-munich-459451",
-      "scan_id": "arbeitnow-senior-data-scientist-munich-459",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-projektmanagerin-onboardi",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "(Senior) Projektmanager:in Onboarding & Integration (m/w/d)",
-      "organization": "Ralph",
-      "location": "Berlin HQ",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-23",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "Ralph baut das Operating System für Wohnimmobilien. Der Markt ist riesig, und er läuft noch größtenteils auf Aktenordnern, Outlook und USB-Sticks. Wir sind der erste AI Property Manager, der auf einem eigenen Operating System läuft, und betreiben Gebäude damit End-to-End. Ralph OS automatisiert Zahlungen, Buchhaltung, Compliance und Kommunikation. AI-Agenten bereiten die Arbeit vor, und unser Team gibt sie frei. Die Hausverwaltung ist unser Einstieg. Das Ziel ist die neue Infrastruktur für die ganze Kategorie, mit Fintech, Versicherung und Finanzierung auf derselben Plattform. Heute verwalten wir über 10.000 Wohneinheiten und wachsen schnell, organisch und durch Zukäufe. Verantwortung bekommst du bei uns früh, und was du baust, nutzen wir direkt im Alltag. Deine Rolle\nMit unserem Wachstum kommen laufend neue Objekte zu Ralph. Du begleitest sie als Projektmanager:in von der Übergabe bis z",
-      "requirements": [
-        "Operations"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/ralph/senior-projektmanagerin-onboarding-integration-berlin-181363",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/ralph/senior-projektmanagerin-onboarding-integration-berlin-181363",
-      "scan_id": "arbeitnow-senior-projektmanagerin-onboardi",
+      "url": "https://www.arbeitnow.com/jobs/companies/finto/business-development-representative-munich-112669",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/finto/business-development-representative-munich-112669",
+      "scan_id": "arbeitnow-business-development-representat",
       "http_verified": true,
       "live": true
     }
