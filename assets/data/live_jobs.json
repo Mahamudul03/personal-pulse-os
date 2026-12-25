@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:56:35.610930+00:00",
+  "updated_at": "2026-12-25T15:30:23.645739+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
@@ -422,37 +422,6 @@
       "live": true
     },
     {
-      "id": "teletalk-15650",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Stenographer-Cum-Computer Operator (সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর)",
-      "organization": "Anti-Corruption Commission(ACC)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2026-12-31",
-      "deadline_iso": "2026-12-31",
-      "days_left": 6,
-      "posted_at": "2026-12-09",
-      "vacancies": "03",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15650).\nOrganization: Anti-Corruption Commission(ACC) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No:  04.01.0000.104.99.009.26.50117. Apply via: https://acc.teletalk.com.bd/acc_2026/.\nCommission comprises of one Chairman and two Commissioners. Presently, Ex Sr. Secretary of the Government Mr. Mohammad Moinuddin Abdullah holds the post of the Chairman while the two Commissioners are Ex Distrct Judge Mr Md Jahurul Haque and Ex Senior Secretary to the Government Dr Md Mozammel Haque Khan. The chairman presides over all the meetings",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 03",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15650",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1796696535477.pdf",
-      "apply_url": "https://acc.teletalk.com.bd/acc_2026/",
-      "scan_id": "teletalk-15650",
-      "http_verified": true,
-      "live": true
-    },
-    {
       "id": "teletalk-15651",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
@@ -480,6 +449,37 @@
       "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1796696600556.pdf",
       "apply_url": "https://acc.teletalk.com.bd/acc_2026/",
       "scan_id": "teletalk-15651",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "teletalk-15650",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Stenographer-Cum-Computer Operator (সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর)",
+      "organization": "Anti-Corruption Commission(ACC)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2026-12-31",
+      "deadline_iso": "2026-12-31",
+      "days_left": 6,
+      "posted_at": "2026-12-09",
+      "vacancies": "03",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15650).\nOrganization: Anti-Corruption Commission(ACC) | Vacancies: 03 | Age: 18-32.\nMemo / Circular No:  04.01.0000.104.99.009.26.50117. Apply via: https://acc.teletalk.com.bd/acc_2026/.\nCommission comprises of one Chairman and two Commissioners. Presently, Ex Sr. Secretary of the Government Mr. Mohammad Moinuddin Abdullah holds the post of the Chairman while the two Commissioners are Ex Distrct Judge Mr Md Jahurul Haque and Ex Senior Secretary to the Government Dr Md Mozammel Haque Khan. The chairman presides over all the meetings",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 03",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/544?jobId=15650",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1796696535477.pdf",
+      "apply_url": "https://acc.teletalk.com.bd/acc_2026/",
+      "scan_id": "teletalk-15650",
       "http_verified": true,
       "live": true
     },
@@ -2247,12 +2247,12 @@
       "live": true
     },
     {
-      "id": "arbeitnow-senior-enterprise-account-execut",
+      "id": "arbeitnow-forward-deployed-engineer-munich",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Enterprise Account Executive",
-      "organization": "Coveoen",
-      "location": "",
+      "title": "Forward Deployed Engineer",
+      "organization": "Tacto",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2261,81 +2261,25 @@
       "posted_at": "2026-12-25",
       "employment_type": "On-site",
       "tracks": [
-        "Banking & Finance"
-      ],
-      "description": "<h2><strong>Turn enterprise ambition into measurable impact with AI</strong></h2>\n<p>What if your next enterprise deal could transform how a leading organization in the DACH market connects with its customers? As a Senior Enterprise Account Executive on Coveo’s EMEA team, you’ll bring our AI-powered solutions to enterprise organizations across Germany, Austria and Switzerland, turning ambitious business priorities into measurable outcomes.</p>\n<p>You’ll own complex enterprise sales cycles from prospecting through close, combining your knowledge of the DACH market, consultative selling skills and a strong partner ecosystem to build trusted relationships and create long-term customer value.</p>\n<p><strong>As one of our Senior Enterprise Account Executives, you will:</strong></p>\n<ul>\n<li>Build and execute strategic account plans for enterprise organizations across the DACH market, identify",
-      "requirements": [
-        "Enterprise & Commercial Sales"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/coveoen/senior-enterprise-account-executive-375163",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/coveoen/senior-enterprise-account-executive-375163",
-      "scan_id": "arbeitnow-senior-enterprise-account-execut",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-senior-developer-battery-electro",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "(Senior) Developer – Battery Electrochemistry   (all genders)",
-      "organization": "Engcmbluenergyag",
-      "location": "Alzenau, Bavaria",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-25",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics",
-        "Marketing (Non-Sales)"
-      ],
-      "description": "<div class=\"content-intro\"><h2><strong><span data-contrast=\"auto\">Energy Storage – Inspired by Nature, Built for Scale.</span></strong><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></h2>\n<p><span data-contrast=\"auto\">CMBLU Energy is a global deep tech company developing energy storage purpose-built for 10+ hours with its patented SolidFlow battery energy storage system.&nbsp;</span></p>\n<h4><strong><span data-contrast=\"auto\">Long-duration energy storage infrastructure for a world that never stops. </span></strong><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335551550&quot;:6,&quot;335551620&quot;:6,&quot;335559738&quot;:240,&quot;335559739&quot;:240,&quot;335559740&quot;:278}\">&nbsp;</span></h4>\n<p><span data-contrast=\"auto\">Safe by design and without lithium or vanadium, SolidFlow combines independent scaling of power and capacity with h",
-      "requirements": [
-        "Cell Integration"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/engcmbluenergyag/senior-developer-battery-electrochemistry-all-genders-alzenau-bavaria-171472",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/engcmbluenergyag/senior-developer-battery-electrochemistry-all-genders-alzenau-bavaria-171472",
-      "scan_id": "arbeitnow-senior-developer-battery-electro",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-gtm-systems-architect-berlin-299",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "GTM Systems Architect",
-      "organization": "Taktile",
-      "location": "Berlin Office",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-25",
-      "employment_type": "On-site",
-      "tracks": [
-        "Banking & Finance",
         "Data & Statistics"
       ],
-      "description": "About Taktile\nTaktile is the Agentic Decision Platform for banking and insurance. Our platform combines data, rules, AI agents, and human expertise to enable banks and insurers to constantly improve business and consumer underwriting, customer onboarding, and claims management. Over 200 banks and insurers use Taktile to onboard more qualified customers, lend to the right businesses, and settle claims faster. Our team of forward-deployed engineers enables risk, operations, and technical teams to implement, test, and refine every decision while staying in control.\nTaktile is backed by leading investors including Goldman Sachs, Index Ventures, Tiger Global, Balderton Capital, and Y Combinator.\nAbout the Role\nOur go-to-market team is growing quickly and depends on systems and data people can trust. We're looking for a GTM Systems Architect to build and scale the systems behind our pipeline: ",
+      "description": "Your Impact\nProcurement is over 50% of revenue for industrial companies and their biggest lever for profitability. The hard part isn't the software. Every customer's reality is different: a different ERP, a different data model, decades of undocumented process. Generic platforms stall exactly there, and that's where most enterprise AI value quietly dies.\nAt Tacto, the people who close that gap are Builders who work at the customer edge. You sit inside the customer's environment, build in their production data, and turn what you learn there into product. More than 300 industrial companies already run on Tacto, and every new one teaches us something the platform should do on its own.\nYour Tasks\nProve it with their data. Show a prospect or customer what Tacto finds in their own spend, suppliers and parts, fast enough that the value is obvious.\nBuild in customer environments. Data pipelines,",
       "requirements": [
-        "Business Operations & Strategy"
+        "Product & Technology"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/taktile/gtm-systems-architect-berlin-299788",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/taktile/gtm-systems-architect-berlin-299788",
-      "scan_id": "arbeitnow-gtm-systems-architect-berlin-299",
+      "url": "https://www.arbeitnow.com/jobs/companies/tacto/forward-deployed-engineer-munich-481751",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/tacto/forward-deployed-engineer-munich-481751",
+      "scan_id": "arbeitnow-forward-deployed-engineer-munich",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-initiativ-bewerbung-talent-pool-",
+      "id": "arbeitnow-customer-success-support-manager",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Initiativ Bewerbung | Talent Pool - Account Manager:in Landwirtschaft (all genders)",
-      "organization": "Klim",
-      "location": "Berlin, Germany",
+      "title": "Customer Success & Support Manager | Full Time (m/w/d)",
+      "organization": "CONROO GmbH",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2344,79 +2288,80 @@
       "posted_at": "2026-12-25",
       "employment_type": "On-site",
       "tracks": [
-        "Banking & Finance"
+        "Data & Statistics"
       ],
-      "description": "At Klim, we work with farmers and food companies to scale regenerative agriculture. We’re a Berlin-based AgriTech startup helping farmers restore soil health, support biodiversity and capture carbon, while earning fair compensation for their work through our platform.\nBacked by $22 million in Series A funding, we’re expanding internationally. We partner with food industry leaders such as Nestlé and Kaufland to help them reduce supply chain emissions while improving resilience and profitability. Since 2020, we’ve partnered with 4,000 farmers managing 800,000 hectares, around 5% of Germany’s agricultural land. Today, we’re Europe’s leading provider of Scope 3 solutions.\nHow our talent pool works\nAs we take on new supply chain projects in arable, dairy and livestock farming, we want to get to know people with hands-on farming experience who want to make a tangible climate impact.\nWe review ",
+      "description": "Who Are We?\n🚧 Picture logistics that run like clockwork – fast, smart, and seamless.\nAutonomous logistics does not start with self-driving trucks. It starts with CONROO.\nAt CONROO, we are building an intelligent infrastructure that drives terminals and depots towards autonomy by connecting truck drivers, terminals, and depots through continuous data flows. We replace manual and paper-based processes with real-time, data-driven workflows, turning chaos into connected systems and making truck handling fully digital.\nEvery step we automate today lays the foundation for terminals and depots to operate autonomously tomorrow.\nWe are CONROO and we are driving logistics to autonomy.\n💼 About This Role\nAs our Customer Success & Support Manager, you are the growth engine for our customers. You spot what they need next, win them over to new features and take each rollout all the way to daily use. Th",
       "requirements": [
-        "Commercial & Sales"
+        "Customer Service"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/klim/initiativ-bewerbung-talent-pool-account-managerin-landwirtschaft-all-genders-berlin-427450",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/klim/initiativ-bewerbung-talent-pool-account-managerin-landwirtschaft-all-genders-berlin-427450",
-      "scan_id": "arbeitnow-initiativ-bewerbung-talent-pool-",
+      "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/customer-success-support-manager-full-time-munich-217492",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/customer-success-support-manager-full-time-munich-217492",
+      "scan_id": "arbeitnow-customer-success-support-manager",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-remote-junior-campaign-manager-i",
+      "id": "arbeitnow-founder-in-residence-build-your-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Junior Campaign Manager, Influencer Marketing, CPG (Freelance, German Based)",
-      "organization": "Kyra",
-      "location": "Remote",
+      "title": "Founder in Residence (m/w/d): Build your own business inside scaile",
+      "organization": "SCAILE TECHNOLOGIES GmbH",
+      "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
       "deadline_iso": "",
       "days_left": null,
       "posted_at": "2026-12-25",
-      "employment_type": "Remote",
-      "tracks": [
-        "Marketing (Non-Sales)"
-      ],
-      "description": "About Kyra\nKyra is an enterprise influencer marketing platform working with brands like SharkNinja, Coach, H&M, Ray-Ban, and Converse. Our platform manages the full lifecycle — creator discovery, campaign management, content review, payments, analytics, and AI-powered intelligence across TikTok, Instagram, and YouTube.\n🇩🇪⚡ Campaign Manager, Germany: Creator Marketing at Scale ⚡🇩🇪\nLove finding a creator before everyone else does? Know the German creator scene inside out? Can you brief a creator in German and update a client in English, before your coffee goes cold? ☕\nThen let's talk. 👇\n📋 Role Details\n💼 Contract: Freelance (up to 12 months)\n📍 Location: Germany, fully remote 🏡\n🕘 Hours: Central European Time (CET)\n🗣️ Languages: Fluent German and English. This is essential.\n🔥 Why this role?\nWe're looking for a brilliant Campaign Manager who lives and breathes the creator economy and knows the",
-      "requirements": [
-        "Campaigns"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/kyra/remote-junior-campaign-manager-influencer-marketing-cpg-freelance-german-based-100307",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/kyra/remote-junior-campaign-manager-influencer-marketing-cpg-freelance-german-based-100307",
-      "scan_id": "arbeitnow-remote-junior-campaign-manager-i",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-remote-endear-product-manager-22",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Endear - Product Manager",
-      "organization": "Eleve Talent",
-      "location": "Remote",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-25",
-      "employment_type": "Remote",
+      "employment_type": "On-site",
       "tracks": [
         "General Graduate Fit"
       ],
-      "description": "Our Story\nAt Endear, we’re building the first modern CRM for retail teams, starting with the frontline.\nOur software helps retail teams build stronger customer relationships through thoughtful, intuitive technology. From clienteling and customer capture to appointments and in-store experiences, Endear gives brands the tools they need to create more personal interactions and drive measurable growth.\nWe work with brands like Gorjana, Reformation, and Alo Yoga, and we’re continuing to evolve Endear into an increasingly AI-first product built around how modern retail teams actually work.\nPosition Overview\nWe're looking for a Product Manager to help shape and deliver the next generation of Endear's platform.\nYou'll take ownership of product decisions, priorities, and outcomes, working closely with Design, Engineering, and cross-functional stakeholders to turn customer needs and business oppor",
+      "description": "Über die Rolle\nDu willst gründen, aber nicht bei null anfangen? Bei uns baust du in sechs Monaten ein neues Geschäftsfeld auf. Du sprichst mit Kunden, entwickelst das Angebot und verkaufst es selbst. Wenn es funktioniert, leitest du es.\nDu bekommst dafür Gehalt, eine Beteiligung am Erfolg, unsere Technologie und Zugang zu Axel Springer als Partner. About scaile\nImmer mehr Menschen fragen ChatGPT, Gemini oder Google AI Overviews, bevor sie etwas kaufen. scaile sorgt dafür, dass Unternehmen in diesen Antworten vorkommen und richtig dargestellt werden. Wir messen, was die KI über eine Marke sagt, finden heraus, woran das liegt, und erstellen die Inhalte, die es verbessern.\nMit uns arbeiten Axel Springer, BILD Reisen, Beurer, DVAG, Unicredit und rund 70 weitere Unternehmen. Wir forschen mit der TU München und sind ein Team von über 15 Leuten.\nDer Markt entsteht gerade erst. Wir sehen viel me",
       "requirements": [
-        "Endear"
+        "Directors",
+        "Chief Executives"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-endear-product-manager-222971",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-endear-product-manager-222971",
-      "scan_id": "arbeitnow-remote-endear-product-manager-22",
+      "url": "https://www.arbeitnow.com/jobs/companies/scaile-technologies-gmbh/founder-in-residence-build-your-own-business-inside-scaile-munich-132880",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/scaile-technologies-gmbh/founder-in-residence-build-your-own-business-inside-scaile-munich-132880",
+      "scan_id": "arbeitnow-founder-in-residence-build-your-",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-senior-machine-learning-engineer",
+      "id": "arbeitnow-social-media-managerin-cologne-1",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Senior Machine Learning Engineer (m/f/d)",
-      "organization": "Quantum-Systems GmbH",
-      "location": "Gilching, Bayern, Germany",
+      "title": "Social Media - Manager:in",
+      "organization": "AirTaxi Express AG",
+      "location": "Cologne",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-25",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Über AirTaxi Express AG\nDie AirTaxi Express AG befördert Gäste mit Luftfahrzeugen innerhalb der Europäischen Union mit dem Ziel, Fliegen zum Taxipreis zu ermöglichen. Ihre Aufgaben im Bereich Social Media\nSie verantworten den Ausbau unserer Präsenz auf den sozialen Kanälen und setzen unsere Mission in sichtbare Inhalte um. Dabei übernehmen Sie diese Tätigkeiten:\nPlanung, Erstellung und Veröffentlichung von Social-Media-Inhalten für unser Unternehmen.\nKonzeption zielgruppengerechter Kampagnen zur Bekanntheitssteigerung unserer Flugtaxi-Angebote.\nBetreuung und Bespielung unserer Plattformen zur direkten Interaktion mit unseren Gästen und Interessierten.\nErstellung (Filmen, Schneiden, Editieren von Videos & Reels) Das erwartet Sie bei uns\nSie starten in einem unbefristeten Arbeitsverhältnis mit 40 Wochenstunden und einer sechsmonatigen Probezeit. Ihnen stehen 24 Urlaubstage pro Jahr zur Ver",
+      "requirements": [
+        "Social Media Manager"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/airtaxi-express-ag/social-media-managerin-cologne-118030",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/airtaxi-express-ag/social-media-managerin-cologne-118030",
+      "scan_id": "arbeitnow-social-media-managerin-cologne-1",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-software-toolchain-engineer-code",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Software Toolchain Engineer - Code Generation [M/F/D]",
+      "organization": "SMAROBIX",
+      "location": "Dresden",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2427,23 +2372,23 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "As an ML Engineer (m/f/d), you will be a key contributor within our development team. Your responsibilities include preparing and selecting data, training and validating models, as well as deploying them on real embedded UAVs, UGVs, and USVs to enhance their capabilities.\nYou will work within a world-class team to help push the boundaries of autonomous drone technology.\nIn this role, you collaborate closely with stakeholders from hardware development, testing, production, and customer operations, driving continuous improvements in the autonomy of our UxV platforms.\nBy advancing intelligent autonomy, you will actively support Quantum Systems’ mission to set the benchmark for next-generation UxV solutions.\nWithin this advertisment we are open to hiring people with the following profiles:\nML Engineer (Generalist)\nProven track record designing and training deep learning models for production",
+      "description": "About SMAROBIX\nAI models define what a robot should do. Whether it can do it reliably depends on the underlying system: sensors, AI models, middleware, and compute must work together within strict timing, safety, and energy limits.\nAt SMAROBIX, we are building engineering intelligence software that enables engineers to manage this complexity and make informed decisions when aligning hardware and software.\nWe are a team of seven with complementary skill sets and different cultural backgrounds. We are a spin-off from TU Dresden and have secured several million euros in non-dilutive funding and venture capital. The Role\nHow can AI-driven engineering decisions be automatically translated into reliable, executable implementations across heterogeneous robotic computing architectures?\nAs a Software Toolchain Engineer, you'll develop the capabilities within SMAROBIX Insights that translate syste",
       "requirements": [
-        "Software"
+        "Software Development"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-machine-learning-engineer-gilching-34898",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-machine-learning-engineer-gilching-34898",
-      "scan_id": "arbeitnow-senior-machine-learning-engineer",
+      "url": "https://www.arbeitnow.com/jobs/companies/smarobix/software-toolchain-engineer-code-generation-dresden-275352",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/smarobix/software-toolchain-engineer-code-generation-dresden-275352",
+      "scan_id": "arbeitnow-software-toolchain-engineer-code",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-team-lead-data-ai-systems-berlin",
+      "id": "arbeitnow-platform-security-engineer-dresd",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Team Lead Data, AI & Systems (w/m/d)",
-      "organization": "Packmatic",
-      "location": "Berlin",
+      "title": "Platform & Security Engineer [M/F/D]",
+      "organization": "SMAROBIX",
+      "location": "Dresden",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2454,13 +2399,68 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "Packa is the leading platform for managing packaging specifications. We help companies reduce packaging costs and efficiently implement sustainability requirements such as PPWR or EPR.\nPackmatic is the digital platform for packaging management. We connect companies with a Europe-wide network of packaging suppliers – quickly, transparently, and based on data.\nTogether, we are changing how packaging is developed, procured, and managed – for greater efficiency, sustainability, and impact. We are supported by strong investors and an ambitious team, and we are growing rapidly.\nOur next step is to put AI to work across the whole company, and that starts with data. We’re looking for the person who builds that foundation and owns how we use AI internally.\nThe role in one sentence\nYou will build Packmatic’s central data layer, with every relevant data source in one warehouse, and turn it into AI-",
+      "description": "About SMAROBIX\nAI models define what a robot should do. Whether it can do it reliably depends on the underlying system: sensors, AI models, middleware, and compute must work together within strict timing, safety, and energy limits.\nAt SMAROBIX, we are building engineering intelligence software that enables engineers to manage this complexity and make informed decisions when aligning hardware and software.\nWe are a team of seven with complementary skill sets and different cultural backgrounds. We are a spin-off from TU Dresden and have secured several million euros in non-dilutive funding and venture capital. The Role\nHow can we deploy and operate engineering intelligence software across different customer environments while ensuring scalability, security, and data sovereignty?\nAs a Platform & Security Engineer, you'll own the architecture and infrastructure behind SMAROBIX Insights, incl",
       "requirements": [
-        "Commercial"
+        "System and Network Administration"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/packmatic/team-lead-data-ai-systems-berlin-437267",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/packmatic/team-lead-data-ai-systems-berlin-437267",
-      "scan_id": "arbeitnow-team-lead-data-ai-systems-berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/smarobix/platform-security-engineer-dresden-117042",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/smarobix/platform-security-engineer-dresden-117042",
+      "scan_id": "arbeitnow-platform-security-engineer-dresd",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-runtime-systems-engineer-dresden",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Runtime Systems Engineer [M/F/D]",
+      "organization": "SMAROBIX",
+      "location": "Dresden",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-25",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "About SMAROBIX\nAI models define what a robot should do. Whether it can do it reliably depends on the underlying system: sensors, AI models, middleware, and compute must work together within strict timing, safety, and energy limits.\nAt SMAROBIX, we are building engineering intelligence software that enables engineers to manage this complexity and make informed decisions when aligning hardware and software.\nWe are a team of seven with complementary skill sets and different cultural backgrounds. We are a spin-off from TU Dresden and have secured several million euros in non-dilutive funding and venture capital. The Role\nHow can we understand the actual behavior of complex robotic systems and use that knowledge to improve their performance, reliability, and deployment across heterogeneous computing architectures?\nAs a Runtime Systems Engineer, you'll develop the capabilities that allow our s",
+      "requirements": [
+        "Embedded Systems",
+        "Firmware Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/smarobix/runtime-systems-engineer-dresden-398390",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/smarobix/runtime-systems-engineer-dresden-398390",
+      "scan_id": "arbeitnow-runtime-systems-engineer-dresden",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-procurement-supply-chain-enginee",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Procurement & Supply Chain Engineer",
+      "organization": "Focused",
+      "location": "Darmstadt, DE",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-25",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "About Focused Energy & SourceLight\nFocused Energy is building the future of clean energy through laser-driven inertial fusion. As a spin-out of Focused Energy, SourceLight is turning breakthrough laser-driven radiation source technology into practical solutions for some of the world's most demanding inspection and material characterization challenges.\nWe are building on cutting-edge scientific innovation to develop scalable technology for industrial applications, including nuclear waste characterization, security screening, and non-destructive testing of safety-critical components.\nAs our technology moves from development toward industrial application, building a robust and scalable supply chain is essential to our success.\nYour Role\nWe are looking for a Procurement & Supply Chain Engineer to establish and lead this function from the ground up. This is a unique opportunity to take owners",
+      "requirements": [
+        "LDRS"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/focused/procurement-supply-chain-engineer-darmstadt-310326",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/focused/procurement-supply-chain-engineer-darmstadt-310326",
+      "scan_id": "arbeitnow-procurement-supply-chain-enginee",
       "http_verified": true,
       "live": true
     }
