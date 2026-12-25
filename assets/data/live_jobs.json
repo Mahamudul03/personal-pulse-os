@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T15:30:23.645739+00:00",
+  "updated_at": "2026-12-25T21:09:23.315280+00:00",
   "ai_enriched": false,
   "ai_enriched_items": 0,
   "visual_scans": 32,
   "counts": {
     "bd_govt": 16,
-    "bd_private": 36,
-    "international": 28,
-    "total": 80
+    "bd_private": 37,
+    "international": 26,
+    "total": 79
   },
   "jobs": [
     {
@@ -329,6 +329,37 @@
       "live": true
     },
     {
+      "id": "teletalk-15840",
+      "category": "BD Government",
+      "source": "Alljobs Teletalk (Verified)",
+      "title": "Sepoy (সিপাই)",
+      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
+      "location": "Bangladesh (Official Govt Posting)",
+      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
+      "salary_bdt_est": 25000,
+      "deadline": "2027-01-19",
+      "deadline_iso": "2027-01-19",
+      "days_left": 25,
+      "posted_at": "2026-12-21",
+      "vacancies": "70",
+      "employment_type": "Government / Statutory Circular",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15840).\nOrganization: Customs Intelligence & Investigation Directorate(CIID) | Vacancies: 70 | Age: 18-32.\nMemo / Circular No:  2/CIID-HQ/Public Administration/62/ Recruitment/2026/2495. Apply via: https://ciid.teletalk.com.bd/.\nN/A",
+      "requirements": [
+        "Age 18-32 yrs",
+        "Vacancies: 70",
+        "See Official Circular PDF"
+      ],
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15840",
+      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751661035.pdf",
+      "apply_url": "https://ciid.teletalk.com.bd/",
+      "scan_id": "teletalk-15840",
+      "http_verified": true,
+      "live": true
+    },
+    {
       "id": "teletalk-15838",
       "category": "BD Government",
       "source": "Alljobs Teletalk (Verified)",
@@ -356,37 +387,6 @@
       "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751470107.pdf",
       "apply_url": "https://ciid.teletalk.com.bd/",
       "scan_id": "teletalk-15838",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "teletalk-15837",
-      "category": "BD Government",
-      "source": "Alljobs Teletalk (Verified)",
-      "title": "Stenotypist-Cum-Computer Operator (সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর)",
-      "organization": "Customs Intelligence & Investigation Directorate(CIID)",
-      "location": "Bangladesh (Official Govt Posting)",
-      "salary": "Bangladesh National Pay Scale (Check Circular Grade)",
-      "salary_bdt_est": 25000,
-      "deadline": "2027-01-19",
-      "deadline_iso": "2027-01-19",
-      "days_left": 25,
-      "posted_at": "2026-12-21",
-      "vacancies": "02",
-      "employment_type": "Government / Statutory Circular",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Official Bangladesh Government Posting on Alljobs by Teletalk (Job ID: GJOB15837).\nOrganization: Customs Intelligence & Investigation Directorate(CIID) | Vacancies: 02 | Age: 18-32.\nMemo / Circular No:  2/CIID-HQ/Public Administration/62/ Recruitment/2026/2495. Apply via: https://ciid.teletalk.com.bd/.\nN/A",
-      "requirements": [
-        "Age 18-32 yrs",
-        "Vacancies: 02",
-        "See Official Circular PDF"
-      ],
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/1194?jobId=15837",
-      "circular_pdf_url": "https://alljobs.teletalk.com.bd/public/uploads/governments/jobs/advertisement-1797751402433.pdf",
-      "apply_url": "https://ciid.teletalk.com.bd/",
-      "scan_id": "teletalk-15837",
       "http_verified": true,
       "live": true
     },
@@ -665,37 +665,6 @@
       "scan_img": "assets/data/scans/bdjobs-1564758.jpg"
     },
     {
-      "id": "bdjobs-1567796",
-      "category": "BD Private",
-      "source": "BDJobs Live API",
-      "title": "Analyst/Sr. Analyst",
-      "organization": "UniMed UniHealth Pharmaceuticals Limited",
-      "location": "Gazipur, Munshiganj",
-      "salary": "--",
-      "salary_bdt_est": 30000,
-      "deadline": "2026-12-25",
-      "deadline_iso": "2026-12-25",
-      "days_left": 0,
-      "posted_at": "2026-12-14",
-      "vacancies": "1",
-      "employment_type": "FullTime",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "UniMed UniHealth Pharmaceuticals Limited is looking for suitable candidates to join as Analyst/Sr. Analyst\nMajor duties and responsibilities\nTo carry out the analysis of raw materials, packaging materials and finished/semi-finished products\nOperation and cleaning of QC instruments\nDocumentation, compilation and record keeping of raw materials, packaging materials and finished/semi-finished products analysis\nPreparation and standardization of volumetric solution and general reagent solution\nContemplating the application of health, safety and environmental standards\nTo ensure GLP in every step of laboratory\n\nB.Sc/M.Sc in Chemistry or B.Sc in Chemical Engineering",
-      "requirements": [
-        "Bachelor of Science (BSc) in Chemistry",
-        "Master of Science (MSc) in Chemistry",
-        "B.Sc/M.Sc in Chemistry or B.Sc in Chemical Engineering"
-      ],
-      "url": "https://bdjobs.com/h/details/1567796?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1567796?ln=1",
-      "scan_id": "bdjobs-1567796",
-      "http_verified": true,
-      "live": true,
-      "scan_img": "assets/data/scans/bdjobs-1567796.jpg"
-    },
-    {
       "id": "bdjobs-1566524",
       "category": "BD Private",
       "source": "BDJobs Live API",
@@ -784,6 +753,35 @@
       "http_verified": true,
       "live": true,
       "scan_img": "assets/data/scans/bdjobs-1560969.jpg"
+    },
+    {
+      "id": "bdjobs-1570625",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Business Systems Analyst",
+      "organization": "Efficient Software Solutions Ltd.",
+      "location": "DOHS Mirpur",
+      "salary": "Tk. 55000 - 70000 (Monthly)",
+      "salary_bdt_est": 70000,
+      "deadline": "2027-01-22",
+      "deadline_iso": "2027-01-22",
+      "days_left": 28,
+      "posted_at": "2026-12-23",
+      "vacancies": "2",
+      "employment_type": "FullTime",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Role Description:\nEfficient Software Solutions Ltd (ESS) is seeking two motivated and analytical Business Systems Analysts to work with our product, software engineering and operations teams in Bangladesh and Ireland.\nThe successful candidates will be responsible for understanding business requirements, improving operational processes, analysing data, supporting enterprise systems and taking proactive ownership of assigned business applications.\nESS supports an international group of businesses, including Churchfield Home Services, Materials Direct and Smart Solutions.\nWhat you will do/Responsibilities:\nUnderstand business requirements and customer journeys; map processes and identify practical improvements, then specify and test changes with product owners and developers.\nTake proactive responsibility for assigned business systems: system health, user access, integrations, data quality,",
+      "requirements": [
+        "Bachelor of Science (BSc) in CSE, Information Systems, Engineerin"
+      ],
+      "url": "https://bdjobs.com/h/details/1570625?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1570625?ln=1",
+      "scan_id": "bdjobs-1570625",
+      "http_verified": true,
+      "live": true,
+      "scan_img": "assets/data/scans/bdjobs-1570625.jpg"
     },
     {
       "id": "bdjobs-1570916",
@@ -904,32 +902,63 @@
       "live": true
     },
     {
-      "id": "bdjobs-1561218",
+      "id": "bdjobs-1568310",
       "category": "BD Private",
       "source": "BDJobs Live API",
-      "title": "Management Trainee Officer - Brand",
+      "title": "Management Trainee Officer - Export",
       "organization": "RFL Group",
-      "location": "Badda",
+      "location": "Kaliganj",
       "salary": "--",
       "salary_bdt_est": 30000,
-      "deadline": "2026-12-25",
-      "deadline_iso": "2026-12-25",
-      "days_left": 0,
-      "posted_at": "2026-11-28",
+      "deadline": "2027-01-15",
+      "deadline_iso": "2027-01-15",
+      "days_left": 21,
+      "posted_at": "2026-12-16",
+      "vacancies": "10",
+      "employment_type": "FullTime",
+      "tracks": [
+        "MTO & Trainee"
+      ],
+      "description": "Job Overview:\nPRAN-RFL Group, one of the largest and most diversified conglomerates in Bangladesh, is widely recognized for its legacy of excellence, innovation, and uncompromising commitment to quality. As part of our continued expansion in international markets, we are seeking dynamic, ambitious, and highly motivated individuals to join us as M anagement Trainee Officer – Export.\nThis role offers a valuable opportunity to gain hands-on experience in global trade operations, export management, and international market development, while contributing to the growing global footprint of one of Bangladesh’s leading business groups.\nThis position serves as a strong gateway for young professionals to build a solid foundation in international trade. The selected candidates will gain practical exposure to export documentation, international client coordination, and compliance with global trade ",
+      "requirements": [
+        "Master of Business Administration (MBA)",
+        "Master of Science (MSc)",
+        "Bachelor of Science (BSc)",
+        "MBA in Marketing, International Business, Finance & Banking, Mana"
+      ],
+      "url": "https://bdjobs.com/h/details/1568310?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1568310?ln=1",
+      "scan_id": "bdjobs-1568310",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "bdjobs-1569516",
+      "category": "BD Private",
+      "source": "BDJobs Live API",
+      "title": "Management Trainee Officer - HR",
+      "organization": "PRAN Group",
+      "location": "Anywhere in Bangladesh",
+      "salary": "--",
+      "salary_bdt_est": 30000,
+      "deadline": "2027-01-20",
+      "deadline_iso": "2027-01-20",
+      "days_left": 26,
+      "posted_at": "2026-12-21",
       "vacancies": "20",
       "employment_type": "FullTime",
       "tracks": [
-        "MTO & Trainee",
-        "Marketing (Non-Sales)"
+        "MTO & Trainee"
       ],
-      "description": "Job Overview:\nPRAN-RFL Group , one of Bangladesh’s leading diversified and innovation-driven conglomerates, is seeking talented, dynamic, and career-focused individuals to join as Management Trainee Officer – Brand.\nThis role offers hands-on experience in brand management, marketing strategy, and consumer engagement. Selected candidates will work closely with senior brand managers and cross-functional teams to support brand development, execute marketing initiatives, analyze market trends, and strengthen brand positioning while building a strong foundation for a successful career in marketing.\nJob Responsibilities:\nSupport ATL, BTL, and TTL marketing strategies to enhance brand visibility, market presence, and consumer engagement.\nContribute to the planning, development, and execution of integrated brand campaigns aligned with organizational objectives, market trends, and consumer insigh",
+      "description": "Manage end-to-end recruitment, from manpower requisition to onboarding.\nUnderstand business requirements and develop effective hiring plans.\nSource, screen, shortlist, and interview candidates for various positions.\nCoordinate written tests, interviews, assessments, and selection processes.\nPartner with business units to understand workforce needs and talent requirements.\nProvide HR support to employees and business managers on day-to-day people matters.\nMaintain strong relationships with hiring managers and key stakeholders.\nSupport employee engagement, performance management, and retention initiatives.\nIdentify workforce gaps and support manpower planning and organizational development.\nMaintain accurate employee and recruitment records in HRIS.\nPrepare HR reports, recruitment analytics, and workforce-related insights.\nSupport training, career development, and succession planning activ",
       "requirements": [
-        "Master of Business Administration (MBA) in Marketing",
-        "Bachelor of Business Administration (BBA) in Marketing"
+        "Master of Business Administration (MBA) in Human Resource Managem",
+        "Bachelor of Business Administration (BBA) in Human Resource Manag",
+        "Bachelor’s & Master’s degree in Human Resource Management, or a r"
       ],
-      "url": "https://bdjobs.com/h/details/1561218?ln=1",
-      "apply_url": "https://bdjobs.com/h/details/1561218?ln=1",
-      "scan_id": "bdjobs-1561218",
+      "url": "https://bdjobs.com/h/details/1569516?ln=1",
+      "apply_url": "https://bdjobs.com/h/details/1569516?ln=1",
+      "scan_id": "bdjobs-1569516",
       "http_verified": true,
       "live": true
     },
@@ -2247,12 +2276,12 @@
       "live": true
     },
     {
-      "id": "arbeitnow-forward-deployed-engineer-munich",
+      "id": "arbeitnow-senior-software-engineer-golang-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Forward Deployed Engineer",
-      "organization": "Tacto",
-      "location": "Munich",
+      "title": "Senior Software Engineer (GOlang, Engine)",
+      "organization": "workato",
+      "location": "Berlin; Frankfurt; Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2261,24 +2290,107 @@
       "posted_at": "2026-12-25",
       "employment_type": "On-site",
       "tracks": [
-        "Data & Statistics"
+        "Data & Statistics",
+        "Marketing (Non-Sales)"
       ],
-      "description": "Your Impact\nProcurement is over 50% of revenue for industrial companies and their biggest lever for profitability. The hard part isn't the software. Every customer's reality is different: a different ERP, a different data model, decades of undocumented process. Generic platforms stall exactly there, and that's where most enterprise AI value quietly dies.\nAt Tacto, the people who close that gap are Builders who work at the customer edge. You sit inside the customer's environment, build in their production data, and turn what you learn there into product. More than 300 industrial companies already run on Tacto, and every new one teaches us something the platform should do on its own.\nYour Tasks\nProve it with their data. Show a prospect or customer what Tacto finds in their own spend, suppliers and parts, fast enough that the value is obvious.\nBuild in customer environments. Data pipelines,",
+      "description": "<div class=\"content-intro\"><h1 style=\"text-align: justify;\"><strong>About Workato</strong></h1>\n<p style=\"text-align: justify;\">Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in production at enterprise scale. Built on more than a decade of running mission-critical processes for over half the Fortune 500 – including Nasdaq, Cisco, Vodafone, Atlassian, and Lucid Motors – Workato turns over 17,000 enterprise systems AI needs to act on into one governed execution layer. For more information, visit <span style=\"color: rgb(255, 120, 232);\"><a style=\"color: rgb(255, 120, 232);\" href=\"https://www.workato.com/\" target=\"_blank\">workato.com</a></span></p>\n<h1 style=\"text-",
       "requirements": [
-        "Product & Technology"
+        "Product & Engineering"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/tacto/forward-deployed-engineer-munich-481751",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/tacto/forward-deployed-engineer-munich-481751",
-      "scan_id": "arbeitnow-forward-deployed-engineer-munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
+      "scan_id": "arbeitnow-senior-software-engineer-golang-",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-customer-success-support-manager",
+      "id": "arbeitnow-account-manager-key-account-mana",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Customer Success & Support Manager | Full Time (m/w/d)",
-      "organization": "CONROO GmbH",
+      "title": "Account Manager / Key Account Manager (m/w/d)",
+      "organization": "Cosuno",
+      "location": "Berlin/Remote",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-25",
+      "employment_type": "On-site",
+      "tracks": [
+        "Banking & Finance"
+      ],
+      "description": "Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunternehmer aus, und unsere agentische KI findet die passenden Firmen, erkennt Auffälligkeiten in Angeboten und vergleicht jeden Preis mit 6,5 Millionen Datenpunkten aus über 136 Milliarden Euro verarbeitetem Angebotsvolumen. Jede Ausschreibung macht die KI klüger. Die Ergebnisse sind messbar: Generalunternehmer senken ihre Kosten um rund 6 %, Nachunternehmer gewinnen 22 % mehr Aufträge, und jeder neue Generalunternehmer-Kunde hat sich in diesem Jahr für unser KI-Produkt entschieden. 2019 in Berlin gegründet und von Cherry Ventures und Spark Capital mit über 40 Millionen Euro finanziert, skalieren wir mit diesem Kapital jetzt Sales, Customer Succes",
+      "requirements": [
+        "Customer Success I General Contractor"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/account-manager-key-account-manager-berlin-344513",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/cosuno/account-manager-key-account-manager-berlin-344513",
+      "scan_id": "arbeitnow-account-manager-key-account-mana",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-it-anforderungsanalyst-bonn-3793",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "IT-Anforderungsanalyst (m/w/d)",
+      "organization": "MY Humancapital GmbH",
+      "location": "Bonn",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-25",
+      "employment_type": "On-site",
+      "tracks": [
+        "Data & Statistics"
+      ],
+      "description": "Für unser Partnerunternehmen in Bonn suchen wir Sie zum nächstmöglichen Zeitpunkt als IT-Anforderungsanalyst (m/w/d) . Sie erwartet ein engagiertes Team, das gemeinsam an sinnvollen IT-Lösungen arbeitet. Aufgaben\nAls IT-Anforderungsanalyst (m/w/d) nehmen Sie fachliche und technische Anforderungen auf und strukturieren sie\nDabei stimmen Sie sich eng mit den zuständigen Fachbereichen ab und klären offene Punkte\nSie bringen sich aktiv in IT-Projekte ein und gestalten dabei Lösungen mit\nDas Erfassen und Priorisieren von Anforderungen sowie Änderungswünschen gehört zu Ihrem Aufgabenbereich\nDarüber hinaus unterstützen Sie bei Konzepten, Spezifikationen und Machbarkeitsprüfungen Anforderungen\nSie haben eine Ausbildung im IT- oder Verwaltungsbereich, wie Fachinformatiker (m/w/d), Kaufmann für Digitalisierungsmanagement (m/w/d) oder Verwaltungsfachangestellter (m/w/d), oder ein Studium der Inform",
+      "requirements": [
+        "Consulting",
+        "Engineering"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-anforderungsanalyst-bonn-379326",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-anforderungsanalyst-bonn-379326",
+      "scan_id": "arbeitnow-it-anforderungsanalyst-bonn-3793",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-elektrokonstrukteur-munich-42804",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Elektrokonstrukteur (m/w/d)",
+      "organization": "MY Humancapital GmbH",
+      "location": "Munich",
+      "salary": "Market Package",
+      "salary_bdt_est": 130000,
+      "deadline": "Rolling / Open",
+      "deadline_iso": "",
+      "days_left": null,
+      "posted_at": "2026-12-25",
+      "employment_type": "On-site",
+      "tracks": [
+        "General Graduate Fit"
+      ],
+      "description": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Elektrokonstrukteur (m/w/d) . Sie erwartet ein engagiertes Team mit spannenden Projekten und einer langfristigen Perspektive. Aufgaben\nAls Elektrokonstrukteur (m/w/d) übernehmen Sie die Detailkonstruktion elektrischer Baugruppen und Verbindungsleitungen\nDabei entwickeln und prüfen Sie Zeichnungssätze für elektrische sowie elektromechanische Baugruppen\nSie übernehmen die Ausarbeitung und Qualitätssicherung fertigungsrelevanter Unterlagen einschließlich Stücklisten\nDie Abwicklung von Änderungsanträgen im internen und externen Änderungswesen liegt in Ihrer Hand\nDarüber hinaus prüfen Sie normgerechte Zeichnungen nach den gängigen Vorschriften Anforderungen\nSie haben ein Studium oder eine Weiterbildung im Bereich Elektrotechnik, wie Elektrotechnikingenieur (m/w/d), staatlich geprüfter Techniker Elektrotec",
+      "requirements": [
+        "Development"
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/elektrokonstrukteur-munich-428043",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/elektrokonstrukteur-munich-428043",
+      "scan_id": "arbeitnow-elektrokonstrukteur-munich-42804",
+      "http_verified": true,
+      "live": true
+    },
+    {
+      "id": "arbeitnow-werkstudent-customer-success-onb",
+      "category": "International",
+      "source": "Arbeitnow Live API",
+      "title": "Werkstudent (m/w/d) Customer Success & Onboarding | KI-Startup für Arztpraxen",
+      "organization": "muunai GmbH",
       "location": "Munich",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
@@ -2290,78 +2402,23 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "Who Are We?\n🚧 Picture logistics that run like clockwork – fast, smart, and seamless.\nAutonomous logistics does not start with self-driving trucks. It starts with CONROO.\nAt CONROO, we are building an intelligent infrastructure that drives terminals and depots towards autonomy by connecting truck drivers, terminals, and depots through continuous data flows. We replace manual and paper-based processes with real-time, data-driven workflows, turning chaos into connected systems and making truck handling fully digital.\nEvery step we automate today lays the foundation for terminals and depots to operate autonomously tomorrow.\nWe are CONROO and we are driving logistics to autonomy.\n💼 About This Role\nAs our Customer Success & Support Manager, you are the growth engine for our customers. You spot what they need next, win them over to new features and take each rollout all the way to daily use. Th",
+      "description": "Deine Aufgaben bei muunai\nmuunai ist ein KI-Assistent, der im Patientengespräch mithört und die Dokumentation direkt ins Praxissystem schreibt. Du betreust die Arztpraxen, die damit arbeiten, und arbeitest dabei direkt mit dem Gründer zusammen.\nDu führst neue Praxen per Video-Call in muunai ein und begleitest sie in den ersten Wochen.\nDu beantwortest Fragen per E-Mail und Telefon und gibst Rückmeldungen ans Produkt weiter.\nDu baust Hilfe-Artikel, Onboarding-Unterlagen und Abläufe in der Kundenbetreuung mit auf.\nDu unterstützt bei administrativen Aufgaben.\nJe nach deinen Stärken und Interessen übernimmst du eigene Themen, zum Beispiel in Marketing, Vertrieb oder Produkt.\nDas bringst du mit\nDu bist an einer Hochschule eingeschrieben, noch mindestens zwei Semester.\nDu verfügst über sehr gute Deutschkenntnisse und kommunizierst freundlich und klar.\nDu bist technisch affin: Du verstehst neue ",
       "requirements": [
         "Customer Service"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/customer-success-support-manager-full-time-munich-217492",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/customer-success-support-manager-full-time-munich-217492",
-      "scan_id": "arbeitnow-customer-success-support-manager",
+      "url": "https://www.arbeitnow.com/jobs/companies/muunai-gmbh/werkstudent-customer-success-onboarding-ki-startup-fur-arztpraxen-munich-27307",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/muunai-gmbh/werkstudent-customer-success-onboarding-ki-startup-fur-arztpraxen-munich-27307",
+      "scan_id": "arbeitnow-werkstudent-customer-success-onb",
       "http_verified": true,
       "live": true
     },
     {
-      "id": "arbeitnow-founder-in-residence-build-your-",
+      "id": "arbeitnow-teamleiter-technischer-vertrieb-",
       "category": "International",
       "source": "Arbeitnow Live API",
-      "title": "Founder in Residence (m/w/d): Build your own business inside scaile",
-      "organization": "SCAILE TECHNOLOGIES GmbH",
-      "location": "Munich",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-25",
-      "employment_type": "On-site",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Über die Rolle\nDu willst gründen, aber nicht bei null anfangen? Bei uns baust du in sechs Monaten ein neues Geschäftsfeld auf. Du sprichst mit Kunden, entwickelst das Angebot und verkaufst es selbst. Wenn es funktioniert, leitest du es.\nDu bekommst dafür Gehalt, eine Beteiligung am Erfolg, unsere Technologie und Zugang zu Axel Springer als Partner. About scaile\nImmer mehr Menschen fragen ChatGPT, Gemini oder Google AI Overviews, bevor sie etwas kaufen. scaile sorgt dafür, dass Unternehmen in diesen Antworten vorkommen und richtig dargestellt werden. Wir messen, was die KI über eine Marke sagt, finden heraus, woran das liegt, und erstellen die Inhalte, die es verbessern.\nMit uns arbeiten Axel Springer, BILD Reisen, Beurer, DVAG, Unicredit und rund 70 weitere Unternehmen. Wir forschen mit der TU München und sind ein Team von über 15 Leuten.\nDer Markt entsteht gerade erst. Wir sehen viel me",
-      "requirements": [
-        "Directors",
-        "Chief Executives"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/scaile-technologies-gmbh/founder-in-residence-build-your-own-business-inside-scaile-munich-132880",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/scaile-technologies-gmbh/founder-in-residence-build-your-own-business-inside-scaile-munich-132880",
-      "scan_id": "arbeitnow-founder-in-residence-build-your-",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-social-media-managerin-cologne-1",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Social Media - Manager:in",
-      "organization": "AirTaxi Express AG",
-      "location": "Cologne",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-25",
-      "employment_type": "On-site",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "Über AirTaxi Express AG\nDie AirTaxi Express AG befördert Gäste mit Luftfahrzeugen innerhalb der Europäischen Union mit dem Ziel, Fliegen zum Taxipreis zu ermöglichen. Ihre Aufgaben im Bereich Social Media\nSie verantworten den Ausbau unserer Präsenz auf den sozialen Kanälen und setzen unsere Mission in sichtbare Inhalte um. Dabei übernehmen Sie diese Tätigkeiten:\nPlanung, Erstellung und Veröffentlichung von Social-Media-Inhalten für unser Unternehmen.\nKonzeption zielgruppengerechter Kampagnen zur Bekanntheitssteigerung unserer Flugtaxi-Angebote.\nBetreuung und Bespielung unserer Plattformen zur direkten Interaktion mit unseren Gästen und Interessierten.\nErstellung (Filmen, Schneiden, Editieren von Videos & Reels) Das erwartet Sie bei uns\nSie starten in einem unbefristeten Arbeitsverhältnis mit 40 Wochenstunden und einer sechsmonatigen Probezeit. Ihnen stehen 24 Urlaubstage pro Jahr zur Ver",
-      "requirements": [
-        "Social Media Manager"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/airtaxi-express-ag/social-media-managerin-cologne-118030",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/airtaxi-express-ag/social-media-managerin-cologne-118030",
-      "scan_id": "arbeitnow-social-media-managerin-cologne-1",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-software-toolchain-engineer-code",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Software Toolchain Engineer - Code Generation [M/F/D]",
-      "organization": "SMAROBIX",
-      "location": "Dresden",
+      "title": "Teamleiter Technischer Vertrieb (m/w/d)",
+      "organization": "MY Humancapital GmbH",
+      "location": "Ulm",
       "salary": "Market Package",
       "salary_bdt_est": 130000,
       "deadline": "Rolling / Open",
@@ -2372,95 +2429,13 @@
       "tracks": [
         "Data & Statistics"
       ],
-      "description": "About SMAROBIX\nAI models define what a robot should do. Whether it can do it reliably depends on the underlying system: sensors, AI models, middleware, and compute must work together within strict timing, safety, and energy limits.\nAt SMAROBIX, we are building engineering intelligence software that enables engineers to manage this complexity and make informed decisions when aligning hardware and software.\nWe are a team of seven with complementary skill sets and different cultural backgrounds. We are a spin-off from TU Dresden and have secured several million euros in non-dilutive funding and venture capital. The Role\nHow can AI-driven engineering decisions be automatically translated into reliable, executable implementations across heterogeneous robotic computing architectures?\nAs a Software Toolchain Engineer, you'll develop the capabilities within SMAROBIX Insights that translate syste",
+      "description": "Im Auftrag unseres Partnerunternehmens in Ulm suchen wir Sie zum nächstmöglichen Zeitpunkt als „Teamleiter Technischer Vertrieb (m/w/d)“. Aufgaben\nAls Teamleiter Technischer Vertrieb (m/w/d) übernehmen Sie die fachliche und disziplinarische Führung eines Vertriebsteams und fördern die kontinuierliche Weiterentwicklung Ihrer Mitarbeitenden\nSie betreuen Bestandskunden, gewinnen neue Geschäftspartner und arbeiten aktiv im operativen Vertrieb mit\nDarüber hinaus steuern Sie die Vertriebsaktivitäten in den Regionen Ulm, Karlsruhe und Memmingen und arbeiten eng mit dem Gebietsleiter am Standort Ulm zusammen\nSie begleiten Ihr Team im Vertriebsalltag, unterstützen bei Kundenprojekten und entwickeln gemeinsam erfolgreiche Vertriebsstrategien\nZusätzlich analysieren Sie Marktpotenziale, optimieren Vertriebsprozesse und tragen zur Erreichung der Vertriebsziele bei Anforderungen\nSie verfügen über mehr",
       "requirements": [
-        "Software Development"
+        "Sales Engineer"
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/smarobix/software-toolchain-engineer-code-generation-dresden-275352",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/smarobix/software-toolchain-engineer-code-generation-dresden-275352",
-      "scan_id": "arbeitnow-software-toolchain-engineer-code",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-platform-security-engineer-dresd",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Platform & Security Engineer [M/F/D]",
-      "organization": "SMAROBIX",
-      "location": "Dresden",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-25",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "About SMAROBIX\nAI models define what a robot should do. Whether it can do it reliably depends on the underlying system: sensors, AI models, middleware, and compute must work together within strict timing, safety, and energy limits.\nAt SMAROBIX, we are building engineering intelligence software that enables engineers to manage this complexity and make informed decisions when aligning hardware and software.\nWe are a team of seven with complementary skill sets and different cultural backgrounds. We are a spin-off from TU Dresden and have secured several million euros in non-dilutive funding and venture capital. The Role\nHow can we deploy and operate engineering intelligence software across different customer environments while ensuring scalability, security, and data sovereignty?\nAs a Platform & Security Engineer, you'll own the architecture and infrastructure behind SMAROBIX Insights, incl",
-      "requirements": [
-        "System and Network Administration"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/smarobix/platform-security-engineer-dresden-117042",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/smarobix/platform-security-engineer-dresden-117042",
-      "scan_id": "arbeitnow-platform-security-engineer-dresd",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-runtime-systems-engineer-dresden",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Runtime Systems Engineer [M/F/D]",
-      "organization": "SMAROBIX",
-      "location": "Dresden",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-25",
-      "employment_type": "On-site",
-      "tracks": [
-        "Data & Statistics"
-      ],
-      "description": "About SMAROBIX\nAI models define what a robot should do. Whether it can do it reliably depends on the underlying system: sensors, AI models, middleware, and compute must work together within strict timing, safety, and energy limits.\nAt SMAROBIX, we are building engineering intelligence software that enables engineers to manage this complexity and make informed decisions when aligning hardware and software.\nWe are a team of seven with complementary skill sets and different cultural backgrounds. We are a spin-off from TU Dresden and have secured several million euros in non-dilutive funding and venture capital. The Role\nHow can we understand the actual behavior of complex robotic systems and use that knowledge to improve their performance, reliability, and deployment across heterogeneous computing architectures?\nAs a Runtime Systems Engineer, you'll develop the capabilities that allow our s",
-      "requirements": [
-        "Embedded Systems",
-        "Firmware Development"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/smarobix/runtime-systems-engineer-dresden-398390",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/smarobix/runtime-systems-engineer-dresden-398390",
-      "scan_id": "arbeitnow-runtime-systems-engineer-dresden",
-      "http_verified": true,
-      "live": true
-    },
-    {
-      "id": "arbeitnow-procurement-supply-chain-enginee",
-      "category": "International",
-      "source": "Arbeitnow Live API",
-      "title": "Procurement & Supply Chain Engineer",
-      "organization": "Focused",
-      "location": "Darmstadt, DE",
-      "salary": "Market Package",
-      "salary_bdt_est": 130000,
-      "deadline": "Rolling / Open",
-      "deadline_iso": "",
-      "days_left": null,
-      "posted_at": "2026-12-25",
-      "employment_type": "On-site",
-      "tracks": [
-        "General Graduate Fit"
-      ],
-      "description": "About Focused Energy & SourceLight\nFocused Energy is building the future of clean energy through laser-driven inertial fusion. As a spin-out of Focused Energy, SourceLight is turning breakthrough laser-driven radiation source technology into practical solutions for some of the world's most demanding inspection and material characterization challenges.\nWe are building on cutting-edge scientific innovation to develop scalable technology for industrial applications, including nuclear waste characterization, security screening, and non-destructive testing of safety-critical components.\nAs our technology moves from development toward industrial application, building a robust and scalable supply chain is essential to our success.\nYour Role\nWe are looking for a Procurement & Supply Chain Engineer to establish and lead this function from the ground up. This is a unique opportunity to take owners",
-      "requirements": [
-        "LDRS"
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/procurement-supply-chain-engineer-darmstadt-310326",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/focused/procurement-supply-chain-engineer-darmstadt-310326",
-      "scan_id": "arbeitnow-procurement-supply-chain-enginee",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/teamleiter-technischer-vertrieb-ulm-5404",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/teamleiter-technischer-vertrieb-ulm-5404",
+      "scan_id": "arbeitnow-teamleiter-technischer-vertrieb-",
       "http_verified": true,
       "live": true
     }
